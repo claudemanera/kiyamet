@@ -157,6 +157,26 @@ if p:
     for bs in ('void_tyrant', 'sky_herald', 'dead_captain', 'hive_matriarch', 'star_warden'):
         cmd(p, 'execute if entity @e[type=kiyamet:%s,x=-900,y=0,z=-600,dx=2000,dy=400,dz=400] run say END_%s_OK' % (bs, bs.upper()), 1)
     cmd(p, 'execute if block 0 141 400 kiyamet:creation_table run say WISDOM_TABLE_OK', 1)
+    # 2.4: air and sea vehicles, a saddled mammoth, disasters, the portal shard and every new structure
+    for i, v in enumerate(('helicopter', 'speedboat', 'yacht')):
+        cmd(p, 'summon kiyamet:%s %d 101 -22' % (v, -14 + 12 * i), 0.4)
+    cmd(p, 'summon kiyamet:mammoth 20 101 -22 {SaddleItem:{id:"minecraft:saddle",count:1},ChestedHorse:1b,Tame:1b}', 0.4)
+    cmd(p, 'summon item 3 101 -3 {Item:{id:"kiyamet:end_portal_shard",count:1}}', 0.3)
+    for dz in ('whiteout', 'flood', 'wildfire', 'tempest'):
+        cmd(p, 'twd disaster %s' % dz, 3)
+    cmd(p, 'twd disaster stop', 2)
+    NEW_END = ('silent_library', 'starforge', 'chorus_gardens', 'void_vault', 'arena_of_the_lost', 'void_beacon', 'shattered_bridges', 'crystal_hollow',
+               'void_docks', 'monastery', 'ender_prison', 'hanging_gardens', 'obsidian_pyramid', 'fallen_city', 'dragons_roost')
+    SITES = ('ashen_citadel', 'magma_foundry', 'temple_of_embers', 'burnt_library', 'blood_pit', 'basalt_viaduct', 'warped_sanctuary', 'spire_of_souls',
+             'debris_mine', 'pit_of_the_damned', 'piglin_bazaar', 'obsidian_obelisks', 'ghast_galleon', 'ruined_outpost', 'skull_throne',
+             'coastal_town', 'shipwreck', 'survivor_island')
+    for i, st in enumerate(NEW_END + SITES):
+        x, z = -1200 + 160 * (i % 16), -1000 - 180 * (i // 16)
+        cmd(p, 'forceload add %d %d %d %d' % (x - 64, z - 64, x + 64, z + 64), 3)
+        cmd(p, 'execute positioned %d 120 %d run twd %s %s' % (x, z, 'endbuild' if st in NEW_END else 'sitebuild', st), 7)
+        cmd(p, 'forceload remove %d %d %d %d' % (x - 64, z - 64, x + 64, z + 64), 0.5)
+        print('BUILT24', st, flush=True)
+    cmd(p, 'execute if entity @e[type=kiyamet:void_tyrant,x=-1300,y=0,z=-1300,dx=2700,dy=400,dz=500] run say ROOST_BOSS_OK', 1)
     # 1.6 more: auto turret, thrown bombs, cars, eggs, cash
     cmd(p, 'summon kiyamet:auto_turret 2 101 -4', 0.5)
     cmd(p, 'summon kiyamet:thrown_bomb 2 104 -2 {Item:{id:"kiyamet:frag_grenade",count:1}}', 0.5)

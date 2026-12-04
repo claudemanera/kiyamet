@@ -53,3 +53,8 @@ mission_board lion tiger brown_bear ice_bear crocodile wild_boar deer moose zomb
  velaro_m8
  vento_aurora
  kessler_terra
+shark
+zombie_shark
+whale
+mammoth
+elephant

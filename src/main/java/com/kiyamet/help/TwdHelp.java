@@ -102,12 +102,40 @@ public final class TwdHelp {
                 "Yıldız Düşüşü Rasathanesi - dev halka ve kubbe, teleskop. Kubbede Yıldız Bekçisi. Yıldız Taşı ondan düşer.",
                 "Zombi Endermanlar: bakmasan da saldırır, arkana ışınlanır, ısırığı enfekte eder. Su onları da yakar.",
                 "Sandıklarda nadiren eski taşlar da çıkar.");
+        t("hayvanlar24", "Dev hayvanlar (2.4)", ChatFormatting.GREEN,
+                "Fil: savanlarda sürüyle gezer, 110 can. Kızdırırsan hortumuyla ezer.",
+                "Mamut: karlı biyomlarda. Buğday ya da saman balyasıyla evcilleştir, normal eyer tak, binersin.",
+                "  Sandık takarsan mamutun üstünde eşya envanteri olur (shift + sağ tık). Sen binince takip eden 3 yoldaş da arkana biner.",
+                "Köpekbalığı: okyanusta. Suya girene saldırır. Öldüğünde bazen walker köpekbalığı olarak geri kalkar.",
+                "Walker köpekbalığı: ısırığı enfekte eder. Balina: derin okyanusta, 20 blok uzunluğunda, zararsız, şarkı söyler ve su püskürtür.");
+        t("felaket", "Mevsim felaketleri (2.4)", ChatFormatting.RED,
+                "Her mevsimin kendi felaketi var, ara sıra 4-7 dakika sürer. Başlarken sohbette ve ekranda uyarı çıkar.",
+                "Kış - Beyaz Kıyamet: kürk/deri giymiyorsan ya da ateş yanında değilsen donarsın. Kar birikir.",
+                "İlkbahar - Sel: alçak yerler su altında kalır, sel bitince su çekilir.",
+                "Yaz - Orman Yangını: uzaktaki ağaçlar tutuşur (doğduğun yerin 48 blok çevresi korunur).",
+                "Sonbahar - Fırtına: yıldırımlar düşer, rüzgar seni iter. Yaratıcı mod: /twd disaster <tür|stop>");
+        t("havadeniz", "Hava ve deniz (2.4)", ChatFormatting.AQUA,
+                "Araç Atölyesi süper sayfasında: Sürat Teknesi (Mühendislik 260), Yat (520), Kurtarma Helikopteri (650).",
+                "Tekne ve yat suda yüzer, karada çok yavaştır. Helikopter: baktığın yöne uçar, W gaz, bırakınca havada asılı kalır.",
+                "Kıyı kasabaları sahillerde, batık gemiler okyanus dibinde, hayatta kalan adaları derin okyanusta çıkar.");
+        t("yapilar24", "Yeni yapılar (2.4)", ChatFormatting.LIGHT_PURPLE,
+                "End'de 15 yeni yapı daha (Sessiz Kütüphane, Yıldız Ocağı, Boşluk Kasası, Ejder Yuvası...). Hepsi adaların çok üstünde.",
+                "Nether'da 15 yapı: Kül Kalesi, Magma Dökümhanesi, Piglin Çarşısı, Ghast Kalyonu, Kafatası Tahtı ve fazlası.",
+                "Her yapının içi döşeli: kütüphane, demirhane, simya, hazine, koğuş odaları. Her birinin kendi sandık ganimeti var:",
+                "  elmas, netherite, antik kalıntı, büyülü kitap, altın elma, ölümsüzlük totemi, nadiren elytra ve şablonlar.",
+                "Yaratıcı mod: /twd endbuild <yapı>, /twd sitebuild <yapı>");
+        t("portal", "End Portal Parçası (2.4)", ChatFormatting.DARK_PURPLE,
+                "Ender Ejderhası ölünce savaşan herkese bir End Portal Parçası verir. End yapılarının sandıklarında da nadiren çıkar.",
+                "Düz zeminde obsidyenden kapalı bir halka yap (istediğin şekil, 64 bloğa kadar genişlik), içi boş olsun.",
+                "Parçayı eline al, halkaya sağ tıkla: içi End portalı olur. Üssüne kendi portalını kur!",
+                "Oyuncu başına en fazla 10 portal. Yaratılış Bilgesi olunca (bütün yetenekler 999) sınır kalkar.");
         t("komutlar", "Komutlar", ChatFormatting.WHITE,
                 "/twd help - bu rehber   /skills - yetenekler   /twd date - tarih ve mevsim",
                 "/twd family - ailen   /twd gunname <isim> - silahına isim   /twd drive - otopilot",
                 "/twd mind - akıl/moral   /twd raidinfo - baskın bilgisi   /twd season - mevsim",
                 "Yaratıcı mod: /twd temple <element>, /twd sage <element>, /twd buildtemple <element>, /twd date set yyyy-aa-gg",
-                "Yaratıcı mod (2.2): /twd endfind <yapı>, /twd endbuild <yapı>, /twd buildwisdom, /twd ascend");
+                "Yaratıcı mod (2.2): /twd endfind <yapı>, /twd endbuild <yapı>, /twd buildwisdom, /twd ascend",
+                "Yaratıcı mod (2.4): /twd sitebuild <yapı>, /twd disaster <tür|stop>");
         t("tuslar", "Tuşlar", ChatFormatting.GRAY,
                 "K: yetenekler   P: süper güçler   H: yoldaşlar takip/bekle   G: grup paneli",
                 "R: silah doldur / eldiven taşı gücü   V: sonraki taş   B: walker bağırsağı sür (kamuflaj)",

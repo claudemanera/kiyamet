@@ -72,6 +72,13 @@ public final class TwdHelp {
                 "Silahta sol tık saldırı, sağ tık güç aç/kapat (bekleme yok). 14 element, 14 güç.",
                 "Bilgeler ölümsüz. Toplam yetenek gücün 3000 olunca yardım ettiğin bilge yoldaşın olur;",
                 "  eğil + sağ tıkla ona element silahı ver, onunla savaşır.");
+        t("arabalar", "Süper arabalar (2.3)", ChatFormatting.GOLD,
+                "Araç Atölyesi'nde altta 'Supercar Showroom' düğmesi: 10 süper araba.",
+                "Velaro M8 (sportif sedan) · Toreno Ursa (süper SUV) · Vento Pista 7 (pist) · Vento Aurora (hiper araba)",
+                "Toreno Fulmine V12 (kama) · Ashcombe 765 (İngiliz) · Liberty Stingfire (Amerikan) · Kessler GT-R4 (pist coupe)",
+                "Kessler Grandis (4 kapılı GT) · Kessler Terra (premium SUV)",
+                "Boya Paleti (kırmızı, sarı, mavi, yeşil, beyaz boya + tahta): arabaya sağ tık = sonraki renk,",
+                "eğil + sağ tık = önceki renk. 13 renk + fabrika rengi. Polis, ambulans, taksi, otobüs, itfaiye ve zırhlılar boyanmaz.");
         t("yaratilis", "Yaratılış (2.2)", ChatFormatting.WHITE,
                 "Yaratılış en büyük element. 14 elementin bütün güçleri onda.",
                 "1) 12 taşı topla: eski 10 taş + End'den 2 yeni taş (Yıldız Taşı: Rasathanenin Bekçisi, Ejder Taşı: Boşluk Tiranı).",

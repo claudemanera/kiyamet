@@ -42,6 +42,7 @@ public final class ModVehicles {
         }
         for (VehicleKind k : VehicleKind.values())
             ModItems.custom(k.kitId(), p -> new KeyItem(p.stacksTo(1).rarity(k.armored ? net.minecraft.world.item.Rarity.EPIC : net.minecraft.world.item.Rarity.RARE), k));
+        ModItems.custom("paint_palette", p -> new PaintPalette(p.durability(256)));
     }
 
     public static void init() {

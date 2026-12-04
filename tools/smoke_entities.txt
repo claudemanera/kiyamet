@@ -50,3 +50,6 @@ mission_board lion tiger brown_bear ice_bear crocodile wild_boar deer moose zomb
  zombie_enderman
  void_tyrant
  star_warden
+ velaro_m8
+ vento_aurora
+ kessler_terra

@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  "minecraft:red_dye",
+  "minecraft:yellow_dye",
+  "minecraft:blue_dye",
+  "minecraft:green_dye",
+  "minecraft:white_dye",
+  "#minecraft:planks"
+ ],
+ "result": {
+  "id": "kiyamet:paint_palette",
+  "count": 1
+ }
+}

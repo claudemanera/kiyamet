@@ -41,6 +41,20 @@ public class WorkshopMenu extends PanelMenu {
             new Build(VehicleKind.SPORTS_RS, 520, new Object[]{"minecraft:iron_ingot", 26, "kiyamet:metal_plate", 10, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 8, "kiyamet:tech_core", 2}),
             new Build(VehicleKind.SUPERBIKE_BLAZE, 560, new Object[]{"minecraft:iron_ingot", 16, "kiyamet:metal_plate", 6, "kiyamet:fuel_canister", 4, "kiyamet:circuit", 6, "kiyamet:tech_core", 2}),
             new Build(VehicleKind.ARMORED_TRUCK, 750, new Object[]{"kiyamet:metal_plate", 24, "kiyamet:steel_block", 8, "kiyamet:fuel_canister", 8, "kiyamet:circuit", 6, "kiyamet:tech_core", 4, "kiyamet:energy_core", 2}));
+    /** 2.3: the supercar showroom (second page) */
+    static final List<Build> SUPER = List.of(
+            new Build(VehicleKind.KESSLER_TERRA, 380, new Object[]{"minecraft:iron_ingot", 30, "kiyamet:metal_plate", 10, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 6, "minecraft:leather", 8}),
+            new Build(VehicleKind.VELARO_M8, 420, new Object[]{"minecraft:iron_ingot", 28, "kiyamet:metal_plate", 10, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 8, "kiyamet:tech_core", 2}),
+            new Build(VehicleKind.KESSLER_GRANDIS, 440, new Object[]{"minecraft:iron_ingot", 28, "kiyamet:metal_plate", 10, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 8, "minecraft:leather", 8}),
+            new Build(VehicleKind.LIBERTY_STINGFIRE, 460, new Object[]{"minecraft:iron_ingot", 28, "kiyamet:metal_plate", 10, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 8, "kiyamet:tech_core", 2}),
+            new Build(VehicleKind.TORENO_URSA, 480, new Object[]{"minecraft:iron_ingot", 34, "kiyamet:metal_plate", 12, "kiyamet:fuel_canister", 8, "kiyamet:circuit", 8, "kiyamet:tech_core", 3}),
+            new Build(VehicleKind.VENTO_PISTA, 540, new Object[]{"minecraft:iron_ingot", 30, "kiyamet:metal_plate", 12, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 10, "kiyamet:tech_core", 3}),
+            new Build(VehicleKind.KESSLER_GTR4, 560, new Object[]{"minecraft:iron_ingot", 30, "kiyamet:metal_plate", 12, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 10, "kiyamet:tech_core", 3}),
+            new Build(VehicleKind.ASHCOMBE_765, 600, new Object[]{"minecraft:iron_ingot", 32, "kiyamet:metal_plate", 14, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 12, "kiyamet:tech_core", 4}),
+            new Build(VehicleKind.TORENO_FULMINE, 640, new Object[]{"minecraft:iron_ingot", 34, "kiyamet:metal_plate", 14, "kiyamet:fuel_canister", 8, "kiyamet:circuit", 12, "kiyamet:tech_core", 4, "minecraft:diamond", 4}),
+            new Build(VehicleKind.VENTO_AURORA, 700, new Object[]{"minecraft:iron_ingot", 36, "kiyamet:metal_plate", 16, "kiyamet:fuel_canister", 8, "kiyamet:circuit", 14, "kiyamet:tech_core", 6, "kiyamet:energy_core", 2}));
+    private boolean showroom = false;
+    List<Build> list() { return showroom ? SUPER : BUILDS; }
     static final int[] SLOTS = {10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34};
 
     public static void open(ServerPlayer p) {
@@ -59,8 +73,9 @@ public class WorkshopMenu extends PanelMenu {
         int eng = SkillManager.get(player).level(Skill.ENGINEERING);
         c.setItem(4, Ui.icon(Items.ANVIL, Ui.text("Vehicle Workshop", ChatFormatting.GOLD, ChatFormatting.BOLD), Ui.text("Your Engineering: " + eng, ChatFormatting.GRAY),
                 Ui.text("Build a kit, then place it on the ground", ChatFormatting.DARK_GRAY)));
-        for (int i = 0; i < BUILDS.size(); i++) {
-            Build b = BUILDS.get(i);
+        for (int i = 0; i < SLOTS.length; i++) c.setItem(SLOTS[i], ItemStack.EMPTY);
+        for (int i = 0; i < list().size(); i++) {
+            Build b = list().get(i);
             List<Component> lore = new ArrayList<>();
             boolean lvOk = eng >= b.eng, parts = has(b);
             lore.add(Ui.text("Needs Engineering " + b.eng, lvOk ? ChatFormatting.GREEN : ChatFormatting.RED));
@@ -76,14 +91,18 @@ public class WorkshopMenu extends PanelMenu {
             c.setItem(SLOTS[i], Ui.glint(Ui.lore(icon, lore), lvOk && parts));
         }
         c.setItem(49, Ui.icon(Items.BARRIER, Ui.text("Close", ChatFormatting.RED)));
+        c.setItem(51, showroom ? Ui.icon(Items.MINECART, Ui.text("< Back to the workshop", ChatFormatting.YELLOW))
+                : Ui.glint(Ui.icon(Items.GOLD_INGOT, Ui.text("Supercar Showroom >", ChatFormatting.GOLD, ChatFormatting.BOLD),
+                        Ui.text("Velaro · Toreno · Vento · Ashcombe · Liberty · Kessler", ChatFormatting.GRAY)), true));
     }
 
     @Override
     protected boolean click(int slot, ClickType type) {
         if (slot == 49) { player.closeContainer(); return false; }
+        if (slot == 51) { showroom = !showroom; return true; }
         for (int i = 0; i < SLOTS.length; i++) {
-            if (slot != SLOTS[i]) continue;
-            Build b = BUILDS.get(i);
+            if (slot != SLOTS[i] || i >= list().size()) continue;
+            Build b = list().get(i);
             if (SkillManager.get(player).level(Skill.ENGINEERING) < b.eng || !has(b)) return false;
             for (int j = 0; j < b.parts.length; j += 2) Shop.take(player, (String) b.parts[j], (Integer) b.parts[j + 1]);
             Shop.give(player, new ItemStack(Ui.item("kiyamet:" + b.kind.id + "_kit")));

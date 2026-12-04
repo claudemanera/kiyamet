@@ -53,6 +53,8 @@ import java.util.List;
  */
 public class VehicleEntity extends PathfinderMob implements GeoEntity {
     private static final EntityDataAccessor<Integer> FUEL = SynchedEntityData.defineId(VehicleEntity.class, EntityDataSerializers.INT);
+    /** 2.3: paint colour from the Paint Palette, 0 = factory colour */
+    private static final EntityDataAccessor<Integer> PAINT = SynchedEntityData.defineId(VehicleEntity.class, EntityDataSerializers.INT);
     private static final RawAnimation IDLE = RawAnimation.begin().thenLoop("misc.idle");
     private static final RawAnimation DRIVE = RawAnimation.begin().thenLoop("move.drive");
 
@@ -73,11 +75,14 @@ public class VehicleEntity extends PathfinderMob implements GeoEntity {
     protected void defineSynchedData(SynchedEntityData.Builder b) {
         super.defineSynchedData(b);
         b.define(FUEL, 0);
+        b.define(PAINT, 0);
     }
 
     public int fuel() { return entityData.get(FUEL); }
     public void setFuel(int f) { entityData.set(FUEL, Mth.clamp(f, 0, kind.fuel)); }
     public SimpleContainer trunk() { return trunk; }
+    public int paint() { return entityData.get(PAINT); }
+    public void setPaint(int p) { entityData.set(PAINT, Math.floorMod(p, PaintPalette.COLORS.length)); }
 
     // ------------------------------------------------------------------ riding
 
@@ -240,6 +245,7 @@ public class VehicleEntity extends PathfinderMob implements GeoEntity {
         ItemStack held = player.getItemInHand(hand);
         if (level().isClientSide()) return InteractionResult.SUCCESS;
         ServerPlayer sp = (ServerPlayer) player;
+        if (held.getItem() instanceof PaintPalette) return PaintPalette.paint(sp, this, held);
         if (held.is(ModItems.get("fuel_canister")) || held.is(Items.COAL) || held.is(Items.CHARCOAL) || held.is(Items.LAVA_BUCKET)) {
             if (fuel() >= kind.fuel) { sp.displayClientMessage(Component.literal("The tank is full.").withStyle(ChatFormatting.GRAY), true); return InteractionResult.SUCCESS; }
             int add = held.is(Items.LAVA_BUCKET) ? kind.fuel : held.is(ModItems.get("fuel_canister")) ? kind.fuel / 2 : kind.fuel / 10;
@@ -307,6 +313,7 @@ public class VehicleEntity extends PathfinderMob implements GeoEntity {
     protected void addAdditionalSaveData(ValueOutput out) {
         super.addAdditionalSaveData(out);
         out.putInt("Fuel", fuel());
+        out.putInt("Paint", paint());
         java.util.List<ItemStack> items = new java.util.ArrayList<>();
         for (int i = 0; i < trunk.getContainerSize(); i++) items.add(trunk.getItem(i));
         out.store("Trunk", ItemStack.OPTIONAL_CODEC.listOf(), items);
@@ -316,6 +323,7 @@ public class VehicleEntity extends PathfinderMob implements GeoEntity {
     protected void readAdditionalSaveData(ValueInput in) {
         super.readAdditionalSaveData(in);
         setFuel(in.getIntOr("Fuel", 0));
+        setPaint(in.getIntOr("Paint", 0));
         in.read("Trunk", ItemStack.OPTIONAL_CODEC.listOf()).ifPresent(l -> { for (int i = 0; i < l.size() && i < trunk.getContainerSize(); i++) trunk.setItem(i, l.get(i)); });
     }
 

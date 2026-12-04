@@ -141,6 +141,9 @@ if p:
     cmd(p, 'setblock 5 101 5 kiyamet:creation_table', 0.3)
     cmd(p, 'setblock 7 101 5 kiyamet:creation_altar', 0.3)
     cmd(p, 'setblock 9 101 5 kiyamet:plate', 0.3)
+    for i, car in enumerate(('velaro_m8', 'toreno_ursa', 'vento_pista', 'vento_aurora', 'toreno_fulmine', 'ashcombe_765', 'liberty_stingfire', 'kessler_gtr4', 'kessler_grandis', 'kessler_terra')):
+        cmd(p, 'summon kiyamet:%s %d 101 26 {Paint:%d}' % (car, -30 + 7 * i, i + 1), 0.4)
+    cmd(p, 'summon item 3 101 -6 {Item:{id:"kiyamet:paint_palette",count:1}}', 0.2)
     cmd(p, 'summon kiyamet:human 3 101 -14 {Faction:"COMPANION",BornDay:-1L}', 0.5)
     cmd(p, 'summon kiyamet:zombie_enderman 6 101 8', 0.4)
     for i, bs in enumerate(('void_tyrant', 'sky_herald', 'dead_captain', 'hive_matriarch', 'star_warden')):

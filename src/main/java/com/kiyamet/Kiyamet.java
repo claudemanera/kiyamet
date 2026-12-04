@@ -45,6 +45,7 @@ public class Kiyamet implements ModInitializer {
         com.kiyamet.creation.CreationItems.init();
         com.kiyamet.creation.CreationSage.init();
         com.kiyamet.end.EndMobs.init();
+        com.kiyamet.sea.ModSea.init();
         com.kiyamet.end.EndStructures.init();
         com.kiyamet.help.TwdHelp.init();
         com.kiyamet.food.Spoilage.init();

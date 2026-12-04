@@ -46,7 +46,8 @@ public final class ModWild {
         TYPES.forEach((k, t) -> FabricDefaultAttributeRegistry.register(t, Mob.createMobAttributes()
                 .add(Attributes.MAX_HEALTH, k.hp).add(Attributes.ATTACK_DAMAGE, k.damage).add(Attributes.MOVEMENT_SPEED, k.speed)
                 .add(Attributes.FOLLOW_RANGE, k.zombie ? 40 : 32).add(Attributes.KNOCKBACK_RESISTANCE, k.hp >= 50 ? 0.7 : 0.3).add(Attributes.ATTACK_KNOCKBACK, k.predator ? 1.2 : 0.5)
-                .add(Attributes.TEMPT_RANGE, 10).add(Attributes.ARMOR, k == WildKind.CROCODILE ? 8 : k.hp >= 60 ? 4 : 0)));
+                .add(Attributes.TEMPT_RANGE, 10).add(Attributes.ARMOR, k == WildKind.CROCODILE ? 8 : k == WildKind.ELEPHANT ? 8 : k.hp >= 60 ? 4 : 0)
+                .add(Attributes.STEP_HEIGHT, k == WildKind.ELEPHANT ? 1.1 : 0.6)));
         for (String[] m : MEATS) {
             int n = Integer.parseInt(m[2]), c = Integer.parseInt(m[3]);
             ModItems.custom(m[0], p -> new Item(p.food(new FoodProperties(n, 0.3f, false))));
@@ -64,6 +65,7 @@ public final class ModWild {
         spawn(WildKind.HUSKY, BiomeSelectors.includeByKey(Biomes.SNOWY_PLAINS, Biomes.SNOWY_TAIGA, Biomes.GROVE), 4, 1, 3);
         spawn(WildKind.ROTTWEILER, BiomeSelectors.includeByKey(Biomes.PLAINS, Biomes.SAVANNA, Biomes.SUNFLOWER_PLAINS), 2, 1, 2);
         spawn(WildKind.CAT, BiomeSelectors.includeByKey(Biomes.PLAINS, Biomes.FOREST, Biomes.BIRCH_FOREST, Biomes.MEADOW, Biomes.SUNFLOWER_PLAINS), 3, 1, 1);
+        spawn(WildKind.ELEPHANT, BiomeSelectors.includeByKey(Biomes.SAVANNA, Biomes.SAVANNA_PLATEAU), 4, 2, 4);
         spawn(WildKind.PITBULL, BiomeSelectors.includeByKey(Biomes.PLAINS, Biomes.SUNFLOWER_PLAINS, Biomes.SAVANNA), 2, 1, 1);
         // walker animals: rare - a little more common deep in big forests, jungles and swamps
         for (WildKind k : new WildKind[]{WildKind.ZOMBIE_LION, WildKind.ZOMBIE_TIGER, WildKind.ZOMBIE_BEAR, WildKind.ZOMBIE_DEER, WildKind.ZOMBIE_WOLF, WildKind.ZOMBIE_CROC})

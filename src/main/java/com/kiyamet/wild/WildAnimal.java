@@ -64,7 +64,7 @@ public class WildAnimal extends TamableAnimal implements GeoEntity {
         goalSelector.addGoal(0, new FloatGoal(this));
         goalSelector.addGoal(1, new SitWhenOrderedToGoal(this));
         if (k == null) return;
-        if (k.predator || k == WildKind.WILD_BOAR || k == WildKind.MOOSE || k.dog()) goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.25, true));
+        if (k.predator || k == WildKind.WILD_BOAR || k == WildKind.MOOSE || k == WildKind.ELEPHANT || k.dog()) goalSelector.addGoal(2, new MeleeAttackGoal(this, 1.25, true));
         if (k == WildKind.DEER) { goalSelector.addGoal(2, new AvoidEntityGoal<>(this, Player.class, 14f, 1.3, 1.6)); goalSelector.addGoal(3, new PanicGoal(this, 1.7)); }
         goalSelector.addGoal(4, new FollowOwnerGoal(this, 1.2, 10f, 3f));
         goalSelector.addGoal(6, new WaterAvoidingRandomStrollGoal(this, 0.8));

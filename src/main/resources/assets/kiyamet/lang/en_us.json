@@ -1024,5 +1024,15 @@
  "tooltip.kiyamet.kessler_terra_kit": "Place it on the ground to get the car|Built in the Supercar Showroom of the Vehicle Workshop",
  "tooltip.kiyamet.kessler_terra_keys": "Keys for your vehicle - keep them safe",
  "item.kiyamet.paint_palette": "Paint Palette",
- "tooltip.kiyamet.paint_palette": "Right-click a car: next colour · sneak + right-click: previous|13 colours + the factory paint|Craft: red, yellow, blue, green, white dye + planks"
+ "tooltip.kiyamet.paint_palette": "Right-click a car: next colour · sneak + right-click: previous|13 colours + the factory paint|Craft: red, yellow, blue, green, white dye + planks",
+ "entity.kiyamet.elephant": "Elephant",
+ "item.kiyamet.elephant_spawn_egg": "Elephant Spawn Egg",
+ "entity.kiyamet.mammoth": "Woolly Mammoth",
+ "item.kiyamet.mammoth_spawn_egg": "Woolly Mammoth Spawn Egg",
+ "entity.kiyamet.shark": "Shark",
+ "item.kiyamet.shark_spawn_egg": "Shark Spawn Egg",
+ "entity.kiyamet.zombie_shark": "Walker Shark",
+ "item.kiyamet.zombie_shark_spawn_egg": "Walker Shark Spawn Egg",
+ "entity.kiyamet.whale": "Whale",
+ "item.kiyamet.whale_spawn_egg": "Whale Spawn Egg"
 }

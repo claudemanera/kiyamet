@@ -1034,5 +1034,20 @@
  "entity.kiyamet.zombie_shark": "Walker Shark",
  "item.kiyamet.zombie_shark_spawn_egg": "Walker Shark Spawn Egg",
  "entity.kiyamet.whale": "Whale",
- "item.kiyamet.whale_spawn_egg": "Whale Spawn Egg"
+ "item.kiyamet.whale_spawn_egg": "Whale Spawn Egg",
+ "entity.kiyamet.helicopter": "Rescue Helicopter",
+ "item.kiyamet.helicopter_kit": "Rescue Helicopter Kit",
+ "item.kiyamet.helicopter_keys": "Rescue Helicopter Keys",
+ "tooltip.kiyamet.helicopter_kit": "Place it on open ground to get the vehicle|Built at the Vehicle Workshop (second page)|Flying: W goes where you look - look up to climb, down to land; let go to hover",
+ "tooltip.kiyamet.helicopter_keys": "Keys for your vehicle - keep them safe",
+ "entity.kiyamet.speedboat": "Speedboat",
+ "item.kiyamet.speedboat_kit": "Speedboat Kit",
+ "item.kiyamet.speedboat_keys": "Speedboat Keys",
+ "tooltip.kiyamet.speedboat_kit": "Place it on the water to get the vehicle|Built at the Vehicle Workshop (second page)",
+ "tooltip.kiyamet.speedboat_keys": "Keys for your vehicle - keep them safe",
+ "entity.kiyamet.yacht": "Yacht",
+ "item.kiyamet.yacht_kit": "Yacht Kit",
+ "item.kiyamet.yacht_keys": "Yacht Keys",
+ "tooltip.kiyamet.yacht_kit": "Place it on the water to get the vehicle|Built at the Vehicle Workshop (second page)",
+ "tooltip.kiyamet.yacht_keys": "Keys for your vehicle - keep them safe"
 }

@@ -303,6 +303,56 @@ public class VehicleEntity extends PathfinderMob implements GeoEntity {
 
     @Override public boolean removeWhenFarAway(double d) { return false; }
     @Override public boolean canBreatheUnderwater() { return true; }
+
+    // ------------------------------------------------------------------ 2.4: flying and floating
+    @Override
+    public void travel(Vec3 in) {
+        if (kind.flies()) { fly(in); return; }
+        if (kind.floats()) { sail(in); return; }
+        super.travel(in);
+    }
+
+    /** helicopter: W flies where you look (look up to climb, down to dive), let go to hover; no driver or no fuel and it comes down */
+    void fly(Vec3 in) {
+        LivingEntity d = getControllingPassenger();
+        boolean powered = d != null && (fuel() > 0 || d instanceof Player pl && pl.isCreative());
+        setNoGravity(powered);
+        Vec3 v = getDeltaMovement();
+        if (powered) {
+            float pitch = d.getXRot() * Mth.DEG_TO_RAD, yaw = getYRot() * Mth.DEG_TO_RAD;
+            double sp = kind.speed * 0.55 * in.z;
+            Vec3 want = new Vec3(-Mth.sin(yaw) * Mth.cos(pitch) * sp, -Mth.sin(pitch) * sp * 1.2, Mth.cos(yaw) * Mth.cos(pitch) * sp);
+            v = v.scale(0.88).add(want.scale(0.18));
+            if (in.z == 0) v = new Vec3(v.x, v.y * 0.7 + Math.sin(tickCount * 0.12) * 0.004, v.z);                 // hovering
+        } else {
+            v = new Vec3(v.x * 0.9, Math.max(v.y - 0.04, -0.6), v.z * 0.9);
+            if (onGround()) v = new Vec3(v.x * 0.5, v.y, v.z * 0.5);
+        }
+        setDeltaMovement(v);
+        move(net.minecraft.world.entity.MoverType.SELF, v);
+        fallDistance = 0;
+    }
+
+    /** boats: float on the surface, fast on water, crawl on land */
+    void sail(Vec3 in) {
+        double depth = getFluidHeight(net.minecraft.tags.FluidTags.WATER);
+        boolean wet = depth > 0.05 || isInWater();
+        Vec3 v = getDeltaMovement();
+        double vy = v.y;
+        if (depth > 0.35) vy = Math.min(vy + 0.05, 0.15);                                                   // pushed back up to the surface
+        else if (wet) vy = vy * 0.5;
+        else if (!onGround()) vy -= 0.06;
+        float yaw = getYRot() * Mth.DEG_TO_RAD;
+        double sp = (wet ? kind.speed * 0.42 : kind.speed * 0.05) * in.z;
+        v = new Vec3(v.x * (wet ? 0.93 : 0.6) - Mth.sin(yaw) * sp * 0.12, vy, v.z * (wet ? 0.93 : 0.6) + Mth.cos(yaw) * sp * 0.12);
+        setDeltaMovement(v);
+        move(net.minecraft.world.entity.MoverType.SELF, v);
+        fallDistance = 0;
+        if (wet && level() instanceof ServerLevel sl && v.horizontalDistanceSqr() > 0.04 && tickCount % 2 == 0)
+            sl.sendParticles(net.minecraft.core.particles.ParticleTypes.SPLASH, getX() + Mth.sin(yaw) * kind.width * 0.5, getY() + 0.3, getZ() - Mth.cos(yaw) * kind.width * 0.5, 6, 0.4, 0.1, 0.4, 0.1);
+    }
+
+    @Override public boolean isPushedByFluid() { return !kind.floats() && super.isPushedByFluid(); }
     @Override public boolean isPushable() { return false; }
     @Override public boolean canBeCollidedWith(Entity other) { return true; }
     @Override public boolean isPickable() { return !isRemoved(); }
@@ -329,7 +379,7 @@ public class VehicleEntity extends PathfinderMob implements GeoEntity {
 
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar c) {
-        c.add(new AnimationController<VehicleEntity>("main", 3, t -> t.setAndContinue(t.isMoving() ? DRIVE : IDLE)));
+        c.add(new AnimationController<VehicleEntity>("main", 3, t -> t.setAndContinue(t.isMoving() || kind.flies() && getControllingPassenger() != null ? DRIVE : IDLE)));
     }
 
     @Override

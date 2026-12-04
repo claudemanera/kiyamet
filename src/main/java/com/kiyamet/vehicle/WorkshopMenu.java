@@ -52,6 +52,9 @@ public class WorkshopMenu extends PanelMenu {
             new Build(VehicleKind.KESSLER_GTR4, 560, new Object[]{"minecraft:iron_ingot", 30, "kiyamet:metal_plate", 12, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 10, "kiyamet:tech_core", 3}),
             new Build(VehicleKind.ASHCOMBE_765, 600, new Object[]{"minecraft:iron_ingot", 32, "kiyamet:metal_plate", 14, "kiyamet:fuel_canister", 6, "kiyamet:circuit", 12, "kiyamet:tech_core", 4}),
             new Build(VehicleKind.TORENO_FULMINE, 640, new Object[]{"minecraft:iron_ingot", 34, "kiyamet:metal_plate", 14, "kiyamet:fuel_canister", 8, "kiyamet:circuit", 12, "kiyamet:tech_core", 4, "minecraft:diamond", 4}),
+            new Build(VehicleKind.SPEEDBOAT, 260, new Object[]{"minecraft:iron_ingot", 16, "minecraft:oak_planks", 24, "kiyamet:fuel_canister", 4, "kiyamet:circuit", 3}),
+            new Build(VehicleKind.YACHT, 520, new Object[]{"minecraft:iron_ingot", 30, "minecraft:oak_planks", 48, "minecraft:white_wool", 16, "kiyamet:fuel_canister", 8, "kiyamet:circuit", 8}),
+            new Build(VehicleKind.HELICOPTER, 650, new Object[]{"minecraft:iron_ingot", 36, "kiyamet:metal_plate", 16, "kiyamet:fuel_canister", 10, "kiyamet:circuit", 12, "kiyamet:tech_core", 4}),
             new Build(VehicleKind.VENTO_AURORA, 700, new Object[]{"minecraft:iron_ingot", 36, "kiyamet:metal_plate", 16, "kiyamet:fuel_canister", 8, "kiyamet:circuit", 14, "kiyamet:tech_core", 6, "kiyamet:energy_core", 2}));
     private boolean showroom = false;
     List<Build> list() { return showroom ? SUPER : BUILDS; }
@@ -92,7 +95,7 @@ public class WorkshopMenu extends PanelMenu {
         }
         c.setItem(49, Ui.icon(Items.BARRIER, Ui.text("Close", ChatFormatting.RED)));
         c.setItem(51, showroom ? Ui.icon(Items.MINECART, Ui.text("< Back to the workshop", ChatFormatting.YELLOW))
-                : Ui.glint(Ui.icon(Items.GOLD_INGOT, Ui.text("Supercar Showroom >", ChatFormatting.GOLD, ChatFormatting.BOLD),
+                : Ui.glint(Ui.icon(Items.GOLD_INGOT, Ui.text("Supercars, Boats and Helicopter >", ChatFormatting.GOLD, ChatFormatting.BOLD),
                         Ui.text("Velaro · Toreno · Vento · Ashcombe · Liberty · Kessler", ChatFormatting.GRAY)), true));
     }
 

@@ -58,10 +58,10 @@ public final class Kit {
     }
 
     /** a straight bridge with side walls and a light every few blocks; cracked = with gaps */
-    public static void bridge(Builder s, int x0, int y, int z0, int x1, int z1, Pal p, boolean cracked) {
+    public static void bridge(Builder s, int x0, int y0, int z0, int x1, int y1, int z1, Pal p, boolean cracked) {
         int n = Math.max(Math.abs(x1 - x0), Math.abs(z1 - z0));
         for (int i = 0; i <= n; i++) {
-            int x = x0 + (x1 - x0) * i / Math.max(1, n), z = z0 + (z1 - z0) * i / Math.max(1, n);
+            int x = x0 + (x1 - x0) * i / Math.max(1, n), z = z0 + (z1 - z0) * i / Math.max(1, n), y = y0 + (y1 - y0) * i / Math.max(1, n);
             if (cracked && s.r.nextInt(9) == 0) continue;
             boolean ax = Math.abs(x1 - x0) >= Math.abs(z1 - z0);
             for (int w = -1; w <= 1; w++) s.set(ax ? x : x + w, y, ax ? z + w : z, p.floor);

@@ -1049,5 +1049,7 @@
  "item.kiyamet.yacht_kit": "Yacht Kit",
  "item.kiyamet.yacht_keys": "Yacht Keys",
  "tooltip.kiyamet.yacht_kit": "Place it on the water to get the vehicle|Built at the Vehicle Workshop (second page)",
- "tooltip.kiyamet.yacht_keys": "Keys for your vehicle - keep them safe"
+ "tooltip.kiyamet.yacht_keys": "Keys for your vehicle - keep them safe",
+ "item.kiyamet.end_portal_shard": "End Portal Shard",
+ "tooltip.kiyamet.end_portal_shard": "A piece of the dragon's heart|Build a closed ring of obsidian on flat ground (up to 64 wide)|and right-click it: the inside becomes an End portal|10 portals per player, unlimited for the Sage of Creation"
 }

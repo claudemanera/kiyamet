@@ -27,9 +27,9 @@ public final class Designs24 {
     static void netherBase(Builder s, int r, Pal p) {
         // clear a cavern and stand the structure on a foundation that runs down into the lava sea
         s.sphere(0, 12, 0, r + 8, AIR, 0);
-        s.disc(0, 0, 0, r, p.brick);
-        for (int a = 0; a < 360; a += 45) { int x = (int) (Math.cos(Math.toRadians(a)) * (r - 2)), z = (int) (Math.sin(Math.toRadians(a)) * (r - 2)); s.fill(x, -14, z, x + 1, -1, z + 1, p.pillar); }
-        s.fill(-2, -14, -2, 2, -1, 2, p.brick);
+        s.disc(0, 0, 0, r, p.brick());
+        for (int a = 0; a < 360; a += 45) { int x = (int) (Math.cos(Math.toRadians(a)) * (r - 2)), z = (int) (Math.sin(Math.toRadians(a)) * (r - 2)); s.fill(x, -14, z, x + 1, -1, z + 1, p.pillar()); }
+        s.fill(-2, -14, -2, 2, -1, 2, p.brick());
     }
 
     static EntityType<? extends net.minecraft.world.entity.Mob> ZE() { return EndMobs.ZOMBIE_ENDERMAN; }

@@ -357,6 +357,21 @@ public final class EndDesigns {
             case FALLEN_SKYSHIP -> ship(s);
             case ENDER_HIVE -> hive(s);
             case STARFALL_OBSERVATORY -> observatory(s);
+            case SILENT_LIBRARY -> Designs24.silentLibrary(s);
+            case STARFORGE -> Designs24.starforge(s);
+            case CHORUS_GARDENS -> Designs24.chorusGardens(s);
+            case VOID_VAULT -> Designs24.voidVault(s);
+            case ARENA_OF_THE_LOST -> Designs24.arenaOfTheLost(s);
+            case VOID_BEACON -> Designs24.voidBeacon(s);
+            case SHATTERED_BRIDGES -> Designs24.shatteredBridges(s);
+            case CRYSTAL_HOLLOW -> Designs24.crystalHollow(s);
+            case VOID_DOCKS -> Designs24.voidDocks(s);
+            case MONASTERY -> Designs24.monastery(s);
+            case ENDER_PRISON -> Designs24.enderPrison(s);
+            case HANGING_GARDENS -> Designs24.hangingGardens(s);
+            case OBSIDIAN_PYRAMID -> Designs24.obsidianPyramid(s);
+            case FALLEN_CITY -> Designs24.fallenCity(s);
+            case DRAGONS_ROOST -> Designs24.dragonsRoost(s);
         }
     }
 

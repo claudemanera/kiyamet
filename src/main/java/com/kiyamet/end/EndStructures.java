@@ -33,7 +33,23 @@ public final class EndStructures {
         SKY_SPIRE("sky_spire", "The Sky Spire", "Climb. The herald waits at the crown.", 40),
         FALLEN_SKYSHIP("fallen_skyship", "The Fallen Sky Ship", "Its dead captain never left the cabin.", 48),
         ENDER_HIVE("ender_hive", "The Ender Hive", "Something breeds inside. Mind the eggs.", 32),
-        STARFALL_OBSERVATORY("starfall_observatory", "The Starfall Observatory", "Where the stars fell, a warden still keeps watch.", 40);
+        STARFALL_OBSERVATORY("starfall_observatory", "The Starfall Observatory", "Where the stars fell, a warden still keeps watch.", 40),
+        // 2.4: fifteen more
+        SILENT_LIBRARY("silent_library", "The Silent Library", "Every book here was written by someone who never came back.", 30),
+        STARFORGE("starforge", "The Starforge", "Its anvils still ring at night.", 28),
+        CHORUS_GARDENS("chorus_gardens", "The Chorus Gardens", "Terraces of chorus climbing into the void.", 44),
+        VOID_VAULT("void_vault", "The Void Vault", "Three doors of iron. Something worth guarding behind them.", 22),
+        ARENA_OF_THE_LOST("arena_of_the_lost", "The Arena of the Lost", "The crowd is long dead. The fighters are not.", 34),
+        VOID_BEACON("void_beacon", "The Void Beacon", "A tower of light at the edge of nothing.", 18),
+        SHATTERED_BRIDGES("shattered_bridges", "The Shattered Bridges", "Mind the gaps.", 60),
+        CRYSTAL_HOLLOW("crystal_hollow", "The Crystal Hollow", "A stone egg full of crystals.", 24),
+        VOID_DOCKS("void_docks", "The Void Docks", "Ships that sailed the void, moored forever.", 46),
+        MONASTERY("monastery", "The Monastery of Echoes", "A bell no one rings.", 32),
+        ENDER_PRISON("ender_prison", "The Ender Prison", "The cells are still full.", 28),
+        HANGING_GARDENS("hanging_gardens", "The Hanging Gardens", "Houses hanging under an upside-down island.", 30),
+        OBSIDIAN_PYRAMID("obsidian_pyramid", "The Obsidian Pyramid", "A tomb at its heart.", 30),
+        FALLEN_CITY("fallen_city", "The Fallen City", "Nine houses, one tower, no one left.", 40),
+        DRAGONS_ROOST("dragons_roost", "The Dragon's Roost", "The bones of an old dragon. Its killer sits on the nest.", 34);
 
         public final String id, title, hint;
         public final int radius;
@@ -55,7 +71,7 @@ public final class EndStructures {
         int x = cx * CELL + 100 + r.nextInt(CELL - 200), z = cz * CELL + 100 + r.nextInt(CELL - 200);
         if ((long) x * x + (long) z * z < 1150L * 1150L) return null;                       // the outer islands only
         int y = 140 + r.nextInt(30);                                                       // high above the End islands
-        Type t = Type.values()[Math.floorMod(cx + 2 * cz + (int) (seed & 0xff), 5)];
+        Type t = Type.values()[Math.floorMod(cx + 2 * cz + 7 * Math.floorMod(cx * 31 + cz, 3) + (int) (seed & 0xff), Type.values().length)];
         return new Site(cx, cz, new BlockPos(x, y, z), t);
     }
 

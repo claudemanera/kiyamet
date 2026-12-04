@@ -58,7 +58,7 @@ THEMES = {
     'crystal_hollow': [it('amethyst_shard', 14, 4, 12), it('end_crystal', 6), it('budding_amethyst', 1), it('spyglass', 6)],
     'void_docks': [it('shulker_box', 3), it('rope' if False else 'lead', 8, 1, 3), it('compass', 6), it('recovery_compass', 3), it('shulker_shell', 8, 1, 2)],
     'monastery': [it('candle', 12, 2, 6), it('bell', 3), it('honey_bottle', 8, 1, 3), it('book', 10, 1, 1, book=True)],
-    'ender_prison': [it('iron_bars', 10, 4, 12), it('chain', 10, 2, 6), it('tripwire_hook', 6, 1, 3), it('ominous_trial_key', 2), it('trial_key', 4)],
+    'ender_prison': [it('iron_bars', 10, 4, 12), it('iron_chain', 10, 2, 6), it('tripwire_hook', 6, 1, 3), it('ominous_trial_key', 2), it('trial_key', 4)],
     'hanging_gardens': [it('vine', 10, 3, 9), it('moss_block', 10, 2, 6), it('azalea', 6, 1, 2), it('spore_blossom', 3), it('glow_berries', 8, 2, 6)],
     'obsidian_pyramid': [it('gold_block', 6, 1, 3), it('enchanted_golden_apple', 3), it('totem_of_undying', 3), it('dragon_head', 2)],
     'fallen_city': [it('bread', 8, 2, 6), it('cooked_beef', 8, 2, 6), it('shulker_box', 3), it('lantern', 8, 1, 4), it('clock', 4)],

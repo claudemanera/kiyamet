@@ -212,6 +212,7 @@ public class WildAnimal extends TamableAnimal implements GeoEntity {
             case WILD_BOAR -> SoundEvents.HOGLIN_AMBIENT;
             case DEER, ZOMBIE_DEER -> SoundEvents.GOAT_AMBIENT;
             case MOOSE -> SoundEvents.COW_AMBIENT;
+            case ELEPHANT -> SoundEvents.RAVAGER_AMBIENT;
             case SHEPHERD, HUSKY, ROTTWEILER, PITBULL, ZOMBIE_WOLF -> getTarget() != null ? wolf().growlSound().value() : isTame() && getHealth() < getMaxHealth() * 0.4f ? wolf().whineSound().value() : wolf().ambientSound().value();
             case CAT -> isTame() ? SoundEvents.CAT_PURREOW : SoundEvents.CAT_STRAY_AMBIENT;
         };

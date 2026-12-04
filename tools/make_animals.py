@@ -80,6 +80,12 @@ class Beast:
                         elif kind == 'cloth': n = r.randint(-5, 5) + (-9 if (x + y) % 2 else 5) + (-10 if (x - x0) % 4 == 0 and face in ('front', 'back', 'side') else 0)
                         elif kind == 'glow': n = r.randint(-6, 30)
                         elif kind == 'skin': n = r.randint(-4, 4)
+                        elif kind == 'wrinkle':                                             # thick creased hide (elephants)
+                            n = r.randint(-5, 5) + (-13 if ((y - y0) + int(1.5 * math.sin((x - x0) * 0.7 + x0))) % 3 == 0 else 0)
+                            if face == 'top': n += 8
+                            elif face == 'bottom': n -= 10
+                            elif ly > 0.7: n -= 8
+                            if r.random() < 0.05: n -= 14
                         elif kind == 'hoof': n = r.randint(-4, 4) - (8 if (x - x0) == ww // 2 else 0)
                         col = [max(0, min(255, k + n)) for k in c[:3]]
                         if zombie and kind not in ('eye',): col = rot_px(col, r, x, y, kind)

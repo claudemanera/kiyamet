@@ -45,47 +45,192 @@ def big_anims(trunks, gait=14, run=24, slow=1.6):
     return a
 
 
+import math
+
+
+def seg(b, bone, p, q, t, mat, t2=None):
+    """a square rod from point p to point q (pixels), as one rotated cube"""
+    dx, dy, dz = q[0] - p[0], q[1] - p[1], q[2] - p[2]
+    l = math.sqrt(dx * dx + dy * dy + dz * dz)
+    ry = math.degrees(math.asin(max(-1, min(1, dx / l))))
+    rx = math.degrees(math.atan2(-dy / l, -dz / l))
+    b.cube(bone, (p[0] - t / 2, p[1] - t / 2, p[2] - l), (t, t, l + 0.4), mat, rot=(round(rx, 2), round(ry, 2), 0), pivot=p)
+
+
+def rod(b, bone, pts, t0, t1, mat):
+    for i in range(len(pts) - 1):
+        seg(b, bone, pts[i], pts[i + 1], t0 + (t1 - t0) * i / max(1, len(pts) - 2), mat)
+
+
+def trunk_chain(b, parent, pts, t0, t1, mat, tip='nose'):
+    """each trunk piece is its own bone (pivot at its top) so the trunk can curl and swing"""
+    names = []
+    for i in range(len(pts) - 1):
+        n = f'trunk{i}'
+        b.bone(n, parent, pivot=pts[i])
+        seg(b, n, pts[i], pts[i + 1], t0 + (t1 - t0) * i / max(1, len(pts) - 2), mat)
+        parent = n; names.append(n)
+    e = pts[-1]
+    b.cube(names[-1], (e[0] - t1 / 2 + 0.2, e[1] - t1 / 2 + 0.2, e[2] - 0.6), (t1 - 0.4, t1 - 0.4, 0.6), tip)
+    return names
+
+
+def pachy_legs(b, y0, spots, legT, mat, foot, nail, hair=None):
+    for n, x, z in spots:
+        b.bone(n, 'body', pivot=(x, y0 + 12, z))
+        h = legT / 2
+        b.cube(n, (x - h - 0.6, y0 - 2, z - h - 0.6), (legT + 1.2, 14, legT + 1.2), mat)          # upper leg, part of the body mass
+        b.cube(n, (x - h, 2, z - h), (legT, y0 - 2, legT), mat)                                     # column
+        b.cube(n, (x - h - 0.3, y0 * 0.45, z - h - 0.3), (legT + 0.6, 2, legT + 0.6), mat)          # knee
+        b.cube(n, (x - h - 0.6, 0, z - h - 0.6), (legT + 1.2, 2.4, legT + 1.2), foot)                # round foot pad
+        for i in range(3): b.cube(n, (x - h + 0.6 + i * (legT - 2.4) / 2, 0.2, z - h - 0.9), (1.4, 1.5, 0.5), nail)
+        if hair:
+            for k, (ox, oz, w, d) in enumerate(((-h - 1, -h - 1, legT + 2, 1), (-h - 1, h, legT + 2, 1), (-h - 1, -h, 1, legT), (h, -h, 1, legT))):
+                b.cube(n, (x + ox, y0 * 0.42, z + oz), (w, y0 * 0.5, d), hair)
+
+
 def elephant():
-    b, (hw, hh, hd, hy, hz, sd, y0, z0) = quad('elephant', L=44, W=24, H=24, legH=24, legT=7.5, head=(13, 13, 11), snout=(7, 6, 3), neck=(10, 2), neck_len=2,
-                                               tail=(12, 1.4, 70), ears=(0.1, 0.1, 0.1), paws='hoof', hump=2, tw=256, th=256, body_mat='skin')
-    for s, n in ((-1, 'earl'), (1, 'earr')):                                                        # the great flapping ears
-        b.bone(n, 'head', pivot=(s * hw / 2, hy + 2, hz - hd + 4))
-        b.cube(n, (s * hw / 2 - (0.8 if s > 0 else 0) + s * 0.6, hy - 9, hz - hd + 2), (0.8, 16, 12), 'ear', rot=(0, s * -55, 0), pivot=(s * hw / 2, hy, hz - hd + 3))
-    t = trunk(b, hy, hz, hd, hh, 5, 5.6, 'skin')
-    tusks(b, hy, hz, hd, hh, 12)
-    b.save(M((122, 116, 112), (140, 134, 128), 'skin', skin=((122, 116, 112), 'skin'), ear=((150, 128, 126), 'skin'), hoof=((90, 86, 80), 'hoof')), big_anims(t), scale_bounds=8)
+    import make_animals; make_animals.LAST_LEG = 24
+    b = Beast('elephant', 256, 512)
+    y0 = 24
+    b.bone('root'); b.bone('body', 'root', pivot=(0, y0 + 12, 0))
+    S = 'skin'
+    b.cube('body', (-12, y0 + 3, -19), (24, 18, 38), S)                    # barrel
+    b.cube('body', (-10.5, y0 + 21, -18), (21, 2.5, 34), S)                # rounded back
+    b.cube('body', (-8.5, y0 + 23.5, -18.5), (17, 2.6, 13), S)             # high shoulders
+    b.cube('body', (-7, y0 + 23.5, 4), (14, 1.2, 11), S)                   # rump peak
+    b.cube('body', (-10.5, y0, -16), (21, 3.5, 31), S)                     # belly
+    b.cube('body', (-8, y0 - 1.4, -12), (16, 1.6, 22), S)
+    b.cube('body', (-10.5, y0 + 3, -21.2), (21, 17, 2.4), S)               # chest
+    b.cube('body', (-10.5, y0 + 3, 18.8), (21, 17, 2.4), S)                # rump
+    b.cube('body', (-8, y0 + 19.5, 18.6), (16, 3, 2), S)
+    for sx in (-1, 1): b.cube('body', (sx * 12.4 - 0.4, y0 + 6, -15), (0.8, 12, 30), S)  # flank bulge
+    pachy_legs(b, y0, (('fl', -7, -13.5), ('fr', 7, -13.5), ('bl', -7, 13), ('br', 7, 13)), 8, S, 'foot', 'nail')
+    # head, close to the chest, a little below the shoulders
+    b.bone('neck', 'body', pivot=(0, y0 + 18, -20))
+    b.bone('head', 'neck', pivot=(0, y0 + 18, -20))
+    b.cube('head', (-7.5, y0 + 8, -31), (15, 16, 11), S)                   # skull
+    b.cube('head', (-6.5, y0 + 10, -22), (13, 14, 3), S)                   # back of the head into the neck
+    b.cube('head', (-6, y0 + 24, -30), (12, 2.4, 9), S)                    # forehead dome
+    b.cube('head', (-8.3, y0 + 9, -29), (16.6, 8, 7), S)                   # cheeks
+    b.cube('head', (-5, y0 + 6, -33), (10, 11, 2.4), S)                    # face / trunk root
+    b.cube('head', (-6.5, y0 + 17.6, -31.6), (13, 1.6, 1.4), S)            # brow
+    for sx in (-1, 1):
+        b.cube('head', (sx * 5.6 - 0.7, y0 + 15.4, -31.25), (1.4, 1.3, 0.3), 'eye')
+        b.cube('head', (sx * 3.6 - 1.6, y0 + 5, -33.6), (3.2, 3, 2.2), S)  # tusk sheath
+        rod(b, 'head', [(sx * 3.6, y0 + 6, -33), (sx * 4.2, y0 + 1.5, -35.5), (sx * 4.6, y0 - 1, -40), (sx * 4.4, y0 + 1, -44.5)], 2.2, 1.4, 'horn')
+    b.bone('jaw', 'head', pivot=(0, y0 + 8, -27))
+    b.cube('jaw', (-3.5, y0 + 4.4, -31), (7, 3, 6), S)
+    b.cube('jaw', (-2.5, y0 + 7.1, -31.2), (5, 0.5, 0.4), 'mouth')
+    t = trunk_chain(b, 'head', [(0, y0 + 11, -33.6), (0, y0 + 5, -34.6), (0, y0 - 1, -35.2), (0, y0 - 7, -35.2), (0, y0 - 12.5, -34.8),
+                                (0, y0 - 17, -34.6), (0, y0 - 20, -35.8), (0, y0 - 21.4, -38.6)], 6.4, 2.8, S)
+    # the great ears, spread wide beside the head
+    for sx, n in ((-1, 'earl'), (1, 'earr')):
+        x = sx * 8.4; pv = (x, y0 + 19, -29)
+        b.bone(n, 'head', pivot=pv)
+        ox = x - (1.2 if sx < 0 else 0)
+        r = (0, -sx * 68, 0)
+        b.cube(n, (ox, y0 + 5, -29), (1.2, 19, 14), 'skin', rot=r, pivot=pv)
+        b.cube(n, (ox, y0 + 1, -27), (1.2, 4, 9), 'skin', rot=r, pivot=pv)
+        b.cube(n, (ox, y0 + 24, -27.5), (1.2, 2, 10), 'skin', rot=r, pivot=pv)
+        b.cube(n, (ox, y0 + 8, -16), (1.2, 13, 2), 'skin', rot=r, pivot=pv)
+        b.cube(n, ((ox + 1.2) if sx < 0 else (x - 0.3), y0 + 7, -27.5), (0.3, 15, 11), 'earin', rot=r, pivot=pv)
+    b.bone('tail', 'body', pivot=(0, y0 + 20, 21), rot=(-72, 0, 0))
+    b.cube('tail', (-0.8, y0 + 19.2, 21), (1.6, 1.6, 8), S)
+    b.bone('tail2', 'tail', pivot=(0, y0 + 20, 28.8), rot=(-8, 0, 0))
+    b.cube('tail2', (-0.7, y0 + 19.3, 28.6), (1.4, 1.4, 5), S)
+    b.cube('tail2', (-1.2, y0 + 18.8, 33), (2.4, 2.4, 3), 'tuft')
+    grey = (118, 112, 108)
+    b.save(M(grey, (104, 98, 94), 'wrinkle', skin=(grey, 'wrinkle'), foot=((92, 86, 82), 'skin'), nail=((214, 204, 184), 'horn'), earin=((170, 136, 132), 'skin'),
+             horn=((238, 228, 204), 'horn'), tuft=((40, 34, 30), 'mane'), eye=((10, 10, 10), 'eye')), big_anims(t), scale_bounds=8)
+
+
+SEATS_Y = {}
 
 
 def mammoth():
-    b, (hw, hh, hd, hy, hz, sd, y0, z0) = quad('mammoth', L=48, W=28, H=27, legH=26, legT=8.5, head=(14, 15, 12), snout=(7, 6, 3), neck=(11, 4), neck_len=2,
-                                               tail=(9, 1.6, 70), ears=(0.1, 0.1, 0.1), paws='hoof', hump=8, tw=256, th=512, body_mat='shag')
-    for s, n in ((-1, 'earl'), (1, 'earr')):
-        b.bone(n, 'head', pivot=(s * hw / 2, hy + 3, hz - hd + 4))
-        b.cube(n, (s * hw / 2 - (0.8 if s > 0 else 0), hy - 2, hz - hd + 4), (0.8, 7, 6), 'shag', rot=(0, s * 20, 0), pivot=(s * hw / 2, hy, hz - hd + 4))
-    # long hair skirts hanging from the flanks and the dome of the head
-    for s in (-1, 1): b.cube('body', (s * (28 / 2) - (1.4 if s > 0 else 0) + s * 0.4, y0 - 7, z0 + 3), (1.4, 10, 42), 'shag')
-    b.cube('body', (-12, y0 - 6, z0 - 0.5), (24, 8, 1.4), 'shag')
-    b.cube('head', (-hw / 2 - 0.6, hy + hh / 2 - 1, hz - hd - 0.4), (hw + 1.2, 5, hd + 0.8), 'shag')
-    t = trunk(b, hy, hz, hd, hh, 6, 5, 'shag')
-    tusks(b, hy, hz, hd, hh, 26)                                                                    # great curving tusks
-    top = y0 + 27 + 8
-    # saddle: a rider seat in front, a wide bench behind (shown only when saddled)
-    b.bone('saddle', 'body', pivot=(0, top, 0))
-    b.cube('saddle', (-15, top - 2.5, z0 + 4), (30, 2.4, 36), 'cloth')
-    for s in (-1, 1): b.cube('saddle', (s * 15 - (1 if s > 0 else 0), top - 12, z0 + 6), (1, 10, 30), 'cloth')
-    b.cube('saddle', (-5, top - 0.2, z0 + 6), (10, 1.6, 8), 'leather'); b.cube('saddle', (-5, top + 1.2, z0 + 13), (10, 3, 1.4), 'leather')
-    b.cube('saddle', (-12, top - 0.2, z0 + 18), (24, 1.6, 14), 'leather'); b.cube('saddle', (-12, top + 1.2, z0 + 32), (24, 4, 1.4), 'leather')
-    for x in (-12.5, 11.5): b.cube('saddle', (x, top - 0.2, z0 + 18), (1, 4, 15), 'leather')
-    b.cube('saddle', (-16, top - 3, z0 + 5), (32, 0.6, 1), 'gold'); b.cube('saddle', (-16, top - 3, z0 + 39), (32, 0.6, 1), 'gold')
-    # packs: bags and a rolled tent hanging on both sides (shown only with a chest)
-    b.bone('packs', 'body', pivot=(0, top - 6, 0))
-    for s in (-1, 1):
-        x = s * 16 - (6 if s < 0 else 0)
-        b.cube('packs', (x, top - 16, z0 + 10), (6, 10, 9), 'leather'); b.cube('packs', (x, top - 15, z0 + 22), (6, 9, 9), 'cloth2')
-        b.cube('packs', (x + (0 if s > 0 else 0), top - 7, z0 + 10), (6, 1, 22), 'leather')
-    b.cube('packs', (-14, top + 0.2, z0 + 36), (28, 4, 4), 'cloth2')
-    b.save(M((96, 62, 38), (120, 84, 56), 'mane', shag=((96, 62, 38), 'shag'), skin=((70, 60, 56), 'skin'), hoof=((60, 50, 44), 'hoof'), horn=((236, 224, 196), 'horn'),
-             cloth=((150, 30, 36), 'cloth'), cloth2=((60, 90, 140), 'cloth'), leather=((110, 70, 40), 'skin'), gold=((220, 180, 60), 'metal')), big_anims(t, slow=1.8), scale_bounds=10)
+    b = Beast('mammoth', 256, 512)
+    y0 = 24
+    b.bone('root'); b.bone('body', 'root', pivot=(0, y0 + 12, 0))
+    H = 'shag'
+    b.cube('body', (-14, y0 + 2, -20), (28, 22, 22), H)                     # front body
+    b.cube('body', (-13.5, y0 + 2, 2), (27, 19, 18), H)                     # the back slopes down
+    b.cube('body', (-12, y0 + 24, -20), (24, 6, 18), H)                     # shoulder hump
+    b.cube('body', (-9, y0 + 30, -18), (18, 4, 12), H)
+    b.cube('body', (-6, y0 + 34, -16), (12, 2, 7), H)
+    b.cube('body', (-12, y0 + 21, -2), (24, 4, 12), H)                      # slope
+    b.cube('body', (-11, y0 + 4, 19.6), (22, 15, 2.6), H)                   # rump
+    b.cube('body', (-12, y0, -16), (24, 2.5, 32), H)                        # belly
+    b.cube('body', (-12, y0 + 3, -22.4), (24, 22, 2.6), H)                  # chest
+    r = __import__('random').Random(7)
+    for sx in (-1, 1):                                                       # long hair skirts down the flanks
+        for z in range(-20, 19, 3):
+            ln = 9 + r.random() * 4
+            b.cube('body', (sx * 14.1 - (1.6 if sx > 0 else 0) + sx * 0.8, y0 + 4 - ln, z), (1.6, ln, 3.4), 'hair')
+    for x in range(-12, 12, 3):                                              # chest beard and the rear fringe
+        ln = 10 + r.random() * 5
+        b.cube('body', (x, y0 + 6 - ln, -23.6), (3.2, ln, 1.6), 'hair')
+        b.cube('body', (x, y0 + 8 - 8, 21.4), (3.2, 8 + r.random() * 3, 1.4), 'hair')
+    pachy_legs(b, y0, (('fl', -8, -13.5), ('fr', 8, -13.5), ('bl', -8, 13.5), ('br', 8, 13.5)), 9, H, 'foot', 'nail', hair='hair')
+    b.bone('neck', 'body', pivot=(0, y0 + 22, -21))
+    b.bone('head', 'neck', pivot=(0, y0 + 22, -21))
+    b.cube('head', (-8, y0 + 10, -32), (16, 18, 11), H)                     # skull
+    b.cube('head', (-6.5, y0 + 28, -31), (13, 6, 9), H)                     # the high domed crown
+    b.cube('head', (-4.5, y0 + 34, -30), (9, 3, 6), H)
+    b.cube('head', (-8.8, y0 + 11, -30), (17.6, 8, 7), H)                   # cheeks
+    b.cube('head', (-5.5, y0 + 6, -34.4), (11, 12, 2.6), 'face')            # face
+    for sx in (-1, 1):
+        b.cube('head', (sx * 9.2 - (1.4 if sx > 0 else 0) + sx * 0.4, y0 + 4, -31), (1.4, 12, 8), 'hair')   # cheek fringe
+    b.cube('head', (-7, y0 + 27, -21.6), (14, 9, 1.6), 'hair')              # mane down the back of the crown
+    b.cube('head', (-6.5, y0 + 20, -32.6), (13, 1.6, 1.4), 'face')          # brow
+    for sx in (-1, 1):
+        b.cube('head', (sx * 4.8 - 0.6, y0 + 18, -32.3), (1.2, 1.1, 0.3), 'eye')
+        b.cube('head', (sx * 4.2 - 1.8, y0 + 5, -34.8), (3.6, 3.4, 2.4), 'face')  # tusk sheath
+        rod(b, 'head', [(sx * 4.2, y0 + 7, -34), (sx * 5.5, y0 + 0, -37), (sx * 8, y0 - 6, -42.5), (sx * 11, y0 - 8.5, -49), (sx * 12.6, y0 - 6.5, -56),
+                        (sx * 11.6, y0 - 1.5, -61.5), (sx * 8.6, y0 + 3.5, -63.5), (sx * 5.4, y0 + 6.5, -62.5)], 3.4, 1.4, 'horn')
+    b.bone('jaw', 'head', pivot=(0, y0 + 10, -28))
+    b.cube('jaw', (-4, y0 + 3.4, -32), (8, 4, 7), H)
+    b.cube('jaw', (-3, y0 + 7.1, -32.2), (6, 0.5, 0.4), 'mouth')
+    t = trunk_chain(b, 'head', [(0, y0 + 11, -34.8), (0, y0 + 5, -35.8), (0, y0 - 1, -36.4), (0, y0 - 7, -36.4), (0, y0 - 12.5, -36),
+                                (0, y0 - 17, -35.6), (0, y0 - 20, -36.8), (0, y0 - 21.4, -39.6)], 7, 3, 'face')
+    for sx, n in ((-1, 'earl'), (1, 'earr')):                                # small round furry ears (against the cold)
+        x = sx * 8.4
+        b.bone(n, 'head', pivot=(x, y0 + 24, -25))
+        b.cube(n, (x - (1.4 if sx > 0 else 0), y0 + 20, -26), (1.4, 5, 5), H, rot=(0, -sx * 20, 0), pivot=(x, y0 + 24, -26))
+    b.bone('tail', 'body', pivot=(0, y0 + 18, 22.4), rot=(-70, 0, 0))
+    b.cube('tail', (-0.9, y0 + 17.1, 22.4), (1.8, 1.8, 6), H)
+    b.bone('tail2', 'tail', pivot=(0, y0 + 18, 28.2), rot=(-6, 0, 0))
+    b.cube('tail2', (-1.4, y0 + 16.6, 28), (2.8, 2.8, 3.4), 'hair')
+    # saddle (shown only when saddled): the driver sits up on the hump, three more on a howdah behind it
+    b.bone('saddle', 'body', pivot=(0, y0 + 30, 0))
+    b.cube('saddle', (-9.6, y0 + 34, -18.6), (19.2, 0.6, 13.2), 'cloth')            # blanket over the hump
+    for sx in (-1, 1):
+        b.cube('saddle', (sx * 12.3 - (0.6 if sx > 0 else 0), y0 + 18, -19.4), (0.6, 12, 16), 'cloth')
+        b.cube('saddle', (sx * 12.3 - (0.6 if sx > 0 else 0), y0 + 18, -19.6), (0.6, 0.6, 16.4), 'gold')
+    b.cube('saddle', (-5, y0 + 36, -16), (10, 1.6, 8), 'leather')                     # driver's seat
+    b.cube('saddle', (-5, y0 + 37.6, -8.8), (10, 3, 1.2), 'leather')
+    b.cube('saddle', (-12.5, y0 + 25, -2.5), (25, 2.2, 19), 'wood')                    # howdah floor
+    for x in (-12.5, 11.5):
+        b.cube('saddle', (x, y0 + 27.2, -2.5), (1, 3, 19), 'wood')
+        b.cube('saddle', (x, y0 + 13, 1), (1, 12, 1.2), 'wood')                        # posts on the flanks
+        b.cube('saddle', (x, y0 + 13, 12), (1, 12, 1.2), 'wood')
+    b.cube('saddle', (-12.5, y0 + 27.2, 15.5), (25, 3, 1), 'wood')
+    b.cube('saddle', (-12, y0 + 27.2, -2.4), (24, 1.6, 9), 'cloth')                   # cushions
+    b.cube('saddle', (-5, y0 + 27.2, 8.4), (10, 1.6, 7), 'cloth')
+    b.cube('saddle', (-13, y0 + 24.4, -3), (26, 0.6, 20), 'gold')
+    SEATS_Y['front'] = (y0 + 37.6) / 16 - 0.05; SEATS_Y['back'] = (y0 + 28.8) / 16 - 0.05
+    # packs (shown only with a chest): bags and a rolled tent
+    b.bone('packs', 'body', pivot=(0, y0 + 16, 0))
+    for sx in (-1, 1):
+        x = sx * 14.6 - (6 if sx < 0 else 0) + sx * 0.6
+        b.cube('packs', (x, y0 + 8, 1), (6, 10, 8), 'leather'); b.cube('packs', (x, y0 + 9, 10), (6, 9, 8), 'cloth2')
+        b.cube('packs', (x, y0 + 18, 1), (6, 1, 17), 'leather')
+    b.cube('packs', (-13, y0 + 21.4, 17), (26, 4, 4), 'cloth2')
+    brown = (98, 62, 38)
+    b.save(M(brown, (120, 84, 56), 'shag', shag=(brown, 'shag'), hair=(dark(brown, 0.82), 'mane'), face=((72, 50, 36), 'shag'), foot=((52, 44, 40), 'skin'),
+             nail=((150, 140, 120), 'horn'), horn=((236, 224, 196), 'horn'), cloth=((150, 30, 36), 'cloth'), cloth2=((60, 90, 140), 'cloth'),
+             leather=((110, 70, 40), 'skin'), wood=((120, 84, 50), 'skin'), gold=((220, 180, 60), 'metal'), eye=((10, 10, 10), 'eye')), big_anims(t, slow=1.8), scale_bounds=10)
+    print('mammoth seats', SEATS_Y)
 
 
 # ---------------------------------------------------------------------- the sea

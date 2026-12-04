@@ -40,7 +40,7 @@ public class Mammoth extends AbstractChestedHorse implements GeoEntity {
     static final RawAnimation IDLE = RawAnimation.begin().thenLoop("misc.idle"), WALK = RawAnimation.begin().thenLoop("move.walk"), RUN = RawAnimation.begin().thenLoop("move.run");
     private final AnimatableInstanceCache cache = GeckoLibUtil.createInstanceCache(this);
     /** seats: x (right), y (up), z (forward) in blocks */
-    static final float[][] SEATS = {{0f, 3.85f, 0.85f}, {0.45f, 3.85f, -0.1f}, {-0.45f, 3.85f, -0.1f}, {0f, 3.9f, -0.75f}};
+    static final float[][] SEATS = {{0f, 3.8f, 0.75f}, {0.45f, 3.25f, -0.12f}, {-0.45f, 3.25f, -0.12f}, {0f, 3.25f, -0.74f}};
 
     public Mammoth(EntityType<? extends AbstractChestedHorse> type, Level level) { super(type, level); }
 

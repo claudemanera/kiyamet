@@ -32,7 +32,22 @@ public class Builder {
 
     public Builder(ServerLevel l, BlockPos origin, long seed) { this.l = l; this.o = origin; this.r = new Random(seed); }
 
-    public static BlockState b(String id) { return BuiltInRegistries.BLOCK.getValue(Identifier.parse(id)).defaultBlockState(); }
+    /** a block by id, optionally with properties: "quartz_stairs[facing=west]" */
+    public static BlockState b(String id) {
+        int br = id.indexOf('[');
+        BlockState st = BuiltInRegistries.BLOCK.getValue(Identifier.parse(br < 0 ? id : id.substring(0, br))).defaultBlockState();
+        if (br < 0) return st;
+        for (String kv : id.substring(br + 1, id.length() - 1).split(",")) {
+            String[] p = kv.split("=");
+            var prop = st.getBlock().getStateDefinition().getProperty(p[0].trim());
+            if (prop != null) st = with(st, prop, p[1].trim());
+        }
+        return st;
+    }
+
+    static <T extends Comparable<T>> BlockState with(BlockState s, net.minecraft.world.level.block.state.properties.Property<T> p, String v) {
+        return p.getValue(v).map(val -> s.setValue(p, val)).orElse(s);
+    }
 
     public void set(int x, int y, int z, BlockState s) { ops.add(new long[]{o.getX() + x, o.getY() + y, o.getZ() + z}); states.add(s); }
 

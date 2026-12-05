@@ -83,6 +83,44 @@ public final class ModBlocks {
     public static final Block PLATE = reg("plate", com.kiyamet.food.PlateBlock::new,
             BlockBehaviour.Properties.of().mapColor(MapColor.SNOW).strength(0.4f).sound(SoundType.DECORATED_POT).noOcclusion());
 
+    // 2.5: the Moon
+    public static final Block MOON_REGOLITH = reg("moon_regolith", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GRAY).strength(0.6f).sound(SoundType.SAND));
+    public static final Block MOON_ROCK = reg("moon_rock", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(1.6f, 6f).sound(SoundType.TUFF).requiresCorrectToolForDrops());
+    public static final Block MOON_BASALT = reg("moon_basalt", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_GRAY).strength(1.8f, 6f).sound(SoundType.BASALT).requiresCorrectToolForDrops());
+    public static final Block MOON_ROCK_BRICKS = reg("moon_rock_bricks", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(2f, 6f).sound(SoundType.TUFF_BRICKS).requiresCorrectToolForDrops());
+    public static final Block POLISHED_MOON_ROCK = reg("polished_moon_rock", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(2f, 6f).sound(SoundType.POLISHED_TUFF).requiresCorrectToolForDrops());
+    public static final Block MOON_IRON_ORE = reg("moon_iron_ore", p -> new net.minecraft.world.level.block.DropExperienceBlock(net.minecraft.util.valueproviders.UniformInt.of(1, 3), p),
+            BlockBehaviour.Properties.of().mapColor(MapColor.STONE).strength(3f, 6f).sound(SoundType.TUFF).requiresCorrectToolForDrops());
+    public static final Block HELIUM_ORE = reg("helium_ore", p -> new net.minecraft.world.level.block.DropExperienceBlock(net.minecraft.util.valueproviders.UniformInt.of(2, 5), p),
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_BLUE).strength(3f, 6f).sound(SoundType.AMETHYST).requiresCorrectToolForDrops().lightLevel(s -> 7));
+    public static final Block MOON_CRYSTAL_ORE = reg("moon_crystal_ore", p -> new net.minecraft.world.level.block.DropExperienceBlock(net.minecraft.util.valueproviders.UniformInt.of(4, 8), p),
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).strength(4.5f, 8f).sound(SoundType.AMETHYST).requiresCorrectToolForDrops().lightLevel(s -> 5));
+    public static final Block METEORITE = reg("meteorite", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(5f, 12f).sound(SoundType.ANCIENT_DEBRIS).requiresCorrectToolForDrops());
+    public static final Block MOON_IRON_BLOCK = reg("moon_iron_block", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5f, 8f).sound(SoundType.METAL).requiresCorrectToolForDrops());
+    public static final Block LAUNCH_PAD = reg("launch_pad", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(5f, 12f).sound(SoundType.METAL).requiresCorrectToolForDrops());
+    public static final Block ROCKET_ASSEMBLY_TABLE = reg("rocket_assembly_table", com.kiyamet.space.AssemblyTableBlock::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4f, 8f).sound(SoundType.METAL).noOcclusion());
+    public static final Block OXYGEN_GENERATOR = reg("oxygen_generator", com.kiyamet.space.OxygenGeneratorBlock::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(4f, 8f).sound(SoundType.METAL).lightLevel(s -> 8));
+    public static final Block HULL_BREACH = reg("hull_breach", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(-1f, 3600000f).sound(SoundType.METAL).noLootTable().lightLevel(s -> 4));
+    public static final Block CAPSULE_WALL = reg("capsule_wall", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.SNOW).strength(-1f, 3600000f).sound(SoundType.METAL).noLootTable());
+    public static final Block CAPSULE_WINDOW = reg("capsule_window", net.minecraft.world.level.block.TransparentBlock::new,
+            BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).strength(-1f, 3600000f).noLootTable().noOcclusion());
+    public static final Block CAPSULE_LIGHT = reg("capsule_light", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.SNOW).strength(-1f, 3600000f).sound(SoundType.METAL).noLootTable().lightLevel(s -> 15));
+    public static final Block CAPSULE_PANEL = reg("capsule_panel", Block::new,
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).strength(-1f, 3600000f).sound(SoundType.METAL).noLootTable().lightLevel(s -> 6));
+
     private static Block reg(String name, Function<BlockBehaviour.Properties, Block> factory, BlockBehaviour.Properties props) {
         ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, Kiyamet.id(name));
         Block block = Registry.register(BuiltInRegistries.BLOCK, key, factory.apply(props.setId(key)));

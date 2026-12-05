@@ -1,6 +1,9 @@
 {
  "values": [
   "kiyamet:ruby_ore",
-  "kiyamet:deepslate_ruby_ore"
+  "kiyamet:deepslate_ruby_ore",
+  "kiyamet:moon_iron_ore",
+  "kiyamet:helium_ore",
+  "kiyamet:moon_crystal_ore"
  ]
 }

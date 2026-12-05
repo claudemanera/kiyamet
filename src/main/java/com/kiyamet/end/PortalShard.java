@@ -76,6 +76,8 @@ public final class PortalShard {
             for (BlockPos b : inside) l.setBlock(b, Blocks.END_PORTAL.defaultBlockState(), 3);
             if (!p.isCreative()) p.getMainHandItem().shrink(1);
             if (!unlimited) p.setAttached(OPENED, used + 1);
+            com.kiyamet.skill.SkillManager.addXp(p, com.kiyamet.skill.Skill.BUILDING, 500);
+            com.kiyamet.skill.SkillManager.addXp(p, com.kiyamet.skill.Skill.ENGINEERING, 200);
             BlockPos c = center(inside);
             l.playSound(null, c, SoundEvents.END_PORTAL_SPAWN, SoundSource.BLOCKS, 1f, 1f);
             l.sendParticles(ParticleTypes.PORTAL, c.getX() + 0.5, c.getY() + 0.6, c.getZ() + 0.5, 300, Math.sqrt(inside.size()) / 2, 0.5, Math.sqrt(inside.size()) / 2, 0.4);

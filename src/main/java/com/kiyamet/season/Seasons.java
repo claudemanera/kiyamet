@@ -253,7 +253,7 @@ public final class Seasons {
         }
         float fur = com.kiyamet.farm.Fur.warmth(p) + com.kiyamet.wild.WildAnimal.petWarmth(p);
         if (t < 15) t += leather * 3.5f + metal * 1f + fur;
-        else if (t > 24) t += leather * 1.5f + metal * 1.2f + com.kiyamet.farm.Fur.pieces(p) * 2.5f;   // fur in summer = sweating
+        else if (t > 24) t += leather * 1.5f + metal * 1.2f + com.kiyamet.farm.Fur.summerHeat(p);   // fur in summer = sweating (elephant hide cools)
         else t += fur * 0.3f;
         if (p.getVehicle() instanceof com.kiyamet.vehicle.VehicleEntity v && v.kind != com.kiyamet.vehicle.VehicleKind.ATV && v.kind != com.kiyamet.vehicle.VehicleKind.MOTORCYCLE)
             t = t + (20 - t) * 0.4f;                           // cars have heaters and shade

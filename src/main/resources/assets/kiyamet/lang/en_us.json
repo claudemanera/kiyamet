@@ -1112,5 +1112,15 @@
  "tooltip.kiyamet.rocket_engine_mk3": "Reaches the Moon on less fuel, safer",
  "biome.kiyamet.moon_highlands": "Lunar Highlands",
  "biome.kiyamet.moon_maria": "Lunar Mare",
- "biome.kiyamet.orbit": "Orbit"
+ "biome.kiyamet.orbit": "Orbit",
+ "item.kiyamet.elephant_hide": "Elephant Hide",
+ "item.kiyamet.mammoth_wool": "Mammoth Wool",
+ "item.kiyamet.shark_skin": "Shark Skin",
+ "item.kiyamet.walker_shark_hide": "Walker Shark Hide",
+ "item.kiyamet.whale_hide": "Whale Hide",
+ "tooltip.kiyamet.elephant_hide": "Right-click to line your armor|Summer: keeps you cool, you need less water",
+ "tooltip.kiyamet.mammoth_wool": "Right-click to line your armor|Winter: the warmest fur - blizzards can't freeze you|Shear a tamed mammoth for more",
+ "tooltip.kiyamet.shark_skin": "Right-click to line your armor|Spring: swim fast, hold your breath longer, run through floods",
+ "tooltip.kiyamet.walker_shark_hide": "Right-click to line your armor|Autumn: walkers lose interest in you",
+ "tooltip.kiyamet.whale_hide": "Right-click to line your armor|Autumn: warm, steady in storms, slow to thirst, breath for the deep"
 }

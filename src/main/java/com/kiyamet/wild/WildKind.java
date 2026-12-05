@@ -25,7 +25,7 @@ public enum WildKind {
     PITBULL   ("pitbull",      "Black Pitbull",  34, 9,   0.34, 0.7f, 0.85f, false, true, false, "",              ""),
     CAT       ("stray_cat",    "Stray Cat",      12,  3,   0.34, 0.5f, 0.6f, false, true,  false, "",              ""),
     // 2.4: elephants in the savanna - gentle in herds, terrible when angered
-    ELEPHANT  ("elephant",     "Elephant",       110, 15,  0.25, 2.6f, 3.4f, false, false, false, "",              "");
+    ELEPHANT  ("elephant",     "Elephant",       110, 15,  0.25, 2.6f, 3.4f, false, false, false, "",              "elephant_hide");
 
     public final String id, title, meat, pelt;
     public final double hp, damage, speed;

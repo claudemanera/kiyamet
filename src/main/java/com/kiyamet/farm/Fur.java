@@ -40,9 +40,16 @@ import net.minecraft.world.level.Level;
 public final class Fur {
     public enum Kind {
         WOLF("wolf_pelt", "Wolf Fur", 4f), FOX("fox_pelt", "Fox Fur", 4.5f), POLAR("polar_pelt", "Polar Bear Fur", 6f), SHEEP("sheepskin", "Sheepskin", 3.5f),
-        LION("lion_pelt", "Lion Fur", 5f), TIGER("tiger_pelt", "Tiger Fur", 5.5f), BEAR("bear_pelt", "Bear Fur", 7f), ICE_BEAR("ice_bear_pelt", "Ice Bear Fur", 9f);
-        public final String item, title; public final float warmth;
-        Kind(String item, String title, float warmth) { this.item = item; this.title = title; this.warmth = warmth; }
+        LION("lion_pelt", "Lion Fur", 5f), TIGER("tiger_pelt", "Tiger Fur", 5.5f), BEAR("bear_pelt", "Bear Fur", 7f), ICE_BEAR("ice_bear_pelt", "Ice Bear Fur", 9f),
+        // 2.5: furs of the new animals, each with its own gift and its own season
+        ELEPHANT("elephant_hide", "Elephant Hide", 3f, "Summer", "Keeps you cool and needing less water"),
+        MAMMOTH("mammoth_wool", "Mammoth Wool", 12f, "Winter", "The warmest fur there is - no blizzard can freeze you"),
+        SHARK("shark_skin", "Shark Skin", 2f, "Spring", "Fast in water, longer breath, swift in floods"),
+        WALKER_SHARK("walker_shark_hide", "Walker Shark Hide", 3f, "Autumn", "Smells like the dead - walkers lose interest in you"),
+        WHALE("whale_hide", "Whale Hide", 8f, "Autumn", "Blubber: warm, steady in storms, slow to thirst, breath for the deep");
+        public final String item, title, season, gift; public final float warmth;
+        Kind(String item, String title, float warmth) { this(item, title, warmth, "", ""); }
+        Kind(String item, String title, float warmth, String season, String gift) { this.item = item; this.title = title; this.warmth = warmth; this.season = season; this.gift = gift; }
         public String id() { return name().toLowerCase(); }
         static Kind byName(String n) { for (Kind k : values()) if (k.name().equals(n)) return k; return null; }
     }
@@ -93,6 +100,7 @@ public final class Fur {
         armor.set(DataComponents.EQUIPPABLE, with(eq, ResourceKey.create(EquipmentAssets.ROOT_ID, Kiyamet.id("fur_" + k.id() + "_" + path))));
         List<Component> lore = new ArrayList<>(armor.getOrDefault(DataComponents.LORE, ItemLore.EMPTY).lines());
         lore.add(Component.literal("❄ Lined with " + k.title + " (+" + fmt(k.warmth) + "°C in the cold)").withStyle(st -> st.withItalic(false).withColor(ChatFormatting.AQUA)));
+        if (!k.gift.isEmpty()) lore.add(Component.literal("❄ " + k.gift + " · strongest in " + k.season).withStyle(st -> st.withItalic(false).withColor(ChatFormatting.GOLD)));
         armor.set(DataComponents.LORE, new ItemLore(lore));
         return null;
     }
@@ -108,7 +116,7 @@ public final class Fur {
         Equippable eq = armor.get(DataComponents.EQUIPPABLE);
         if (eq != null) armor.set(DataComponents.EQUIPPABLE, with(eq, ResourceKey.create(EquipmentAssets.ROOT_ID, net.minecraft.resources.Identifier.parse(base))));
         List<Component> lore = new ArrayList<>();
-        for (Component c : armor.getOrDefault(DataComponents.LORE, ItemLore.EMPTY).lines()) if (!c.getString().startsWith("❄ Lined with")) lore.add(c);
+        for (Component c : armor.getOrDefault(DataComponents.LORE, ItemLore.EMPTY).lines()) if (!c.getString().startsWith("❄")) lore.add(c);
         if (lore.isEmpty()) armor.remove(DataComponents.LORE); else armor.set(DataComponents.LORE, new ItemLore(lore));
         ItemStack pelt = new ItemStack(com.kiyamet.registry.ModItems.get(k.item));
         if (!p.getInventory().add(pelt)) p.drop(pelt, false);
@@ -130,6 +138,57 @@ public final class Fur {
         return w;
     }
 
+    /** pieces of one kind of fur worn */
+    public static int pieces(LivingEntity p, Kind k) {
+        int n = 0;
+        for (EquipmentSlot es : new EquipmentSlot[]{EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET}) if (kind(p.getItemBySlot(es)) == k) n++;
+        return n;
+    }
+
+    static boolean season(ServerLevel l, String name) { return com.kiyamet.season.Seasons.season(l).name().equalsIgnoreCase(name); }
+
+    /** 2.5: thirst drain multiplier from furs (elephant and whale) */
+    public static float thirst(LivingEntity p) {
+        float m = 1f - 0.1f * pieces(p, Kind.ELEPHANT) - 0.05f * pieces(p, Kind.WHALE);
+        if (p.level() instanceof ServerLevel l && season(l, "Summer")) m -= 0.05f * pieces(p, Kind.ELEPHANT);
+        return Math.max(0.4f, m);
+    }
+
+    /** 2.5: heat from fur in hot weather - elephant hide cools you instead */
+    public static float summerHeat(LivingEntity p) {
+        int other = pieces(p) - pieces(p, Kind.ELEPHANT);
+        return other * 2.5f - pieces(p, Kind.ELEPHANT) * 2f;
+    }
+
+    static void gifts(ServerPlayer p) {
+        ServerLevel l = (ServerLevel) p.level();
+        int el = pieces(p, Kind.ELEPHANT), ma = pieces(p, Kind.MAMMOTH), sh = pieces(p, Kind.SHARK), ws = pieces(p, Kind.WALKER_SHARK), wh = pieces(p, Kind.WHALE);
+        if (el + ma + sh + ws + wh == 0) return;
+        if (ma >= 2) p.setTicksFrozen(0);
+        if (ma >= 4 && season(l, "Winter")) p.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.RESISTANCE, 60, 0, true, false, true));
+        if (el >= 4 && season(l, "Summer")) p.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.FIRE_RESISTANCE, 60, 0, true, false, true));
+        if (p.isInWater()) {
+            if (sh >= 2) p.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.DOLPHINS_GRACE, 60, season(l, "Spring") ? 1 : 0, true, false, true));
+            if (sh >= 3 || wh >= 3) p.setAirSupply(Math.min(p.getMaxAirSupply(), p.getAirSupply() + (sh >= 3 ? 30 : 20)));
+            if (wh >= 4) p.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.WATER_BREATHING, 60, 0, true, false, true));
+        }
+        if (sh >= 4 && com.kiyamet.season.Disasters.active(l.getServer().overworld()) == com.kiyamet.season.Disasters.Kind.FLOOD)
+            p.addEffect(new net.minecraft.world.effect.MobEffectInstance(net.minecraft.world.effect.MobEffects.SPEED, 60, 1, true, false, true));
+        if (wh >= 2) {
+            var kb = p.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.KNOCKBACK_RESISTANCE);
+            var id = Kiyamet.id("whale_steady");
+            boolean storm = com.kiyamet.season.Disasters.active(l.getServer().overworld()) == com.kiyamet.season.Disasters.Kind.TEMPEST || season(l, "Autumn");
+            if (kb != null && !kb.hasModifier(id)) kb.addTransientModifier(new net.minecraft.world.entity.ai.attributes.AttributeModifier(id, storm ? 0.6 : 0.3, net.minecraft.world.entity.ai.attributes.AttributeModifier.Operation.ADD_VALUE));
+        }
+        if (ws >= 2) {
+            // walkers near you forget you, unless you hit them
+            float chance = 0.12f * ws + (season(l, "Autumn") ? 0.15f : 0f);
+            for (net.minecraft.world.entity.Mob m : l.getEntitiesOfClass(net.minecraft.world.entity.Mob.class, p.getBoundingBox().inflate(12),
+                    m -> m instanceof net.minecraft.world.entity.monster.Enemy && m.getTarget() == p && m.getLastHurtByMob() != p))
+                if (l.random.nextFloat() < chance) m.setTarget(null);
+        }
+    }
+
     public static int pieces(LivingEntity p) {
         int n = 0;
         for (EquipmentSlot es : new EquipmentSlot[]{EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET}) if (kind(p.getItemBySlot(es)) != null) n++;
@@ -147,6 +206,42 @@ public final class Fur {
             level.playSound(null, player.blockPosition(), SoundEvents.SHEEP_SHEAR, SoundSource.PLAYERS, 1f, 1f);
             ((ServerPlayer) player).displayClientMessage(Component.literal("You took the fur off your armor.").withStyle(ChatFormatting.GRAY), true);
             return InteractionResult.SUCCESS;
+        });
+        // 2.5: the gifts of the new furs, once a second
+        net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents.END_SERVER_TICK.register(server -> {
+            if (server.getTickCount() % 20 != 9) return;
+            for (ServerPlayer p : server.getPlayerList().getPlayers()) {
+                var kb = p.getAttribute(net.minecraft.world.entity.ai.attributes.Attributes.KNOCKBACK_RESISTANCE);
+                if (kb != null) kb.removeModifier(Kiyamet.id("whale_steady"));
+                if (p.isAlive()) gifts(p);
+            }
+        });
+        // 2.5: shear a tamed mammoth for its wool, once every two days - no need to kill it
+        net.fabricmc.fabric.api.event.player.UseEntityCallback.EVENT.register((player, level, hand, ent, hit) -> {
+            if (!(ent instanceof com.kiyamet.sea.Mammoth m) || !m.isTamed() || !(level instanceof ServerLevel sl) || !player.getItemInHand(hand).is(Items.SHEARS)) return InteractionResult.PASS;
+            long day = sl.getDayTime() / 24000L;
+            String tag = m.getTags().stream().filter(t -> t.startsWith("wool_day_")).findFirst().orElse(null);
+            if (tag != null && day - Long.parseLong(tag.substring(9)) < 2) { player.displayClientMessage(Component.literal("Its wool hasn't grown back yet.").withStyle(ChatFormatting.GRAY), true); return InteractionResult.FAIL; }
+            if (tag != null) m.removeTag(tag);
+            m.addTag("wool_day_" + day);
+            m.spawnAtLocation(sl, new ItemStack(com.kiyamet.registry.ModItems.get("mammoth_wool"), 1 + sl.random.nextInt(2)));
+            sl.playSound(null, m.blockPosition(), SoundEvents.SHEEP_SHEAR, SoundSource.NEUTRAL, 1f, 0.7f);
+            player.getItemInHand(hand).hurtAndBreak(1, player, hand == InteractionHand.MAIN_HAND ? EquipmentSlot.MAINHAND : EquipmentSlot.OFFHAND);
+            if (player instanceof ServerPlayer sp) com.kiyamet.skill.SkillManager.addXp(sp, com.kiyamet.skill.Skill.FARMING, 60);
+            return InteractionResult.SUCCESS;
+        });
+        // 2.5: hides from the new animals
+        ServerLivingEntityEvents.AFTER_DEATH.register((e, src) -> {
+            if (!(e.level() instanceof ServerLevel level)) return;
+            String item = null; int n = 1; float chance = 0.75f;
+            if (e instanceof com.kiyamet.sea.Mammoth) { item = "mammoth_wool"; n = 2 + level.random.nextInt(2); chance = 1f; }
+            else if (e instanceof com.kiyamet.sea.SeaAnimal sa) switch (sa.kind) {
+                case SHARK -> item = "shark_skin";
+                case ZOMBIE_SHARK -> { item = "walker_shark_hide"; chance = 0.6f; }
+                case WHALE -> { item = "whale_hide"; n = 3; chance = 1f; }
+                default -> {}
+            }
+            if (item != null && level.random.nextFloat() < chance) e.spawnAtLocation(level, new ItemStack(com.kiyamet.registry.ModItems.get(item), n));
         });
         // pelts from animals
         ServerLivingEntityEvents.AFTER_DEATH.register((e, src) -> {

@@ -58,6 +58,7 @@ public final class Thirst {
         if (p.level().getBiome(p.blockPosition()).value().getBaseTemperature() > 1.5f) d *= 1.3f;
         if (p.level().dimension() == net.minecraft.world.level.Level.NETHER) d *= 2.5f;
         d *= 1f - Math.min(0.5f, com.kiyamet.skill.SkillManager.get(p).level(com.kiyamet.skill.Skill.SURVIVAL) / 2000f);   // survivors need less
+        d *= com.kiyamet.farm.Fur.thirst(p);                  // 2.5: elephant and whale hides
         return d;
     }
 

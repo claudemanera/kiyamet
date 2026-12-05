@@ -81,6 +81,7 @@ public final class Disasters {
         ServerLevel ow = server.overworld();
         Kind was = Kind.valueOf(ow.getAttachedOrElse(STATE, "NONE:0").split(":")[0]);
         ow.setAttached(STATE, "NONE:0");
+        if (was != Kind.NONE) com.kiyamet.skill.Skills24.survived(server);
         // the flood drains away
         for (BlockPos p : FLOODED) if (ow.isLoaded(p) && ow.getBlockState(p).is(Blocks.WATER)) ow.setBlock(p, Blocks.AIR.defaultBlockState(), 3);
         FLOODED.clear();
@@ -94,7 +95,8 @@ public final class Disasters {
                 net.minecraft.world.entity.EquipmentSlot.LEGS, net.minecraft.world.entity.EquipmentSlot.FEET}) {
             var s = p.getItemBySlot(slot);
             if (s.is(Items.LEATHER_HELMET) || s.is(Items.LEATHER_CHESTPLATE) || s.is(Items.LEATHER_LEGGINGS) || s.is(Items.LEATHER_BOOTS)
-                    || net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(s.getItem()).getPath().contains("fur")) n++;
+                    || net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(s.getItem()).getPath().contains("fur") || com.kiyamet.farm.Fur.kind(s) != null) n++;
+            if (com.kiyamet.farm.Fur.kind(s) == com.kiyamet.farm.Fur.Kind.MAMMOTH) return true;          // mammoth wool laughs at blizzards
         }
         return n >= 2;
     }

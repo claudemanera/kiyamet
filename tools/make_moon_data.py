@@ -130,4 +130,5 @@ w(f'{R}polished_moon_rock.json', {"type": "minecraft:smelting", "category": "blo
 w(f'{R}moon_rock_bricks.json', {"type": "minecraft:crafting_shaped", "category": "building", "pattern": ["##", "##"], "key": {"#": "kiyamet:polished_moon_rock"}, "result": {"id": "kiyamet:moon_rock_bricks", "count": 4}})
 w(f'{R}moon_iron_block.json', {"type": "minecraft:crafting_shaped", "category": "building", "pattern": ["###", "###", "###"], "key": {"#": "kiyamet:moon_iron_ingot"}, "result": {"id": "kiyamet:moon_iron_block"}})
 w(f'{R}moon_iron_from_block.json', {"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": ["kiyamet:moon_iron_block"], "result": {"id": "kiyamet:moon_iron_ingot", "count": 9}})
+w('c/tags/block/ores.json', {"replace": False, "values": ["kiyamet:moon_iron_ore", "kiyamet:helium_ore", "kiyamet:moon_crystal_ore"]})
 print('moon data ok')

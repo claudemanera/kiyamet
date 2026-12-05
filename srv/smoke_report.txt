@@ -1,0 +1,30 @@
+summoned OK: 190/83
+structures placed OK: 77/78
+problems: 5
+max heap per phase (MB): {'boot': 906, 'structures': 6022, 'structures-save': 6095, 'entities': 2803, 'sprint': 4630, 'reload': 970}
+
+[07:16:58] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[07:16:58] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[07:17:05] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[07:17:05] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+---
+[07:17:15] [Server thread/INFO]: Incorrect argument for command
+[07:17:15] [Server thread/INFO]: gamerule spawnRadius 0<--[HERE]
+### HEAP boot 906 MB
+[07:17:23] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [-3, -3] to [3, 3] to be force loaded
+---
+[07:20:16] [Server thread/INFO]: That position is not loaded
+[07:20:22] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 62] to [124, 68] for force loading
+### placed cathedral
+### HEAP structures 1073 MB
+---
+[07:34:50] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[07:34:51] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[07:34:58] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[07:34:58] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+---
+[07:50:10] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[07:50:11] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[07:50:18] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[07:50:18] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+---

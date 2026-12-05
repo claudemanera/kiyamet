@@ -1,0 +1,14 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "kiyamet:space_suit"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "kiyamet:space_suit"
+   }
+  ]
+ }
+}

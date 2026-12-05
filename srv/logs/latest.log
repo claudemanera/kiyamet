@@ -1,0 +1,508 @@
+[07:50:10] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.18.4
+[07:50:10] [main/WARN]: Warnings were found!
+ - Mod 'The Walking Dead' (kiyamet) 2.6.0 recommends any version of xaerominimap, which is missing!
+	 - You should install any version of xaerominimap for the optimal experience.
+ - Mod 'The Walking Dead' (kiyamet) 2.6.0 recommends any version of xaeroworldmap, which is missing!
+	 - You should install any version of xaeroworldmap for the optimal experience.
+[07:50:10] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.141.6+1.21.11
+	   |-- fabric-api-base 1.0.5+4ebb5c083e
+	   |-- fabric-api-lookup-api-v1 1.6.114+20dc27073e
+	   |-- fabric-biome-api-v1 17.1.1+4fc5413f3e
+	   |-- fabric-block-api-v1 1.1.10+4ebb5c083e
+	   |-- fabric-block-view-api-v2 1.0.39+4ebb5c083e
+	   |-- fabric-command-api-v2 2.4.7+6b42a6003e
+	   |-- fabric-content-registries-v0 10.2.14+4fc5413f3e
+	   |-- fabric-convention-tags-v1 2.1.55+7f945d5b3e
+	   |-- fabric-convention-tags-v2 2.17.3+8ef948ba3e
+	   |-- fabric-crash-report-info-v1 0.3.23+4ebb5c083e
+	   |-- fabric-data-attachment-api-v1 1.8.48+eed0806f3e
+	   |-- fabric-data-generation-api-v1 23.5.0+88d7da613e
+	   |-- fabric-dimensions-v1 4.0.28+4fc5413f3e
+	   |-- fabric-entity-events-v1 3.1.1+1d0ab4303e
+	   |-- fabric-events-interaction-v0 4.1.1+3b89ecf63e
+	   |-- fabric-game-rule-api-v1 2.0.3+4fc5413f3e
+	   |-- fabric-item-api-v1 11.6.0+67f17bb43e
+	   |-- fabric-item-group-api-v1 4.2.36+4fc5413f3e
+	   |-- fabric-key-binding-api-v1 1.1.7+4fc5413f3e
+	   |-- fabric-lifecycle-events-v1 2.6.15+4ebb5c083e
+	   |-- fabric-loot-api-v2 3.0.73+3f89f5a53e
+	   |-- fabric-loot-api-v3 2.0.20+78c8b4663e
+	   |-- fabric-message-api-v1 6.1.12+4ebb5c083e
+	   |-- fabric-model-loading-api-v1 6.0.15+4fc5413f3e
+	   |-- fabric-networking-api-v1 5.1.6+6b6d71a53e
+	   |-- fabric-object-builder-api-v1 21.1.40+4fc5413f3e
+	   |-- fabric-particles-v1 4.2.12+4fc5413f3e
+	   |-- fabric-recipe-api-v1 8.2.4+4ebb5c083e
+	   |-- fabric-registry-sync-v0 6.2.6+1718722b3e
+	   |-- fabric-renderer-api-v1 8.0.3+f4ffd2e53e
+	   |-- fabric-renderer-indigo 5.0.3+f4ffd2e53e
+	   |-- fabric-rendering-fluids-v1 3.1.43+4ebb5c083e
+	   |-- fabric-rendering-v1 16.2.10+0290ad933e
+	   |-- fabric-resource-conditions-api-v1 5.0.35+4fc5413f3e
+	   |-- fabric-resource-loader-v0 3.3.4+4fc5413f3e
+	   |-- fabric-resource-loader-v1 1.0.10+78c8b4663e
+	   |-- fabric-screen-api-v1 3.1.7+4ebb5c083e
+	   |-- fabric-screen-handler-api-v1 1.3.162+4fc5413f3e
+	   |-- fabric-serialization-api-v1 1.0.5+4ebb5c083e
+	   |-- fabric-sound-api-v1 1.0.51+4fc5413f3e
+	   |-- fabric-tag-api-v1 1.3.0+88d7da613e
+	   |-- fabric-transfer-api-v1 6.0.25+4fc5413f3e
+	   \-- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
+	- fabricloader 0.18.4
+	   \-- mixinextras 0.5.0
+	- geckolib 5.4.4
+	- java 21
+	- kiyamet 2.6.0
+	- minecraft 1.21.11
+[07:50:10] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/work/kiyamet/kiyamet/srv/libraries/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[07:50:10] [main/INFO]: Compatibility level set to JAVA_21
+[07:50:10] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[07:50:11] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[07:50:18] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[07:50:18] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[07:50:20] [main/INFO]: Loaded 1536 recipes
+[07:50:20] [main/INFO]: Loaded 1584 advancements
+[07:50:20] [main/INFO]: Applied 1321 biome modifications to 61 of 68 new biomes in 20.07 ms
+[07:50:20] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[07:50:20] [Server thread/INFO]: Loading properties
+[07:50:20] [Server thread/INFO]: Default game type: SURVIVAL
+[07:50:20] [Server thread/INFO]: Generating keypair
+[07:50:20] [Server thread/INFO]: Starting Minecraft server on *:25565
+[07:50:20] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[07:50:20] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[07:50:20] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[07:50:20] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[07:50:20] [Server thread/INFO]: Preparing level "world"
+[07:50:21] [Server thread/INFO]: Loading 1124 persistent chunks...
+[07:50:21] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:22] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:22] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:23] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:23] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:26] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:26] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:26] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:26] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:26] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:26] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:27] [Server thread/INFO]: Preparing spawn area: 0%
+[07:50:27] [Server thread/INFO]: Preparing spawn area: 1%
+[07:50:28] [Server thread/INFO]: Preparing spawn area: 1%
+[07:50:28] [Server thread/INFO]: Preparing spawn area: 1%
+[07:50:29] [Server thread/INFO]: Preparing spawn area: 1%
+[07:50:29] [Server thread/INFO]: Preparing spawn area: 36%
+[07:50:30] [Server thread/INFO]: Preparing spawn area: 66%
+[07:50:30] [Server thread/INFO]: Time elapsed: 8833 ms
+[07:50:30] [Server thread/INFO]: Done (9.544s)! For help, type "help"
+[07:50:30] [Server thread/INFO]: No chunks were marked for force loading
+[07:50:35] [Server thread/INFO]: The game is sprinting
+[07:50:40] [Server thread/INFO]: Sprint completed with 109 ticks per second, or 9.17 ms per tick
+[07:50:45] [Server thread/INFO]: Jade [Lv 34] has the following entity data: 57.4f
+[07:50:45] [Server thread/INFO]: The Sky Herald has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Deer has the following entity data: 16.0f
+[07:50:45] [Server thread/INFO]: Zeke [Lv 62] has the following entity data: 110.25f
+[07:50:45] [Server thread/INFO]: Finn [Lv 115] has the following entity data: 146.5f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Owen [Lv 48] has the following entity data: 72.8f
+[07:50:45] [Server thread/INFO]: Nora [Lv 28] has the following entity data: 50.8f
+[07:50:45] [Server thread/INFO]: Flame Lord has the following entity data: 900.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 54.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: The Hive Matriarch has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 56.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Tank has the following entity data: 70.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: The Void Tyrant has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Rosa [Lv 49] has the following entity data: 73.9f
+[07:50:45] [Server thread/INFO]: Doctor has the following entity data: 11.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: The Star Warden has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Ambulance has the following entity data: 77.0409f
+[07:50:45] [Server thread/INFO]: Armored SUV has the following entity data: 131.88f
+[07:50:45] [Server thread/INFO]: ATV has the following entity data: 40.0f
+[07:50:45] [Server thread/INFO]: Walker Crocodile has the following entity data: 70.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: The Dead Captain has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: The Hive Matriarch has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: The Star Warden has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Black Pitbull has the following entity data: 34.0f
+[07:50:45] [Server thread/INFO]: Walker Bear has the following entity data: 95.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[07:50:45] [Server thread/INFO]: Blind Listener has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Crawler has the following entity data: 16.0f
+[07:50:45] [Server thread/INFO]: Finn [Lv 34] has the following entity data: 57.4f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: Olivia [Lv 56] has the following entity data: 81.6f
+[07:50:45] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: The Dead Captain has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: Rottweiler has the following entity data: 36.0f
+[07:50:45] [Server thread/INFO]: Thunder Lord has the following entity data: 1000.0f
+[07:50:45] [Server thread/INFO]: The Void Tyrant has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Off-Road Jeep has the following entity data: 95.0f
+[07:50:45] [Server thread/INFO]: Panel Van has the following entity data: 85.0f
+[07:50:45] [Server thread/INFO]: School Bus has the following entity data: 150.0f
+[07:50:45] [Server thread/INFO]: Ashcombe 765 has the following entity data: 74.0f
+[07:50:45] [Server thread/INFO]: Liberty Stingfire has the following entity data: 76.0f
+[07:50:45] [Server thread/INFO]: Storm Lord has the following entity data: 700.0f
+[07:50:45] [Server thread/INFO]: Motorcycle has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Blaze Superbike has the following entity data: 42.0f
+[07:50:45] [Server thread/INFO]: Shark has the following entity data: 40.0f
+[07:50:45] [Server thread/INFO]: Walker Shark has the following entity data: 5.0f
+[07:50:45] [Server thread/INFO]: Ignar the Ember-Keeper has the following entity data: 80.0f
+[07:50:45] [Server thread/INFO]: The Star Warden has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Fire Truck has the following entity data: 200.0f
+[07:50:45] [Server thread/INFO]: Vortex Superbike has the following entity data: 40.0f
+[07:50:45] [Server thread/INFO]: Kessler GT-R4 has the following entity data: 72.0f
+[07:50:45] [Server thread/INFO]: Kessler Grandis has the following entity data: 85.0f
+[07:50:45] [Server thread/INFO]: Rabbit has the following entity data: 3.0f
+[07:50:45] [Server thread/INFO]: Core Warden has the following entity data: 993.0557f
+[07:50:45] [Server thread/INFO]: Lava Golem has the following entity data: 727.2797f
+[07:50:45] [Server thread/INFO]: Ignar the Ember-Keeper has the following entity data: 80.0f
+[07:50:45] [Server thread/INFO]: Ice Guardian has the following entity data: 107.36235f
+[07:50:45] [Server thread/INFO]: Shadow Lord has the following entity data: 850.0f
+[07:50:45] [Server thread/INFO]: Tank has the following entity data: 50.777233f
+[07:50:45] [Server thread/INFO]: Walker Wolf has the following entity data: 19.9332f
+[07:50:45] [Server thread/INFO]: The Time Keeper has the following entity data: 642.72046f
+[07:50:45] [Server thread/INFO]: Eli has the following entity data: 3.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 35.490242f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Maya [Lv 112] has the following entity data: 143.2f
+[07:50:45] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[07:50:45] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[07:50:45] [Server thread/INFO]: Tara [Lv 103] has the following entity data: 133.3f
+[07:50:45] [Server thread/INFO]: Rita [Lv 177] has the following entity data: 268.375f
+[07:50:45] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: The Butcher has the following entity data: 450.0f
+[07:50:45] [Server thread/INFO]: The Forgotten King has the following entity data: 700.0f
+[07:50:45] [Server thread/INFO]: Hive Mother has the following entity data: 800.0f
+[07:50:45] [Server thread/INFO]: Shadow Stalker has the following entity data: 550.0f
+[07:50:45] [Server thread/INFO]: The General has the following entity data: 900.0f
+[07:50:45] [Server thread/INFO]: The Deep Horror has the following entity data: 1012.9424f
+[07:50:45] [Server thread/INFO]: Sedan has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Assembly Mother has the following entity data: 966.93085f
+[07:50:45] [Server thread/INFO]: Frost Giant has the following entity data: 971.3895f
+[07:50:45] [Server thread/INFO]: Sedan has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Pickup Truck has the following entity data: 80.0f
+[07:50:45] [Server thread/INFO]: Police Cruiser has the following entity data: 56.672f
+[07:50:45] [Server thread/INFO]: Shelter Core has the following entity data: 300.0f
+[07:50:45] [Server thread/INFO]: Mission Board has the following entity data: 100.0f
+[07:50:45] [Server thread/INFO]: Moose has the following entity data: 50.0f
+[07:50:45] [Server thread/INFO]: Walker Lion has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Walker Tiger has the following entity data: 64.0f
+[07:50:45] [Server thread/INFO]: Walker Deer has the following entity data: 34.0f
+[07:50:45] [Server thread/INFO]: The Void Tyrant has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: The Sky Herald has the following entity data: 1024.0f
+[07:50:45] [Server thread/INFO]: Crocodile has the following entity data: 45.0f
+[07:50:45] [Server thread/INFO]: Walker Deer has the following entity data: 34.0f
+[07:50:45] [Server thread/INFO]: Vento Aurora has the following entity data: 80.0f
+[07:50:45] [Server thread/INFO]: Kessler Terra has the following entity data: 115.0f
+[07:50:45] [Server thread/INFO]: Lion has the following entity data: 40.0f
+[07:50:45] [Server thread/INFO]: Tiger has the following entity data: 44.0f
+[07:50:45] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: German Shepherd has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: Husky has the following entity data: 28.0f
+[07:50:45] [Server thread/INFO]: Shadow Lord has the following entity data: 850.0f
+[07:50:45] [Server thread/INFO]: Earth Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Marisol Tidesinger has the following entity data: 80.0f
+[07:50:45] [Server thread/INFO]: Taxi has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Muscle Car has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Vento Pista 7 has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Vento Aurora has the following entity data: 80.0f
+[07:50:45] [Server thread/INFO]: Toreno Fulmine V12 has the following entity data: 82.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Patient Zero has the following entity data: 400.0f
+[07:50:45] [Server thread/INFO]: Swamp Witch has the following entity data: 500.0f
+[07:50:45] [Server thread/INFO]: Armored Truck has the following entity data: 260.0f
+[07:50:45] [Server thread/INFO]: Velaro M8 Competition has the following entity data: 80.0f
+[07:50:45] [Server thread/INFO]: Viper GT has the following entity data: 70.0f
+[07:50:45] [Server thread/INFO]: Velaro M8 Competition has the following entity data: 80.0f
+[07:50:45] [Server thread/INFO]: Ice Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Phantom RS has the following entity data: 66.0f
+[07:50:45] [Server thread/INFO]: Falcon Turbo has the following entity data: 72.0f
+[07:50:45] [Server thread/INFO]: Toreno Ursa has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Blind Listener has the following entity data: 26.0f
+[07:50:45] [Server thread/INFO]: Blind Listener has the following entity data: 26.0f
+[07:50:45] [Server thread/INFO]: German Shepherd has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: German Shepherd has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Woolly Mammoth has the following entity data: 160.0f
+[07:50:45] [Server thread/INFO]: Rescue Helicopter has the following entity data: 120.0f
+[07:50:45] [Server thread/INFO]: Speedboat has the following entity data: 70.0f
+[07:50:45] [Server thread/INFO]: Eli has the following entity data: 2.0f
+[07:50:45] [Server thread/INFO]: Yacht has the following entity data: 220.0f
+[07:50:45] [Server thread/INFO]: Ella [Lv 56] has the following entity data: 81.6f
+[07:50:45] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[07:50:45] [Server thread/INFO]: Screamer has the following entity data: 16.0f
+[07:50:45] [Server thread/INFO]: Mack [Lv 64] has the following entity data: 90.4f
+[07:50:45] [Server thread/INFO]: Carla [Lv 60] has the following entity data: 86.0f
+[07:50:45] [Server thread/INFO]: Crawler has the following entity data: 16.0f
+[07:50:45] [Server thread/INFO]: Blind Listener has the following entity data: 26.0f
+[07:50:45] [Server thread/INFO]: Amira [Lv 16] has the following entity data: 37.6f
+[07:50:45] [Server thread/INFO]: Nash [Lv 109] has the following entity data: 139.9f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Kessler Terra has the following entity data: 115.0f
+[07:50:45] [Server thread/INFO]: Whale has the following entity data: 220.0f
+[07:50:45] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Crater Crawler has the following entity data: 34.0f
+[07:50:45] [Server thread/INFO]: Regolith Golem has the following entity data: 140.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Deer has the following entity data: 16.0f
+[07:50:45] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 22.086079f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 69] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 5] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 64] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Doctor has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Doctor has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Screamer has the following entity data: 16.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[07:50:45] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[07:50:45] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 53.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 55.0f
+[07:50:45] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 55.0f
+[07:50:45] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Stray Cat has the following entity data: 12.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 38.356323f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Doctor has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 102] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Toxic has the following entity data: 22.0f
+[07:50:45] [Server thread/INFO]: Doctor has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[07:50:45] [Server thread/INFO]: Parrot has the following entity data: 6.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 1.8267107f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 53] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Survivor Guard [Lv 89] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Kane [Lv 5] has the following entity data: 25.5f
+[07:50:45] [Server thread/INFO]: Kane [Lv 69] has the following entity data: 95.9f
+[07:50:45] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[07:50:45] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[07:50:45] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[07:50:45] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 38.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 33.0f
+[07:50:45] [Server thread/INFO]: Elena [Lv 21] has the following entity data: 43.1f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 91] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 53] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Survivor Guard [Lv 89] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 91] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Zombie Nautilus has the following entity data: 15.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[07:50:45] [Server thread/INFO]: Doctor has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Nurse Zombie has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 78] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 27.508804f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Opal [Lv 64] has the following entity data: 45.58967f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 56.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 111] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Survivor Guard [Lv 164] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Lila [Lv 69] has the following entity data: 119.875f
+[07:50:45] [Server thread/INFO]: Police Officer has the following entity data: 24.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Drowned has the following entity data: 14.359999f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Goat has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Parrot has the following entity data: 6.0f
+[07:50:45] [Server thread/INFO]: Parrot has the following entity data: 6.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 22.364159f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 51.0f
+[07:50:45] [Server thread/INFO]: Silas has the following entity data: 18.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[07:50:45] [Server thread/INFO]: Survivor [Lv 65] has the following entity data: 20.0f
+[07:50:45] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[07:50:45] [Server thread/INFO]: Tank has the following entity data: 70.0f
+[07:50:45] [Server thread/INFO]: Police Officer has the following entity data: 24.0f
+[07:50:45] [Server thread/INFO]: Police Officer has the following entity data: 24.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[07:50:45] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Jade'/1, l='ServerLevel[world]', x=-373.62, y=134.00, z=-364.48] died: Jade [Lv 34] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Zeke'/8, l='ServerLevel[world]', x=-366.30, y=137.75, z=-363.74] died: Zeke [Lv 62] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Finn'/9, l='ServerLevel[world]', x=-335.18, y=126.00, z=-378.51] died: Finn [Lv 115] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Owen'/12, l='ServerLevel[world]', x=-367.24, y=141.00, z=-384.48] died: Owen [Lv 48] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Nora'/13, l='ServerLevel[world]', x=-363.51, y=141.00, z=-379.78] died: Nora [Lv 28] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Rosa'/47, l='ServerLevel[world]', x=-730.21, y=158.00, z=-412.56] died: Rosa [Lv 49] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Finn'/86, l='ServerLevel[world]', x=-383.77, y=137.00, z=-389.23] died: Finn [Lv 34] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Olivia'/93, l='ServerLevel[world]', x=-363.48, y=141.00, z=-404.49] died: Olivia [Lv 56] was killed
+[07:50:48] [Server thread/INFO]: Named entity KZombie['Eli'/170, l='ServerLevel[world]', x=1.30, y=101.00, z=-11.50] died: Eli was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Maya'/175, l='ServerLevel[world]', x=-714.26, y=132.00, z=-389.58] died: Maya [Lv 112] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Tara'/186, l='ServerLevel[world]', x=-383.71, y=138.00, z=-408.83] died: Tara [Lv 103] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Rita'/190, l='ServerLevel[world]', x=-359.22, y=160.00, z=-429.50] died: Rita [Lv 177] was killed
+[07:50:48] [Server thread/INFO]: Named entity KZombie['Eli'/277, l='ServerLevel[world]', x=-7.37, y=101.00, z=-18.37] died: Eli was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Ella'/290, l='ServerLevel[world]', x=-715.49, y=155.00, z=-415.69] died: Ella [Lv 56] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Mack'/293, l='ServerLevel[world]', x=-372.91, y=76.00, z=-346.49] died: Mack [Lv 64] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Carla'/294, l='ServerLevel[world]', x=-365.59, y=137.00, z=-370.18] died: Carla [Lv 60] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Amira'/297, l='ServerLevel[world]', x=-306.72, y=126.25, z=-392.85] died: Amira [Lv 16] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Nash'/298, l='ServerLevel[world]', x=-335.44, y=125.00, z=-393.22] died: Nash [Lv 109] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Kane'/427, l='ServerLevel[world]', x=-326.99, y=80.00, z=-464.02] died: Kane [Lv 5] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Kane'/428, l='ServerLevel[world]', x=-324.89, y=82.00, z=-464.02] died: Kane [Lv 69] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Elena'/437, l='ServerLevel[world]', x=-768.05, y=159.00, z=-422.59] died: Elena [Lv 21] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Opal'/539, l='ServerLevel[world]', x=64.05, y=97.00, z=-414.05] died: Opal [Lv 64] was killed
+[07:50:48] [Server thread/INFO]: Named entity HumanEntity['Lila'/545, l='ServerLevel[world]', x=-631.62, y=140.00, z=-335.93] died: Lila [Lv 69] was killed
+[07:50:48] [Server thread/INFO]: Named entity KZombie['Silas'/573, l='ServerLevel[world]', x=768.13, y=111.00, z=-362.16] died: Silas was killed
+[07:50:48] [Server thread/INFO]: Killed 582 entities
+[07:50:51] [Server thread/INFO]: The game is sprinting
+[07:50:53] [Server thread/INFO]: Sprint completed with 311 ticks per second, or 3.21 ms per tick
+[07:51:02] [Server thread/INFO]: Saving the game (this may take a moment!)
+[07:51:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[07:51:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[07:51:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (orbit): All chunks are saved
+[07:51:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[07:51:02] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[07:51:02] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[07:51:02] [Server thread/INFO]: Saved the game
+[07:51:12] [Server thread/INFO]: Stopping the server
+[07:51:12] [Server thread/INFO]: Stopping server
+[07:51:12] [Server thread/INFO]: Saving players
+[07:51:12] [Server thread/INFO]: Saving worlds
+[07:51:13] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[07:51:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[07:51:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/kiyamet:orbit
+[07:51:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[07:51:14] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/kiyamet:moon
+[07:51:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[07:51:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[07:51:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (orbit): All chunks are saved
+[07:51:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[07:51:14] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[07:51:14] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

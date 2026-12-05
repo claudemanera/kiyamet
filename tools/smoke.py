@@ -177,6 +177,32 @@ if p:
         cmd(p, 'forceload remove %d %d %d %d' % (x - 64, z - 64, x + 64, z + 64), 0.5)
         print('BUILT24', st, flush=True)
     cmd(p, 'execute if entity @e[type=kiyamet:void_tyrant,x=-1300,y=0,z=-1300,dx=2700,dy=400,dz=500] run say ROOST_BOSS_OK', 1)
+    # 2.6: the space center, a rocket on its pad, the lander, the rover; the Moon itself (terrain, craters, ores), its structures and the
+    # Dark Side Fortress with its boss; an element temple in the Nether and one on the End islands
+    cmd(p, 'forceload add 1400 -200 1500 -100', 3)
+    cmd(p, 'execute positioned 1450 100 -150 run twd buildspacecenter', 8)
+    cmd(p, 'summon kiyamet:rocket 1465 101 -150', 1)
+    cmd(p, 'summon kiyamet:lunar_lander 1440 101 -170', 1)
+    cmd(p, 'forceload remove 1400 -200 1500 -100', 0.5)
+    cmd(p, 'execute in kiyamet:moon run forceload add -64 -64 64 64', 12)
+    for i, st in enumerate(('moon_landing', 'moon_base', 'crater_mine', 'fallen_satellite', 'radio_telescope', 'moon_temple', 'dark_fortress')):
+        x = -480 + i * 160
+        cmd(p, 'execute in kiyamet:moon run forceload add %d -64 %d 64' % (x - 64, x + 64), 6)
+        cmd(p, 'execute in kiyamet:moon positioned %d 120 0 run twd moonbuild %s' % (x, st), 8)
+        cmd(p, 'execute in kiyamet:moon run forceload remove %d -64 %d 64' % (x - 64, x + 64), 0.5)
+        print('MOON_BUILT', st, flush=True)
+    for m in ('crater_crawler', 'regolith_golem', 'astronaut_zombie', 'dark_watcher'):
+        cmd(p, 'execute in kiyamet:moon run summon kiyamet:%s 10 120 10' % m, 0.5)
+    cmd(p, 'execute in kiyamet:moon run summon kiyamet:moon_rover 20 120 10', 0.5)
+    cmd(p, 'execute in kiyamet:moon if block 0 0 0 minecraft:bedrock run say MOON_BEDROCK_OK', 1)
+    cmd(p, 'execute in kiyamet:moon run forceload remove -64 -64 64 64', 1)
+    cmd(p, 'execute in minecraft:the_nether run forceload add 520 -80 680 80', 8)
+    cmd(p, 'execute in minecraft:the_nether positioned 600 72 0 run twd buildtemple flame', 25)
+    cmd(p, 'execute in minecraft:the_nether run forceload remove 520 -80 680 80', 1)
+    cmd(p, 'execute in minecraft:the_end run forceload add 1520 -80 1680 80', 8)
+    cmd(p, 'execute in minecraft:the_end positioned 1600 70 0 run twd buildtemple water', 25)
+    cmd(p, 'execute in minecraft:the_end run forceload remove 1520 -80 1680 80', 1)
+    print('BUILT26', flush=True)
     # 1.6 more: auto turret, thrown bombs, cars, eggs, cash
     cmd(p, 'summon kiyamet:auto_turret 2 101 -4', 0.5)
     cmd(p, 'summon kiyamet:thrown_bomb 2 104 -2 {Item:{id:"kiyamet:frag_grenade",count:1}}', 0.5)

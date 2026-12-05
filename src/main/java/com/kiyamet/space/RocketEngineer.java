@@ -129,7 +129,14 @@ public final class RocketEngineer {
             return false;
         });
 
-        CommandRegistrationCallback.EVENT.register((d, ctx, env) -> d.register(Commands.literal("twd").then(Commands.literal("spacecenter").executes(c -> {
+        CommandRegistrationCallback.EVENT.register((d, ctx, env) -> d.register(Commands.literal("twd").then(Commands.literal("buildspacecenter").executes(c -> {
+            if (c.getSource().getPlayer() != null && !c.getSource().getPlayer().isCreative()) return 0;
+            BlockPos at = BlockPos.containing(c.getSource().getPosition());
+            JOBS.add(plan(c.getSource().getLevel(), at).job());
+            spawn(c.getSource().getLevel(), at.offset(-9, 1, 0));
+            c.getSource().sendSuccess(() -> Component.literal("Building the space center at " + at.toShortString()), true);
+            return 1;
+        })).then(Commands.literal("spacecenter").executes(c -> {
             ServerLevel ow = c.getSource().getServer().overworld();
             BlockPos at = center(ow);
             ServerPlayer p = c.getSource().getPlayer();

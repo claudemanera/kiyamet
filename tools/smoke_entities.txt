@@ -58,3 +58,6 @@ zombie_shark
 whale
 mammoth
 elephant
+astronaut_zombie
+crater_crawler
+regolith_golem

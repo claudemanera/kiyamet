@@ -129,13 +129,48 @@ public final class TwdHelp {
                 "Düz zeminde obsidyenden kapalı bir halka yap (istediğin şekil, 64 bloğa kadar genişlik), içi boş olsun.",
                 "Parçayı eline al, halkaya sağ tıkla: içi End portalı olur. Üssüne kendi portalını kur!",
                 "Oyuncu başına en fazla 10 portal. Yaratılış Bilgesi olunca (bütün yetenekler 999) sınır kalkar.");
+        t("roket", "Roket ve Ay yolculuğu (2.6)", ChatFormatting.GOLD,
+                "Mühendislik 400 olunca telsizden Dr. Mira Kovac'ın sesini duyarsın: eski uzay merkezinin yerini söyler.",
+                "Mühendislik 500 ile ona konuş: yanına katılır ve sana Roket Montaj Masası'nı verir. Onsuz roket kalkmaz.",
+                "Masada yap: roket motoru (Mk I sadece deneme uçuşu, Mk II ve Mk III Ay'a gider), 3 yakıt tankı, 4 gövde, kapsül, burun, iniş bacakları.",
+                "Hepsiyle 'Roketi Birleştir'e bas. 3x3 fırlatma rampası kur, kiti ortasına koy: 40 blokluk roket dikilir.",
+                "Roket Yakıtı doldur (Mk II 8, Mk III 6). Mira yanındayken rokete sağ tıkla: 10'dan geri sayım ve kalkış!");
+        t("yolculuk", "10 günlük yolculuk (2.6)", ChatFormatting.AQUA,
+                "Kapsülde 1 gün yaklaşık 1 dakika sürer. Pencereden Dünya küçülür, Ay büyür.",
+                "Yolda arızalar çıkar: göktaşı gövdeyi deler (Metal Plaka ya da demirle yamala), oksijen sızar (kontrol paneline sağ tıkla),",
+                "  motor bozulur (Mühendislik 700 panelden tamir eder, yoksa Mira tamir eder), güneş fırtınası gelir (arkadaki korumalı odaya geç).",
+                "Ay'a inince iniş aracı bekler. Eve dönmek için 4 Helyum Yakıt Hücresi doldurup aynı şekilde kalkarsın.");
+        t("ay", "Ay (2.6)", ChatFormatting.WHITE,
+                "Düşük yerçekimi: 3 kat zıplarsın, düşme hasarı azdır. Gökyüzü simsiyah, yıldızlar hep görünür, gökte dev Dünya var.",
+                "Hava yok! Uzay giysisinin 4 parçasını giy. Oksijen tankını giysiye sağ tıklayıp tak (en fazla 3 tank):",
+                "  küçük tank 5 dk, büyük tank 20 dk, basınçlı tank 1 saat. 3 basınçlı tankla 3 saat dayanırsın. Hayatta Kalma yeteneği tüketimi azaltır.",
+                "Oksijen Jeneratörü 12 blok çevresini nefes alınır yapar, 6 blok içinde giysini doldurur.",
+                "Madenler: Ay Demiri, mavi parlayan Helyum-3, derinde mor Ay Kristali. Kraterlerde göktaşı blokları bulunur.");
+        t("ayyapilari", "Ay yapıları ve yaratıkları (2.6)", ChatFormatting.DARK_PURPLE,
+                "Yapılar: eski iniş alanı, cam kubbeli Ay üssü, helyum madeni, düşmüş uydu, dev radyo teleskop, antik Ay tapınağı.",
+                "Karanlık yüzde (çok batıda) Karanlık Yüz Kalesi var. Orada Karanlık Yüzün Gözcüsü (boss) bekler.",
+                "Yaratıklar: Astronot Walker, uzaktan sıçrayan Krater Sürüngeni, yere vurup havaya fırlatan Regolit Golemi.",
+                "Ay Gezgini (6 tekerlekli rover) Montaj Masası'nda yapılır, Helyum Yakıt Hücresiyle çalışır.",
+                "Ay ekipmanı: Ay Demiri kılıç, kazma, balta, kürek ve zırh (tam set: yüksek zıplama, yavaş düşme), Ay Bıçağı (vurduğunu havaya kaldırır), Kristal Kazma.");
+        t("elementler26", "14 element ve dünyaları (2.6)", ChatFormatting.LIGHT_PURPLE,
+                "Elementler sırayla kazanılır, ilki Alev. Bir öncekinin lordunu yenmeden sıradaki bilge konuşmaz, tapınak da mühürlü kalır.",
+                "Nether: Alev, Ateş, Duman, Gölge.   Dünya: Elektrik, Yıldırım, Şimşek.",
+                "End adaları: Su, Toprak, Buz, Metal.   Ay: Hava, Rüzgar, Ruh.",
+                "Yırtık Bilge Haritası her zaman sıradaki bilgeyi gösterir. Bilgeler istediklerini getirince tapınak haritasını verir.",
+                "/twd elements ile ilerlemeni ve sıradaki elementin nerede olduğunu gör.");
+        t("kurkler25", "Yeni kürkler (2.6)", ChatFormatting.GREEN,
+                "Fil Derisi, Mamut Yünü, Köpekbalığı Derisi, Walker Köpekbalığı Derisi, Balina Derisi. Diğer kürkler gibi zırhın üstüne kaplanır.",
+                "Fil (yaz): serinletir, susuzluğu azaltır. Mamut (kış): en sıcak kürk, tipi donduramaz. Evcil mamutu makasla 2 günde bir kırkabilirsin.",
+                "Köpekbalığı (ilkbahar): suda hızlı, uzun nefes, selde koşturur. Walker Köpekbalığı (sonbahar): zombiler seni kaybeder.",
+                "Balina (sonbahar): sıcak tutar, fırtınada itilmezsin, susuzluk yavaşlar, su altında nefes. Ne kadar çok parça giyersen o kadar güçlenir.");
         t("komutlar", "Komutlar", ChatFormatting.WHITE,
                 "/twd help - bu rehber   /skills - yetenekler   /twd date - tarih ve mevsim",
                 "/twd family - ailen   /twd gunname <isim> - silahına isim   /twd drive - otopilot",
                 "/twd mind - akıl/moral   /twd raidinfo - baskın bilgisi   /twd season - mevsim",
                 "Yaratıcı mod: /twd temple <element>, /twd sage <element>, /twd buildtemple <element>, /twd date set yyyy-aa-gg",
                 "Yaratıcı mod (2.2): /twd endfind <yapı>, /twd endbuild <yapı>, /twd buildwisdom, /twd ascend",
-                "Yaratıcı mod (2.4): /twd sitebuild <yapı>, /twd disaster <tür|stop>");
+                "Yaratıcı mod (2.4): /twd sitebuild <yapı>, /twd disaster <tür|stop>",
+                "2.6: /twd elements, /twd spacecenter, /twd moonfortress, yaratıcı: /twd moonbuild <yapı>, /twd unlockelements");
         t("tuslar", "Tuşlar", ChatFormatting.GRAY,
                 "K: yetenekler   P: süper güçler   H: yoldaşlar takip/bekle   G: grup paneli",
                 "R: silah doldur / eldiven taşı gücü   V: sonraki taş   B: walker bağırsağı sür (kamuflaj)",

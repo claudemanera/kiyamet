@@ -119,7 +119,7 @@ public final class TwdHelp {
                 "Tekne ve yat suda yüzer, karada çok yavaştır. Helikopter: baktığın yöne uçar, W gaz, bırakınca havada asılı kalır.",
                 "Kıyı kasabaları sahillerde, batık gemiler okyanus dibinde, hayatta kalan adaları derin okyanusta çıkar.");
         t("yapilar24", "Yeni yapılar (2.4)", ChatFormatting.LIGHT_PURPLE,
-                "End'de 15 yeni yapı daha (Sessiz Kütüphane, Yıldız Ocağı, Boşluk Kasası, Ejder Yuvası...). Hepsi adaların çok üstünde.",
+                "End'de 15 yeni yapı daha (Sessiz Kütüphane, Yıldız Ocağı, Boşluk Kasası, Ejder Yuvası...). Bunlar End adalarının üzerinde durur (2.2'nin 5 büyük yapısı yüksekte kalır).",
                 "Nether'da 15 yapı: Kül Kalesi, Magma Dökümhanesi, Piglin Çarşısı, Ghast Kalyonu, Kafatası Tahtı ve fazlası.",
                 "Her yapının içi döşeli: kütüphane, demirhane, simya, hazine, koğuş odaları. Her birinin kendi sandık ganimeti var:",
                 "  elmas, netherite, antik kalıntı, büyülü kitap, altın elma, ölümsüzlük totemi, nadiren elytra ve şablonlar.",

@@ -70,9 +70,29 @@ public final class EndStructures {
         if (r.nextFloat() < 0.12f) return null;
         int x = cx * CELL + 100 + r.nextInt(CELL - 200), z = cz * CELL + 100 + r.nextInt(CELL - 200);
         if ((long) x * x + (long) z * z < 1150L * 1150L) return null;                       // the outer islands only
-        int y = 140 + r.nextInt(30);                                                       // high above the End islands
+        int y = 140 + r.nextInt(30);                                                       // the five great ones float high above the islands
         Type t = Type.values()[Math.floorMod(cx + 2 * cz + 7 * Math.floorMod(cx * 31 + cz, 3) + (int) (seed & 0xff), Type.values().length)];
+        if (grounded(t)) y = GROUND;                                                       // the 2.4 ones stand on the islands themselves
         return new Site(cx, cz, new BlockPos(x, y, z), t);
+    }
+
+    static final int GROUND = Integer.MIN_VALUE;
+
+    /** the 15 structures of 2.4 are built on the End islands, not above them */
+    public static boolean grounded(Type t) { return t.ordinal() >= 5; }
+
+    /** the island surface at or near (x, z): the highest end stone within 40 blocks; null while those chunks are not loaded */
+    static BlockPos groundNear(ServerLevel l, int x, int z) {
+        int bx = x, bz = z, by = Integer.MIN_VALUE;
+        for (int dx = -40; dx <= 40; dx += 8) for (int dz = -40; dz <= 40; dz += 8) {
+            BlockPos q = new BlockPos(x + dx, 64, z + dz);
+            if (!l.hasChunkAt(q)) { if (dx == 0 && dz == 0) return null; continue; }
+            int h = l.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.WORLD_SURFACE, q.getX(), q.getZ());
+            int score = h - (Math.abs(dx) + Math.abs(dz)) / 8;                              // prefer high ground close to the spot
+            if (h > 10 && score > by) { by = score; bx = q.getX(); bz = q.getZ(); }
+        }
+        if (by == Integer.MIN_VALUE) return new BlockPos(x, 60, z);                         // open void: the design brings its own island
+        return new BlockPos(bx, l.getHeight(net.minecraft.world.level.levelgen.Heightmap.Types.WORLD_SURFACE, bx, bz) - 1, bz);
     }
 
     static boolean built(ServerLevel l, String key) { return l.getAttachedOrElse(BUILT, List.of()).contains(key); }
@@ -81,6 +101,7 @@ public final class EndStructures {
     public static Builder plan(ServerLevel l, Type t, BlockPos at) {
         Builder b = new Builder(l, at, at.asLong() * 31 + t.ordinal());
         b.loadChunks(t.radius + 20);
+        if (grounded(t)) b.cyl(0, 1, 0, t.radius + 2, 48, Builder.AIR, false);       // clear the island's bumps out of the way first
         EndDesigns.plan(b, t);
         return b;
     }
@@ -104,7 +125,11 @@ public final class EndStructures {
                     Site s = site(end.getSeed(), pcx + dx, pcz + dz);
                     if (s == null) continue;
                     long ddx = p.getBlockX() - s.pos().getX(), ddz = p.getBlockZ() - s.pos().getZ(), d2 = ddx * ddx + ddz * ddz;
-                    if (!built(end, s.key()) && d2 < 230L * 230L) { markBuilt(end, s.key()); JOBS.add(plan(end, s.type(), s.pos()).job()); }
+                    if (!built(end, s.key()) && d2 < 230L * 230L) {
+                        BlockPos at = s.pos();
+                        if (at.getY() == GROUND) { at = groundNear(end, at.getX(), at.getZ()); if (at == null) continue; }
+                        markBuilt(end, s.key()); JOBS.add(plan(end, s.type(), at).job());
+                    }
                     String tag = "end_" + s.key();
                     if (built(end, s.key()) && d2 < 60L * 60L && !p.getTags().contains(tag)) {
                         p.addTag(tag);
@@ -143,7 +168,7 @@ public final class EndStructures {
                         if (ex * ex + ez * ez < bd) { bd = ex * ex + ez * ez; best = s; }
                     }
                     if (best == null) return 0;
-                    p.teleportTo(end, best.pos().getX() + 0.5, best.pos().getY() + 30, best.pos().getZ() + 0.5, java.util.Set.of(), 0, 0, true);
+                    p.teleportTo(end, best.pos().getX() + 0.5, (best.pos().getY() == GROUND ? 110 : best.pos().getY() + 30), best.pos().getZ() + 0.5, java.util.Set.of(), 0, 0, true);
                     return 1;
                 }));
             }

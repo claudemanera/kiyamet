@@ -92,7 +92,7 @@ public final class RocketEngineer {
                     p.addTag("twd_engineer_radio");
                     p.sendSystemMessage(Component.literal("📻 \"...if anyone can hear this... this is Dr. Mira Kovac at the old space center, X " + c.getX() + " Z " + c.getZ()
                             + ". The rocket is still here. I can't fly it alone...\"").withStyle(ChatFormatting.LIGHT_PURPLE));
-                    p.playNotifySound(SoundEvents.NOTE_BLOCK_CHIME.value(), SoundSource.PLAYERS, 1f, 0.7f);
+                    ow.playSound(null, p.blockPosition(), SoundEvents.NOTE_BLOCK_CHIME.value(), SoundSource.PLAYERS, 1f, 0.7f);
                 }
             }
         });

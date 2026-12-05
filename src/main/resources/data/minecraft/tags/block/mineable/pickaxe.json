@@ -12,6 +12,18 @@
   "kiyamet:electric_fence",
   "kiyamet:lab_table",
   "kiyamet:generator",
-  "kiyamet:vehicle_workshop"
+  "kiyamet:vehicle_workshop",
+  "kiyamet:moon_rock",
+  "kiyamet:moon_basalt",
+  "kiyamet:moon_rock_bricks",
+  "kiyamet:polished_moon_rock",
+  "kiyamet:moon_iron_ore",
+  "kiyamet:helium_ore",
+  "kiyamet:moon_crystal_ore",
+  "kiyamet:meteorite",
+  "kiyamet:moon_iron_block",
+  "kiyamet:launch_pad",
+  "kiyamet:rocket_assembly_table",
+  "kiyamet:oxygen_generator"
  ]
 }

@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "##",
+  "##"
+ ],
+ "key": {
+  "#": "kiyamet:polished_moon_rock"
+ },
+ "result": {
+  "id": "kiyamet:moon_rock_bricks",
+  "count": 4
+ }
+}

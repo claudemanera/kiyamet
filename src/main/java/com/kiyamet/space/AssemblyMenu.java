@@ -43,6 +43,8 @@ public class AssemblyMenu extends PanelMenu {
                     new Object[]{"minecraft:iron_block", 3, "minecraft:smooth_stone", 18, "minecraft:yellow_concrete", 4, "minecraft:black_concrete", 4}),
             new Craft("kiyamet:rocket_fuel", 2, Skill.ALCHEMY, 350, "8 fill a rocket with a Mk II engine, 6 with a Mk III",
                     new Object[]{"kiyamet:fuel_canister", 4, "minecraft:blaze_powder", 4, "minecraft:gunpowder", 6, "minecraft:glowstone_dust", 4}),
+            new Craft("kiyamet:moon_rover_kit", 1, Skill.ENGINEERING, 700, "Six wheels for the Moon - runs on Helium Fuel Cells",
+                    new Object[]{"kiyamet:moon_iron_ingot", 16, "kiyamet:metal_plate", 10, "kiyamet:circuit", 8, "kiyamet:helium_crystal", 4, "minecraft:black_wool", 6}),
             new Craft("kiyamet:helium_fuel_cell", 1, Skill.ALCHEMY, 450, "Moon fuel: 4 fill the lander for the trip home",
                     new Object[]{"kiyamet:helium_crystal", 4, "minecraft:copper_ingot", 4, "minecraft:redstone", 6, "minecraft:glass_bottle", 1}));
     static final List<Craft> SUIT = List.of(

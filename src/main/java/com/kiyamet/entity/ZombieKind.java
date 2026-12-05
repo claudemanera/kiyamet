@@ -23,7 +23,8 @@ public enum ZombieKind {
     ALPHA    ("alpha_zombie",     60,   0.24,  8.0,  6,    0.8f, 2.3f,  1.2f, 4,  8000),
     MUTANT   ("mutant_zombie",    90,   0.18,  12.0, 4,    1.2f, 2.8f,  1.5f, 3,  8000),
     WOMAN    ("woman_zombie",     20,   0.17,  3.0,  0,    0.6f, 1.95f, 1.0f, 34, 0),
-    NURSE    ("nurse_zombie",     20,   0.17,  3.0,  0,    0.6f, 1.95f, 1.0f, 12, 0);
+    NURSE    ("nurse_zombie",     20,   0.17,  3.0,  0,    0.6f, 1.95f, 1.0f, 12, 0),
+    ASTRONAUT("astronaut_zombie", 32,   0.2,   5.0,  6,    0.6f, 1.95f, 1.0f, 0,  0);    // 2.6: only on the Moon
 
     public boolean capturable() { return this != TANK && this != ALPHA && this != MUTANT && this != EXPLODER; }
 

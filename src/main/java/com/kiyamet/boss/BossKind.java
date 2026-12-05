@@ -41,7 +41,9 @@ public enum BossKind {
     SKY_HERALD("sky_herald", "The Sky Herald", 1300, 22, 12, 0.3, 2.0f, 0.9f, 2.5f, BossEvent.BossBarColor.WHITE, false, new Ability[]{LEVITATE, LIGHTNING, ARROW_BARRAGE}, "void_shard:5,ruby:18,energy_core:2"),
     DEAD_CAPTAIN("dead_captain", "The Dead Captain", 1400, 24, 14, 0.28, 2.0f, 1.0f, 2.4f, BossEvent.BossBarColor.RED, false, new Ability[]{CHARGE, SUMMON_GUARDS, BLEED}, "void_shard:5,ruby:24,energy_core:2"),
     HIVE_MATRIARCH("hive_matriarch", "The Hive Matriarch", 1600, 22, 14, 0.26, 2.0f, 1.2f, 2.8f, BossEvent.BossBarColor.PINK, false, new Ability[]{SUMMON_CRAWLERS, TOXIC_BURST, TELEPORT_BEHIND}, "void_shard:6,ruby:20,energy_core:3"),
-    STAR_WARDEN("star_warden", "The Star Warden", 1700, 26, 20, 0.27, 2.0f, 1.0f, 2.6f, BossEvent.BossBarColor.BLUE, false, new Ability[]{BEAM, LEVITATE, SHOCKWAVE}, "star_stone:1,void_shard:6,ruby:20,energy_core:3");
+    STAR_WARDEN("star_warden", "The Star Warden", 1700, 26, 20, 0.27, 2.0f, 1.0f, 2.6f, BossEvent.BossBarColor.BLUE, false, new Ability[]{BEAM, LEVITATE, SHOCKWAVE}, "star_stone:1,void_shard:6,ruby:20,energy_core:3"),
+    // 2.6: the Moon's far side
+    DARK_WATCHER("dark_watcher", "The Watcher of the Dark Side", 1900, 28, 18, 0.26, 2.0f, 1.0f, 3.0f, BossEvent.BossBarColor.WHITE, false, new Ability[]{BEAM, FREEZE, TELEPORT_BEHIND, LEVITATE}, "moon_crystal:8,helium_crystal:16,ruby:24,energy_core:3");
 
     public final String id, title, drops;
     public final double health, damage, armor, speed;

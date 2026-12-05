@@ -54,7 +54,10 @@ public enum VehicleKind {
     SPEEDBOAT        ("speedboat",         "Speedboat",             70,  0.70, 5.0f, 2.2f, 1.2f, 9,  6000, 3, 0.8f, false, 260,
             new float[][]{{0.3f, 0.2f, 0.3f}, {-0.3f, 0.2f, 0.3f}, {0.3f, 0.2f, -0.5f}, {-0.3f, 0.2f, -0.5f}}),
     YACHT            ("yacht",             "Yacht",                 220, 0.46, 3.0f, 3.2f, 2.4f, 36, 12000, 6, 1.4f, false, 520,
-            new float[][]{{0f, 0.75f, 1.6f}, {0.5f, 0.45f, 0.4f}, {-0.5f, 0.45f, 0.4f}, {0.5f, 0.45f, -0.5f}, {-0.5f, 0.45f, -0.5f}, {0f, 0.45f, -1.6f}});
+            new float[][]{{0f, 0.75f, 1.6f}, {0.5f, 0.45f, 0.4f}, {-0.5f, 0.45f, 0.4f}, {0.5f, 0.45f, -0.5f}, {-0.5f, 0.45f, -0.5f}, {0f, 0.45f, -1.6f}}),
+    // 2.6: six wheels for the Moon
+    MOON_ROVER       ("moon_rover",        "Lunar Rover",           100, 0.56, 4.6f, 2.4f, 1.5f, 18, 9000, 5, 1.2f, false, 700,
+            new float[][]{{0.35f, 0.5f, 0.35f}, {-0.35f, 0.5f, 0.35f}, {0.35f, 0.5f, -0.45f}, {-0.35f, 0.5f, -0.45f}});
 
     public final String id, title;
     public final double health, speed;
@@ -66,7 +69,7 @@ public enum VehicleKind {
 
     VehicleKind(String id, String title, double health, double speed, float turn, float width, float height, int trunk, int fuel, int armor, float ram, boolean armored, int lab, float[][] seats) {
         // 1.6: vehicles are much bigger (model, hitbox and seats all scale together)
-        this.scale = switch (id) { case "armored_truck" -> 2.2f; case "school_bus", "fire_truck" -> 2.0f; case "car_armored_suv", "car_ambulance", "van", "jeep", "toreno_ursa", "kessler_terra" -> 1.9f; case "yacht" -> 2.4f; case "helicopter" -> 1.9f; case "speedboat" -> 1.8f; case "atv", "motorcycle", "superbike_vortex", "superbike_blaze" -> 1.35f; default -> 1.75f; };
+        this.scale = switch (id) { case "armored_truck" -> 2.2f; case "school_bus", "fire_truck" -> 2.0f; case "car_armored_suv", "car_ambulance", "van", "jeep", "toreno_ursa", "kessler_terra" -> 1.9f; case "yacht" -> 2.4f; case "helicopter" -> 1.9f; case "moon_rover" -> 1.8f; case "speedboat" -> 1.8f; case "atv", "motorcycle", "superbike_vortex", "superbike_blaze" -> 1.35f; default -> 1.75f; };
         this.id = id; this.title = title; this.health = health; this.speed = speed; this.turn = turn; this.width = width * scale; this.height = height * scale;
         this.trunk = trunk; this.fuel = fuel; this.armor = armor; this.ram = ram * (0.5f + scale / 2); this.armored = armored; this.lab = lab;
         for (float[] st : seats) { st[0] *= scale; st[1] *= scale; st[2] *= scale; }
@@ -77,7 +80,7 @@ public enum VehicleKind {
 
     /** 2.3: which vehicles the Paint Palette can repaint (they have a paint mask texture) */
     public boolean paintable() {
-        return switch (this) { case POLICE, AMBULANCE, TAXI, SCHOOL_BUS, FIRE_TRUCK, ARMORED_TRUCK, ARMORED_SUV, HELICOPTER, SPEEDBOAT, YACHT -> false; default -> true; };
+        return switch (this) { case POLICE, AMBULANCE, TAXI, SCHOOL_BUS, FIRE_TRUCK, ARMORED_TRUCK, ARMORED_SUV, HELICOPTER, SPEEDBOAT, YACHT, MOON_ROVER -> false; default -> true; };
     }
 
     public boolean supercar() { return ordinal() >= VELARO_M8.ordinal() && ordinal() <= KESSLER_TERRA.ordinal(); }

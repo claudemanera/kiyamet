@@ -36,7 +36,7 @@ public final class ModEntities {
                     .add(Attributes.ARMOR, k.armor)
                     .add(Attributes.FOLLOW_RANGE, k == ZombieKind.LISTENER ? 48 : 40)
                     .add(Attributes.KNOCKBACK_RESISTANCE, k.scale > 1.2f ? 0.8 : 0.1));
-            BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(), MobCategory.MONSTER, type, k.weight, 1, k.scale > 1.2f ? 1 : 4);
+            if (k.weight > 0) BiomeModifications.addSpawn(BiomeSelectors.foundInOverworld(), MobCategory.MONSTER, type, k.weight, 1, k.scale > 1.2f ? 1 : 4);
         });
     }
 

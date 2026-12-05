@@ -246,9 +246,9 @@ public class VehicleEntity extends PathfinderMob implements GeoEntity {
         if (level().isClientSide()) return InteractionResult.SUCCESS;
         ServerPlayer sp = (ServerPlayer) player;
         if (held.getItem() instanceof PaintPalette) return PaintPalette.paint(sp, this, held);
-        if (held.is(ModItems.get("fuel_canister")) || held.is(Items.COAL) || held.is(Items.CHARCOAL) || held.is(Items.LAVA_BUCKET)) {
+        if (held.is(ModItems.get("fuel_canister")) || held.is(Items.COAL) || held.is(Items.CHARCOAL) || held.is(Items.LAVA_BUCKET) || held.is(ModItems.get("helium_fuel_cell"))) {
             if (fuel() >= kind.fuel) { sp.displayClientMessage(Component.literal("The tank is full.").withStyle(ChatFormatting.GRAY), true); return InteractionResult.SUCCESS; }
-            int add = held.is(Items.LAVA_BUCKET) ? kind.fuel : held.is(ModItems.get("fuel_canister")) ? kind.fuel / 2 : kind.fuel / 10;
+            int add = held.is(Items.LAVA_BUCKET) || held.is(ModItems.get("helium_fuel_cell")) ? kind.fuel : held.is(ModItems.get("fuel_canister")) ? kind.fuel / 2 : kind.fuel / 10;
             setFuel(fuel() + add);
             if (!sp.isCreative()) { if (held.is(Items.LAVA_BUCKET)) sp.setItemInHand(hand, new ItemStack(Items.BUCKET)); else held.shrink(1); }
             level().playSound(null, blockPosition(), SoundEvents.BUCKET_EMPTY, SoundSource.PLAYERS, 0.8f, 0.8f);

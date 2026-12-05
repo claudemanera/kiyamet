@@ -18,6 +18,8 @@ public final class ModEggs {
         egg("zombie_enderman", "entity:zombie_enderman");
         for (com.kiyamet.sea.SeaKind k : com.kiyamet.sea.SeaKind.values()) egg(k.id, "entity:" + k.id);
         egg("mammoth", "entity:mammoth");
+        egg("crater_crawler", "entity:crater_crawler");
+        egg("regolith_golem", "entity:regolith_golem");
         for (com.kiyamet.wild.WildKind k : com.kiyamet.wild.WildKind.values()) egg(k.id, "entity:" + k.id);
         for (String[] h : HUMANS) egg(h[0], "human:" + h[1] + ":" + h[2]);
         for (com.kiyamet.vehicle.VehicleKind k : com.kiyamet.vehicle.VehicleKind.values()) {

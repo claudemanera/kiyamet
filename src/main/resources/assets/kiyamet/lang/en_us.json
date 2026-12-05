@@ -1122,5 +1122,18 @@
  "tooltip.kiyamet.mammoth_wool": "Right-click to line your armor|Winter: the warmest fur - blizzards can't freeze you|Shear a tamed mammoth for more",
  "tooltip.kiyamet.shark_skin": "Right-click to line your armor|Spring: swim fast, hold your breath longer, run through floods",
  "tooltip.kiyamet.walker_shark_hide": "Right-click to line your armor|Autumn: walkers lose interest in you",
- "tooltip.kiyamet.whale_hide": "Right-click to line your armor|Autumn: warm, steady in storms, slow to thirst, breath for the deep"
+ "tooltip.kiyamet.whale_hide": "Right-click to line your armor|Autumn: warm, steady in storms, slow to thirst, breath for the deep",
+ "entity.kiyamet.moon_rover": "Lunar Rover",
+ "item.kiyamet.moon_rover_kit": "Lunar Rover Kit",
+ "item.kiyamet.moon_rover_keys": "Lunar Rover Keys",
+ "tooltip.kiyamet.moon_rover_kit": "Place it on the ground to get the rover|Built at the Rocket Assembly Table|Runs on Helium Fuel Cells (or any fuel)",
+ "tooltip.kiyamet.moon_rover_keys": "Keys for your vehicle - keep them safe",
+ "entity.kiyamet.astronaut_zombie": "Astronaut Walker",
+ "item.kiyamet.astronaut_zombie_spawn_egg": "Astronaut Walker Spawn Egg",
+ "entity.kiyamet.crater_crawler": "Crater Crawler",
+ "item.kiyamet.crater_crawler_spawn_egg": "Crater Crawler Spawn Egg",
+ "entity.kiyamet.regolith_golem": "Regolith Golem",
+ "item.kiyamet.regolith_golem_spawn_egg": "Regolith Golem Spawn Egg",
+ "entity.kiyamet.dark_watcher": "The Watcher of the Dark Side",
+ "item.kiyamet.dark_watcher_spawn_egg": "The Watcher of the Dark Side Spawn Egg"
 }

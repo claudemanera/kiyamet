@@ -63,7 +63,18 @@ public class AssemblyMenu extends PanelMenu {
             new Craft("kiyamet:pressurized_oxygen_tank", 1, Skill.SURVIVAL, 750, "One hour of air",
                     new Object[]{"kiyamet:steel_block", 2, "kiyamet:tech_core", 1, "minecraft:heart_of_the_sea", 1, "minecraft:kelp", 48}),
             new Craft("kiyamet:oxygen_generator", 1, Skill.ENGINEERING, 650, "Fills the air for 12 blocks and refills suits",
-                    new Object[]{"kiyamet:steel_block", 2, "kiyamet:circuit", 6, "kiyamet:energy_cell", 2, "minecraft:moss_block", 8, "minecraft:conduit", 1}));
+                    new Object[]{"kiyamet:steel_block", 2, "kiyamet:circuit", 6, "kiyamet:energy_cell", 2, "minecraft:moss_block", 8, "minecraft:conduit", 1}),
+            // 2.6: gear forged from the Moon
+            new Craft("kiyamet:moon_iron_sword", 1, Skill.SWORDS, 400, "Light and hard - between diamond and netherite", new Object[]{"kiyamet:moon_iron_ingot", 2, "minecraft:stick", 1}),
+            new Craft("kiyamet:moon_iron_pickaxe", 1, Skill.MINING, 400, "", new Object[]{"kiyamet:moon_iron_ingot", 3, "minecraft:stick", 2}),
+            new Craft("kiyamet:moon_iron_axe", 1, Skill.WOODCUTTING, 400, "", new Object[]{"kiyamet:moon_iron_ingot", 3, "minecraft:stick", 2}),
+            new Craft("kiyamet:moon_iron_shovel", 1, Skill.MINING, 300, "", new Object[]{"kiyamet:moon_iron_ingot", 1, "minecraft:stick", 2}),
+            new Craft("kiyamet:moon_iron_helmet", 1, Skill.DEFENSE, 450, "Full set: the Lunar Step", new Object[]{"kiyamet:moon_iron_ingot", 5}),
+            new Craft("kiyamet:moon_iron_chestplate", 1, Skill.DEFENSE, 500, "Full set: jump higher, fall softer", new Object[]{"kiyamet:moon_iron_ingot", 8}),
+            new Craft("kiyamet:moon_iron_leggings", 1, Skill.DEFENSE, 480, "", new Object[]{"kiyamet:moon_iron_ingot", 7}),
+            new Craft("kiyamet:moon_iron_boots", 1, Skill.DEFENSE, 450, "", new Object[]{"kiyamet:moon_iron_ingot", 4}),
+            new Craft("kiyamet:lunar_blade", 1, Skill.SWORDS, 750, "Throws whatever it hits up into the sky", new Object[]{"kiyamet:moon_crystal", 4, "kiyamet:moon_iron_ingot", 4, "kiyamet:helium_crystal", 8}),
+            new Craft("kiyamet:crystal_pickaxe", 1, Skill.MINING, 750, "Digs as fast as thought", new Object[]{"kiyamet:moon_crystal", 3, "kiyamet:moon_iron_ingot", 4, "kiyamet:helium_crystal", 6}));
     static final String[] KIT = {"kiyamet:fuel_tank_segment", "3", "kiyamet:hull_segment", "4", "kiyamet:rocket_capsule", "1", "kiyamet:nose_cone", "1", "kiyamet:landing_legs", "1"};
     static final String[] ENGINES = {"kiyamet:rocket_engine_mk3", "kiyamet:rocket_engine_mk2", "kiyamet:rocket_engine_mk1"};
     static final int[] SLOTS = {10, 11, 12, 13, 14, 15, 16, 19, 20, 21, 22, 23, 24, 25, 28, 29, 30, 31, 32, 33, 34};
@@ -130,7 +141,7 @@ public class AssemblyMenu extends PanelMenu {
             c.setItem(40, Ui.glint(Ui.lore(k, lore), kitReady()));
         } else c.setItem(40, ItemStack.EMPTY);
         c.setItem(49, Ui.icon(Items.BARRIER, Ui.text("Close", ChatFormatting.RED)));
-        c.setItem(51, page == 0 ? Ui.glint(Ui.icon(Ui.item("kiyamet:space_helmet"), Ui.text("Space suit and oxygen >", ChatFormatting.AQUA, ChatFormatting.BOLD)), true)
+        c.setItem(51, page == 0 ? Ui.glint(Ui.icon(Ui.item("kiyamet:space_helmet"), Ui.text("Space suit, oxygen and Moon gear >", ChatFormatting.AQUA, ChatFormatting.BOLD)), true)
                 : Ui.icon(Ui.item("kiyamet:rocket_engine_mk2"), Ui.text("< Rocket parts", ChatFormatting.YELLOW)));
     }
 

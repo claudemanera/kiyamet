@@ -60,6 +60,7 @@ public final class ModSpace {
         Voyage.init();
         RocketEngineer.init();
         MoonSites.init();
+        MoonGear.init();
     }
 
     private ModSpace() {}

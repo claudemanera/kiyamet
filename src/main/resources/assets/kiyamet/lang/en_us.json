@@ -1135,5 +1135,18 @@
  "entity.kiyamet.regolith_golem": "Regolith Golem",
  "item.kiyamet.regolith_golem_spawn_egg": "Regolith Golem Spawn Egg",
  "entity.kiyamet.dark_watcher": "The Watcher of the Dark Side",
- "item.kiyamet.dark_watcher_spawn_egg": "The Watcher of the Dark Side Spawn Egg"
+ "item.kiyamet.dark_watcher_spawn_egg": "The Watcher of the Dark Side Spawn Egg",
+ "item.kiyamet.moon_iron_sword": "Moon Iron Sword",
+ "item.kiyamet.moon_iron_pickaxe": "Moon Iron Pickaxe",
+ "item.kiyamet.moon_iron_axe": "Moon Iron Axe",
+ "item.kiyamet.moon_iron_shovel": "Moon Iron Shovel",
+ "item.kiyamet.lunar_blade": "Lunar Blade",
+ "item.kiyamet.crystal_pickaxe": "Crystal Pickaxe",
+ "item.kiyamet.moon_iron_helmet": "Moon Iron Helmet",
+ "item.kiyamet.moon_iron_chestplate": "Moon Iron Chestplate",
+ "item.kiyamet.moon_iron_leggings": "Moon Iron Leggings",
+ "item.kiyamet.moon_iron_boots": "Moon Iron Boots",
+ "tooltip.kiyamet.lunar_blade": "Whatever it hits floats up into the sky|Longer on the Moon",
+ "tooltip.kiyamet.crystal_pickaxe": "Digs as fast as thought (Haste while held)",
+ "tooltip.kiyamet.moon_iron_chestplate": "Full Moon iron set: the Lunar Step - jump higher, fall softly"
 }

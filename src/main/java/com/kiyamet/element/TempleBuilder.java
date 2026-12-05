@@ -116,8 +116,8 @@ public class TempleBuilder {
 
     public Temples.Job job() {
         for (int dx = -2; dx <= 2; dx++) for (int dz = -2; dz <= 2; dz++) l.getChunk((c.getX() >> 4) + dx, (c.getZ() >> 4) + dz);
-        gy = l.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, c.getX(), c.getZ());
-        gy = Math.max(gy, l.getSeaLevel());
+        gy = Temples.ground(l, c.getX(), c.getZ());
+        base();
         plan();
         return new Temples.Job() {
             int at = 0;
@@ -128,13 +128,27 @@ public class TempleBuilder {
                 for (; at < end; at++) {
                     long[] o = ops.get(at);
                     m.set((int) o[0], (int) o[1], (int) o[2]);
-                    lv.setBlock(m, states.get(at), 2 | 16);
+                    l.setBlock(m, states.get(at), 2 | 16);
                 }
                 if (at < ops.size()) return false;
                 for (Runnable a : after) a.run();
                 return true;
             }
         };
+    }
+
+    /** 2.6: in the Nether the temple stands in a cleared cavern on solid rock; in the End and on the Moon it gets solid ground under it */
+    void base() {
+        boolean nether = l.dimension() == net.minecraft.world.level.Level.NETHER, end = l.dimension() == net.minecraft.world.level.Level.END;
+        if (!nether && !end) return;
+        BlockState rock = nether ? b("blackstone") : b("end_stone");
+        for (int x = -34; x <= 34; x++) for (int z = -34; z <= 34; z++) {
+            double d = Math.sqrt(x * x + z * z);
+            if (d > 34) continue;
+            int depth = end ? (int) (48 * (1 - Math.pow(d / 35, 2))) : 46;
+            for (int y = -depth; y < 0; y++) set(x, y, z, rock);
+            if (nether) for (int y = 0; y < 44; y++) set(x, y, z, AIR);
+        }
     }
 
     void plan() {

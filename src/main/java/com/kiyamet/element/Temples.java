@@ -49,19 +49,9 @@ public final class Temples {
 
     static long seed(ServerLevel l) { return l.getSeed(); }
 
-    public static BlockPos templePos(ServerLevel l, Element e) {
-        Random r = new Random(seed(l) * 31 + e.ordinal() * 7919L);
-        double a = Math.toRadians(e.ordinal() * (360.0 / 14) + r.nextDouble() * 18);
-        int d = 4000 + ((e.ordinal() * 5 + 3) % 14) * 2900 + r.nextInt(1200);     // 4k .. ~43k
-        return new BlockPos((int) (Math.cos(a) * d), 0, (int) (Math.sin(a) * d));
-    }
-
-    public static BlockPos sagePos(ServerLevel l, Element e) {
-        Random r = new Random(seed(l) * 17 + e.ordinal() * 104729L);
-        double a = Math.toRadians(e.ordinal() * (360.0 / 14) + 40 + r.nextDouble() * 30);
-        int d = 900 + ((e.ordinal() * 3) % 14) * 450 + r.nextInt(400);           // 0.9k .. 7.5k
-        return new BlockPos((int) (Math.cos(a) * d), 0, (int) (Math.sin(a) * d));
-    }
+    /** 2.6: each element's temple and sage stand in that element's own world (see ElementWorlds) */
+    public static BlockPos templePos(ServerLevel l, Element e) { return ElementWorlds.templePos(seed(l), e); }
+    public static BlockPos sagePos(ServerLevel l, Element e) { return ElementWorlds.sagePos(seed(l), e); }
 
     public static List<String> mapped(ServerPlayer p) { return p.getAttachedOrElse(MAPPED, List.of()); }
     public static void markMapped(ServerPlayer p, Element e) {
@@ -79,8 +69,20 @@ public final class Temples {
         return s;
     }
 
-    public static ItemStack sageMap(ServerLevel l, Element e) { return map(l, sagePos(l, e), "Map to the " + e.title + " Sage", e.fmt, MapDecorationTypes.TARGET_X, (byte) 1); }
-    public static ItemStack templeMap(ServerLevel l, Element e) { return map(l, templePos(l, e), "Map of the " + e.title + " Temple", e.fmt, MapDecorationTypes.RED_X, (byte) 2); }
+    public static ItemStack sageMap(ServerLevel l, Element e) {
+        ServerLevel h = ElementWorlds.level(l.getServer(), e);
+        return withWorld(map(h, sagePos(h, e), "Map to the " + e.title + " Sage", e.fmt, MapDecorationTypes.TARGET_X, (byte) 1), e);
+    }
+    public static ItemStack templeMap(ServerLevel l, Element e) {
+        ServerLevel h = ElementWorlds.level(l.getServer(), e);
+        return withWorld(map(h, templePos(h, e), "Map of the " + e.title + " Temple", e.fmt, MapDecorationTypes.RED_X, (byte) 2), e);
+    }
+    static ItemStack withWorld(ItemStack s, Element e) {
+        List<Component> lore = new ArrayList<>(s.getOrDefault(DataComponents.LORE, ItemLore.EMPTY).lines());
+        lore.add(Component.literal("In " + ElementWorlds.world(e)).withStyle(e.fmt));
+        s.set(DataComponents.LORE, new ItemLore(lore));
+        return s;
+    }
 
     static boolean built(ServerLevel l, String key) { return l.getAttachedOrElse(BUILT, List.of()).contains(key); }
     static void markBuilt(ServerLevel l, String key) { List<String> b = new ArrayList<>(l.getAttachedOrElse(BUILT, List.of())); b.add(key); l.setAttached(BUILT, List.copyOf(b)); }
@@ -95,17 +97,20 @@ public final class Temples {
             }
             if (server.getTickCount() % 40 != 0) return;
             for (ServerPlayer p : server.getPlayerList().getPlayers()) {
-                if (p.level() != ow) continue;
+                ServerLevel lv = (ServerLevel) p.level();
                 for (Element e : Element.values()) {
-                    BlockPos sp = sagePos(ow, e), tp = templePos(ow, e);
-                    if (!built(ow, "sage:" + e.id) && horiz(p.blockPosition(), sp) < 72 * 72) { markBuilt(ow, "sage:" + e.id); buildCamp(ow, e, sp); }
-                    if (!built(ow, "temple:" + e.id) && horiz(p.blockPosition(), tp) < 140 * 140) { markBuilt(ow, "temple:" + e.id); JOBS.add(new TempleBuilder(ow, e, tp).job()); }
-                    if (built(ow, "temple:" + e.id) && horiz(p.blockPosition(), tp) < 30 * 30 && !p.getTags().contains("temple_" + e.id)) {
+                    if (ElementWorlds.home(e) != lv.dimension()) continue;
+                    BlockPos sp = sagePos(lv, e), tp = templePos(lv, e);
+                    if (!built(lv, "sage:" + e.id) && horiz(p.blockPosition(), sp) < 72 * 72 && lv.hasChunkAt(sp)) { markBuilt(lv, "sage:" + e.id); buildCamp(lv, e, sp); }
+                    if (!built(lv, "temple:" + e.id) && horiz(p.blockPosition(), tp) < 140 * 140) { markBuilt(lv, "temple:" + e.id); JOBS.add(new TempleBuilder(lv, e, tp).job()); }
+                    // a sealed temple pushes you away
+                    if (!ElementWorlds.unlocked(p, e) && horiz(p.blockPosition(), tp) < 36 * 36 && !p.isSpectator()) { ElementWorlds.ward(p, e, tp); continue; }
+                    if (built(lv, "temple:" + e.id) && horiz(p.blockPosition(), tp) < 30 * 30 && !p.getTags().contains("temple_" + e.id)) {
                         p.addTag("temple_" + e.id);
                         com.kiyamet.skill.SkillManager.addXp(p, com.kiyamet.skill.Skill.EXPLORATION, 2500);
                         p.connection.send(new ClientboundSetTitleTextPacket(Component.literal("TEMPLE OF " + e.title.toUpperCase()).withStyle(e.fmt, ChatFormatting.BOLD)));
                         p.connection.send(new ClientboundSetSubtitleTextPacket(Component.literal("Its lord waits at the very bottom").withStyle(ChatFormatting.GRAY)));
-                        ow.playSound(null, p.blockPosition(), SoundEvents.ELDER_GUARDIAN_CURSE, SoundSource.HOSTILE, 0.6f, 0.7f);
+                        lv.playSound(null, p.blockPosition(), SoundEvents.ELDER_GUARDIAN_CURSE, SoundSource.HOSTILE, 0.6f, 0.7f);
                     }
                 }
             }
@@ -116,8 +121,8 @@ public final class Temples {
             var sage = Commands.literal("sage");
             var build = Commands.literal("buildtemple");
             for (Element e : Element.values()) {
-                temple.then(Commands.literal(e.id).executes(c -> tp(c.getSource().getPlayerOrException(), templePos(c.getSource().getLevel(), e), 30)));
-                sage.then(Commands.literal(e.id).executes(c -> tp(c.getSource().getPlayerOrException(), sagePos(c.getSource().getLevel(), e), 6)));
+                temple.then(Commands.literal(e.id).executes(c -> tp(c.getSource().getPlayerOrException(), e, templePos(c.getSource().getLevel(), e), 30)));
+                sage.then(Commands.literal(e.id).executes(c -> tp(c.getSource().getPlayerOrException(), e, sagePos(c.getSource().getLevel(), e), 6)));
                 build.then(Commands.literal(e.id).executes(c -> {        // testing: build this temple right here (console or creative)
                     if (c.getSource().getPlayer() != null && !c.getSource().getPlayer().isCreative()) return 0;
                     JOBS.add(new TempleBuilder(c.getSource().getLevel(), e, BlockPos.containing(c.getSource().getPosition())).job());
@@ -129,11 +134,11 @@ public final class Temples {
         });
     }
 
-    static int tp(ServerPlayer p, BlockPos at, int back) {
+    static int tp(ServerPlayer p, Element e, BlockPos at, int back) {
         if (!p.isCreative()) { p.sendSystemMessage(Component.literal("Creative mode only - follow the maps!").withStyle(ChatFormatting.RED)); return 0; }
-        ServerLevel l = p.level();
+        ServerLevel l = ElementWorlds.level(p.level().getServer(), e);
         l.getChunk(at.getX() >> 4, (at.getZ() + back) >> 4);
-        int y = l.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, at.getX(), at.getZ() + back);
+        int y = ground(l, at.getX(), at.getZ() + back) + 1;
         p.teleportTo(l, at.getX() + 0.5, y + 1, at.getZ() + back + 0.5, java.util.Set.of(), 180, 0, true);
         return 1;
     }
@@ -141,14 +146,35 @@ public final class Temples {
     static long horiz(BlockPos a, BlockPos b) { long dx = a.getX() - b.getX(), dz = a.getZ() - b.getZ(); return dx * dx + dz * dz; }
 
     /** the sage's little camp: a tent in the element's colour, a campfire, a lantern */
+    /** the ground level to build on in each world: the Nether and the End get a fixed height and a base of their own */
+    public static int ground(ServerLevel l, int x, int z) {
+        if (l.dimension() == net.minecraft.world.level.Level.NETHER) return 72;
+        if (l.dimension() == net.minecraft.world.level.Level.END) return 70;
+        return Math.max(l.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, x, z), Math.max(40, l.getSeaLevel()));
+    }
+
     static void buildCamp(ServerLevel l, Element e, BlockPos at) {
         l.getChunk(at.getX() >> 4, at.getZ() >> 4);
-        int y = l.getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, at.getX(), at.getZ());
+        int y = ground(l, at.getX(), at.getZ());
         BlockPos o = new BlockPos(at.getX(), y, at.getZ());
+        boolean nether = l.dimension() == net.minecraft.world.level.Level.NETHER, end = l.dimension() == net.minecraft.world.level.Level.END;
+        if (nether || end) {
+            // a cleared cave in the Nether, a little floating island in the End
+            for (int x = -9; x <= 9; x++) for (int z = -9; z <= 9; z++) {
+                double d = Math.sqrt(x * x + z * z);
+                if (d > 9) continue;
+                if (nether) for (int h = 0; h < 9; h++) l.setBlock(o.offset(x, h, z), Blocks.AIR.defaultBlockState(), 2);
+                int depth = end ? (int) (6 * (1 - d / 9.5)) + 1 : 3;
+                for (int h = 1; h <= depth; h++) l.setBlock(o.offset(x, -h, z), nether ? Blocks.BLACKSTONE.defaultBlockState() : Blocks.END_STONE.defaultBlockState(), 2);
+            }
+        }
         BlockState wool = TempleBuilder.wool(e);
         for (int x = -5; x <= 5; x++) for (int z = -5; z <= 5; z++) {
             for (int h = 0; h < 6; h++) l.setBlock(o.offset(x, h, z), Blocks.AIR.defaultBlockState(), 2);
-            l.setBlock(o.offset(x, -1, z), (Math.abs(x) + Math.abs(z)) % 5 == 0 ? Blocks.COARSE_DIRT.defaultBlockState() : Blocks.PODZOL.defaultBlockState(), 2);
+            l.setBlock(o.offset(x, -1, z), nether ? ((Math.abs(x) + Math.abs(z)) % 5 == 0 ? Blocks.CRIMSON_NYLIUM.defaultBlockState() : Blocks.POLISHED_BLACKSTONE.defaultBlockState())
+                    : end ? ((Math.abs(x) + Math.abs(z)) % 5 == 0 ? Blocks.PURPUR_BLOCK.defaultBlockState() : Blocks.END_STONE_BRICKS.defaultBlockState())
+                    : l.dimension() == com.kiyamet.space.Space.MOON ? ((Math.abs(x) + Math.abs(z)) % 5 == 0 ? com.kiyamet.registry.ModBlocks.MOON_ROCK_BRICKS.defaultBlockState() : com.kiyamet.registry.ModBlocks.POLISHED_MOON_ROCK.defaultBlockState())
+                    : (Math.abs(x) + Math.abs(z)) % 5 == 0 ? Blocks.COARSE_DIRT.defaultBlockState() : Blocks.PODZOL.defaultBlockState(), 2);
         }
         for (int z = -3; z <= 0; z++) for (int x = -3; x <= 3; x++) {
             int h = 3 - Math.abs(x);

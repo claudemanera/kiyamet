@@ -66,20 +66,20 @@ public class Sage extends PathfinderMob implements GeoEntity {
 
     public static String[] wants(Element e) {
         return switch (e) {
-            case FLAME -> new String[]{"minecraft:coal", "32", "minecraft:magma_block", "8", "minecraft:flint_and_steel", "1"};
+            case FLAME -> new String[]{"minecraft:magma_block", "16", "minecraft:blaze_powder", "8", "minecraft:flint_and_steel", "1"};
             case LIGHTNING -> new String[]{"minecraft:copper_ingot", "32", "minecraft:lightning_rod", "4", "minecraft:glowstone_dust", "16"};
-            case EARTH -> new String[]{"minecraft:mossy_cobblestone", "32", "minecraft:emerald", "4", "minecraft:oak_sapling", "8"};
-            case SHADOW -> new String[]{"minecraft:obsidian", "8", "minecraft:ink_sac", "16", "minecraft:ender_pearl", "4"};
-            case SMOKE -> new String[]{"minecraft:campfire", "4", "minecraft:charcoal", "32", "minecraft:gunpowder", "16"};
-            case SPIRIT -> new String[]{"minecraft:rotten_flesh", "64", "minecraft:bone", "32", "minecraft:soul_sand", "16"};
+            case EARTH -> new String[]{"minecraft:end_stone", "64", "minecraft:emerald", "4", "minecraft:oak_sapling", "8"};
+            case SHADOW -> new String[]{"minecraft:obsidian", "8", "minecraft:crying_obsidian", "4", "minecraft:blackstone", "32"};
+            case SMOKE -> new String[]{"minecraft:campfire", "4", "minecraft:basalt", "32", "minecraft:gunpowder", "16"};
+            case SPIRIT -> new String[]{"minecraft:soul_sand", "16", "minecraft:bone", "32", "kiyamet:moon_crystal", "2"};
             case ELECTRIC -> new String[]{"minecraft:redstone", "64", "minecraft:copper_ingot", "32", "kiyamet:circuit", "2"};
             case THUNDER -> new String[]{"minecraft:iron_ingot", "32", "minecraft:lightning_rod", "8", "minecraft:gold_ingot", "8"};
-            case ICE -> new String[]{"minecraft:packed_ice", "32", "minecraft:snowball", "32", "minecraft:blue_ice", "4"};
+            case ICE -> new String[]{"minecraft:packed_ice", "32", "minecraft:blue_ice", "4", "minecraft:purpur_block", "16"};
             case FIRE -> new String[]{"minecraft:coal_block", "8", "minecraft:fire_charge", "8", "minecraft:netherrack", "32"};
-            case WATER -> new String[]{"minecraft:prismarine_shard", "16", "minecraft:cod", "16", "minecraft:kelp", "32"};
-            case AIR -> new String[]{"minecraft:feather", "32", "minecraft:phantom_membrane", "4", "minecraft:string", "32"};
-            case WIND -> new String[]{"minecraft:feather", "32", "minecraft:white_wool", "16", "minecraft:wind_charge", "8"};
-            case METAL -> new String[]{"minecraft:iron_block", "8", "minecraft:chain", "16", "minecraft:anvil", "1"};
+            case WATER -> new String[]{"minecraft:prismarine_shard", "16", "minecraft:chorus_fruit", "16", "minecraft:kelp", "32"};
+            case AIR -> new String[]{"minecraft:feather", "32", "kiyamet:helium_crystal", "8", "minecraft:phantom_membrane", "4"};
+            case WIND -> new String[]{"minecraft:wind_charge", "8", "kiyamet:moon_rock", "32", "minecraft:white_wool", "16"};
+            case METAL -> new String[]{"minecraft:iron_block", "8", "minecraft:iron_chain", "16", "minecraft:shulker_shell", "2"};
         };
     }
 
@@ -138,6 +138,12 @@ public class Sage extends PathfinderMob implements GeoEntity {
         if (!(player instanceof ServerPlayer p) || hand != InteractionHand.MAIN_HAND || element == null) return InteractionResult.SUCCESS;
         ServerLevel l = (ServerLevel) level();
         String who = p.getUUID().toString();
+        // 2.6: the elements open one after another
+        if (!p.getUUID().equals(owner) && !ElementWorlds.unlocked(p, element)) {
+            Element prev = ElementWorlds.previous(element);
+            say(p, "Not yet. The " + element.title + " element will not answer you before you master " + (prev == null ? "the one before it" : "the " + prev.title + " element") + ". Come back then.");
+            return InteractionResult.SUCCESS;
+        }
         int talk = talks.merge(who, 1, Integer::sum);
         // --- my companion
         if (p.getUUID().equals(owner)) {

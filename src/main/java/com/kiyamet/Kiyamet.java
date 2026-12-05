@@ -42,6 +42,7 @@ public class Kiyamet implements ModInitializer {
         com.kiyamet.element.ElementMobs.init();
         com.kiyamet.element.ElementPowers.init();
         com.kiyamet.element.Temples.init();
+        com.kiyamet.element.ElementWorlds.init();
         com.kiyamet.creation.CreationItems.init();
         com.kiyamet.creation.CreationSage.init();
         com.kiyamet.end.EndMobs.init();

@@ -21,17 +21,15 @@ public class SageMapItem extends Item {
     @Override
     public InteractionResult use(Level level, Player player, InteractionHand hand) {
         if (!(player instanceof ServerPlayer p)) return InteractionResult.SUCCESS;
-        List<String> got = Temples.mapped(p);
-        List<Element> left = new ArrayList<>();
-        for (Element e : Element.values()) if (!got.contains(e.id)) left.add(e);
-        if (left.isEmpty()) left.addAll(List.of(Element.values()));
-        Element e = left.get(p.getRandom().nextInt(left.size()));
+        // 2.6: the map always shows the next sage on your road, in order (Flame first)
+        Element e = ElementWorlds.next(p);
+        if (e == null) e = ElementWorlds.ORDER.get(p.getRandom().nextInt(ElementWorlds.ORDER.size()));
         Temples.markMapped(p, e);
         ItemStack map = Temples.sageMap(p.level(), e);
         player.getItemInHand(hand).shrink(1);
         if (!p.getInventory().add(map)) p.drop(map, false);
         level.playSound(null, p.blockPosition(), SoundEvents.BOOK_PAGE_TURN, SoundSource.PLAYERS, 1f, 0.8f);
-        p.sendSystemMessage(Component.literal("The torn map shows the way to the " + e.title + " Sage.").withStyle(e.fmt, ChatFormatting.BOLD));
+        p.sendSystemMessage(Component.literal("The torn map shows the way to the " + e.title + " Sage - in " + ElementWorlds.world(e) + ".").withStyle(e.fmt, ChatFormatting.BOLD));
         return InteractionResult.SUCCESS;
     }
 }

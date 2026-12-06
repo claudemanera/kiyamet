@@ -1,14 +1,14 @@
 {
-  "structures": [
-    {
-      "structure": "kiyamet:twd_hilltop",
-      "weight": 1
-    }
-  ],
-  "placement": {
-    "type": "minecraft:random_spread",
-    "spacing": 95,
-    "separation": 42,
-    "salt": 91004
+ "structures": [
+  {
+   "structure": "kiyamet:twd_hilltop",
+   "weight": 1
   }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 66,
+  "separation": 29,
+  "salt": 91004
+ }
 }

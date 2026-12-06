@@ -163,6 +163,11 @@ public final class TwdHelp {
                 "Fil (yaz): serinletir, susuzluğu azaltır. Mamut (kış): en sıcak kürk, tipi donduramaz. Evcil mamutu makasla 2 günde bir kırkabilirsin.",
                 "Köpekbalığı (ilkbahar): suda hızlı, uzun nefes, selde koşturur. Walker Köpekbalığı (sonbahar): zombiler seni kaybeder.",
                 "Balina (sonbahar): sıcak tutar, fırtınada itilmezsin, susuzluk yavaşlar, su altında nefes. Ne kadar çok parça giyersen o kadar güçlenir.");
+        t("dunya261", "Daha düz dünya ve otoyollar (2.6.1)", ChatFormatting.YELLOW,
+                "Dünyada düz alanlar çok daha fazla: geniş ovalar, kırlar, ormanlar. Büyük dağlar artık seyrek.",
+                "Şehirler ve kasabalar yaklaşık iki kat daha sık çıkıyor.",
+                "Eski otoyollar: her ~600 blokta kuzey-güney ve doğu-batı uzanan 7 blok genişliğinde yollar. Çatlak asfalt, sarı şerit, nehirlerde tahta köprü, kenarda terk edilmiş arabalar.",
+                "Mevcut dünyanda sadece hiç gitmediğin yeni yerler böyle oluşur; gezdiğin yerler değişmez.");
         t("komutlar", "Komutlar", ChatFormatting.WHITE,
                 "/twd help - bu rehber   /skills - yetenekler   /twd date - tarih ve mevsim",
                 "/twd family - ailen   /twd gunname <isim> - silahına isim   /twd drive - otopilot",

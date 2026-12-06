@@ -52,6 +52,7 @@ public class Kiyamet implements ModInitializer {
         com.kiyamet.end.WorldSites.init();
         com.kiyamet.end.PortalShard.init();
         com.kiyamet.space.ModSpace.init();
+        com.kiyamet.world.HighwayFeature.init();
         com.kiyamet.skill.Skills24.init();
         com.kiyamet.help.TwdHelp.init();
         com.kiyamet.food.Spoilage.init();

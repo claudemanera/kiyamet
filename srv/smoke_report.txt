@@ -1,0 +1,35 @@
+summoned OK: 190/83
+structures placed OK: 77/78
+problems: 6
+max heap per phase (MB): {'boot': 724, 'structures': 6120, 'structures-save': 4999, 'entities': 2846, 'sprint': 4240, 'reload': 1701}
+
+[13:53:37] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[13:53:38] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+### HEAP boot 156 MB
+[13:53:45] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+---
+[13:53:55] [Server thread/INFO]: Incorrect argument for command
+[13:53:55] [Server thread/INFO]: gamerule spawnRadius 0<--[HERE]
+### HEAP boot 724 MB
+[13:54:03] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [-3, -3] to [3, 3] to be force loaded
+---
+[13:56:56] [Server thread/INFO]: That position is not loaded
+[13:57:02] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 62] to [124, 68] for force loading
+### HEAP structures 1395 MB
+### placed cathedral
+---
+[14:05:55] [Server thread/ERROR]: POI data mismatch: never registered at class_2338{x=2891, y=65, z=2861}
+[14:05:55] [Server thread/INFO]: Generated structure "kiyamet:safe_town" at 2850, 0, 2850
+[14:06:01] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [175, 175] to [181, 181] for force loading
+### placed safe_town
+---
+[14:11:34] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[14:11:35] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[14:11:42] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[14:11:42] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+---
+[14:26:52] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[14:26:53] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[14:27:00] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[14:27:00] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+---

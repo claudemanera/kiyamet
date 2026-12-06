@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "kiyamet:city_suburbs",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 140,
+  "separation": 56,
+  "salt": 66013
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "type": "kiyamet:moon",
+ "generator": {
+  "type": "minecraft:noise",
+  "settings": "kiyamet:moon",
+  "biome_source": {
+   "type": "minecraft:multi_noise",
+   "biomes": [
+    {
+     "biome": "kiyamet:moon_highlands",
+     "parameters": {
+      "temperature": [
+       -1.0,
+       0.2
+      ],
+      "humidity": 0.0,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    },
+    {
+     "biome": "kiyamet:moon_maria",
+     "parameters": {
+      "temperature": [
+       0.2,
+       1.0
+      ],
+      "humidity": 0.0,
+      "continentalness": 0.0,
+      "erosion": 0.0,
+      "weirdness": 0.0,
+      "depth": 0.0,
+      "offset": 0.0
+     }
+    }
+   ]
+  }
+ }
+}

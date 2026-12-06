@@ -1,0 +1,1720 @@
+Downloading Minecraft server
+### HEAP boot 11 MB
+Installing Fabric Loader 0.18.4(1.21.11) on the server
+Downloading required files
+Downloading library org.ow2.asm:asm:9.9
+Downloading library org.ow2.asm:asm-analysis:9.9
+Downloading library org.ow2.asm:asm-commons:9.9
+Downloading library org.ow2.asm:asm-tree:9.9
+Downloading library org.ow2.asm:asm-util:9.9
+Downloading library net.fabricmc:sponge-mixin:0.17.0+mixin.0.8.7
+Downloading library net.fabricmc:intermediary:1.21.11
+Downloading library net.fabricmc:fabric-loader:0.18.4
+Generating server launch JAR
+Unpacking 1.21.11/server-1.21.11.jar (versions:1.21.11) to versions/1.21.11/server-1.21.11.jar
+Unpacking at/yawk/lz4/lz4-java/1.8.1/lz4-java-1.8.1.jar (libraries:at.yawk.lz4:lz4-java:1.8.1) to libraries/at/yawk/lz4/lz4-java/1.8.1/lz4-java-1.8.1.jar
+Unpacking com/azure/azure-json/1.4.0/azure-json-1.4.0.jar (libraries:com.azure:azure-json:1.4.0) to libraries/com/azure/azure-json/1.4.0/azure-json-1.4.0.jar
+Unpacking com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar (libraries:com.github.oshi:oshi-core:6.9.0) to libraries/com/github/oshi/oshi-core/6.9.0/oshi-core-6.9.0.jar
+Unpacking com/google/code/gson/gson/2.13.2/gson-2.13.2.jar (libraries:com.google.code.gson:gson:2.13.2) to libraries/com/google/code/gson/gson/2.13.2/gson-2.13.2.jar
+Unpacking com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar (libraries:com.google.guava:failureaccess:1.0.3) to libraries/com/google/guava/failureaccess/1.0.3/failureaccess-1.0.3.jar
+Unpacking com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar (libraries:com.google.guava:guava:33.5.0-jre) to libraries/com/google/guava/guava/33.5.0-jre/guava-33.5.0-jre.jar
+Unpacking com/microsoft/azure/msal4j/1.23.1/msal4j-1.23.1.jar (libraries:com.microsoft.azure:msal4j:1.23.1) to libraries/com/microsoft/azure/msal4j/1.23.1/msal4j-1.23.1.jar
+Unpacking com/mojang/authlib/7.0.61/authlib-7.0.61.jar (libraries:com.mojang:authlib:7.0.61) to libraries/com/mojang/authlib/7.0.61/authlib-7.0.61.jar
+Unpacking com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar (libraries:com.mojang:brigadier:1.3.10) to libraries/com/mojang/brigadier/1.3.10/brigadier-1.3.10.jar
+Unpacking com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.jar (libraries:com.mojang:datafixerupper:9.0.19) to libraries/com/mojang/datafixerupper/9.0.19/datafixerupper-9.0.19.jar
+Unpacking com/mojang/jtracy/1.0.37/jtracy-1.0.37.jar (libraries:com.mojang:jtracy:1.0.37) to libraries/com/mojang/jtracy/1.0.37/jtracy-1.0.37.jar
+Unpacking com/mojang/logging/1.6.11/logging-1.6.11.jar (libraries:com.mojang:logging:1.6.11) to libraries/com/mojang/logging/1.6.11/logging-1.6.11.jar
+Unpacking commons-io/commons-io/2.20.0/commons-io-2.20.0.jar (libraries:commons-io:commons-io:2.20.0) to libraries/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar
+Unpacking io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar (libraries:io.netty:netty-buffer:4.2.7.Final) to libraries/io/netty/netty-buffer/4.2.7.Final/netty-buffer-4.2.7.Final.jar
+Unpacking io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar (libraries:io.netty:netty-codec-base:4.2.7.Final) to libraries/io/netty/netty-codec-base/4.2.7.Final/netty-codec-base-4.2.7.Final.jar
+Unpacking io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar (libraries:io.netty:netty-codec-compression:4.2.7.Final) to libraries/io/netty/netty-codec-compression/4.2.7.Final/netty-codec-compression-4.2.7.Final.jar
+Unpacking io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar (libraries:io.netty:netty-codec-http:4.2.7.Final) to libraries/io/netty/netty-codec-http/4.2.7.Final/netty-codec-http-4.2.7.Final.jar
+Unpacking io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar (libraries:io.netty:netty-common:4.2.7.Final) to libraries/io/netty/netty-common/4.2.7.Final/netty-common-4.2.7.Final.jar
+Unpacking io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar (libraries:io.netty:netty-handler:4.2.7.Final) to libraries/io/netty/netty-handler/4.2.7.Final/netty-handler-4.2.7.Final.jar
+Unpacking io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar (libraries:io.netty:netty-resolver:4.2.7.Final) to libraries/io/netty/netty-resolver/4.2.7.Final/netty-resolver-4.2.7.Final.jar
+Unpacking io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar (libraries:io.netty:netty-transport:4.2.7.Final) to libraries/io/netty/netty-transport/4.2.7.Final/netty-transport-4.2.7.Final.jar
+Unpacking io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar (libraries:io.netty:netty-transport-classes-epoll:4.2.7.Final) to libraries/io/netty/netty-transport-classes-epoll/4.2.7.Final/netty-transport-classes-epoll-4.2.7.Final.jar
+Unpacking io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar (libraries:io.netty:netty-transport-classes-kqueue:4.2.7.Final) to libraries/io/netty/netty-transport-classes-kqueue/4.2.7.Final/netty-transport-classes-kqueue-4.2.7.Final.jar
+Unpacking io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-x86_64.jar (libraries:io.netty:netty-transport-native-epoll:4.2.7.Final:linux-x86_64) to libraries/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-x86_64.jar
+Unpacking io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-aarch_64.jar (libraries:io.netty:netty-transport-native-epoll:4.2.7.Final:linux-aarch_64) to libraries/io/netty/netty-transport-native-epoll/4.2.7.Final/netty-transport-native-epoll-4.2.7.Final-linux-aarch_64.jar
+Unpacking io/netty/netty-transport-native-kqueue/4.2.7.Final/netty-transport-native-kqueue-4.2.7.Final-osx-x86_64.jar (libraries:io.netty:netty-transport-native-kqueue:4.2.7.Final:osx-x86_64) to libraries/io/netty/netty-transport-native-kqueue/4.2.7.Final/netty-transport-native-kqueue-4.2.7.Final-osx-x86_64.jar
+Unpacking io/netty/netty-transport-native-kqueue/4.2.7.Final/netty-transport-native-kqueue-4.2.7.Final-osx-aarch_64.jar (libraries:io.netty:netty-transport-native-kqueue:4.2.7.Final:osx-aarch_64) to libraries/io/netty/netty-transport-native-kqueue/4.2.7.Final/netty-transport-native-kqueue-4.2.7.Final-osx-aarch_64.jar
+Unpacking io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar (libraries:io.netty:netty-transport-native-unix-common:4.2.7.Final) to libraries/io/netty/netty-transport-native-unix-common/4.2.7.Final/netty-transport-native-unix-common-4.2.7.Final.jar
+Unpacking it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar (libraries:it.unimi.dsi:fastutil:8.5.18) to libraries/it/unimi/dsi/fastutil/8.5.18/fastutil-8.5.18.jar
+Unpacking net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar (libraries:net.java.dev.jna:jna:5.17.0) to libraries/net/java/dev/jna/jna/5.17.0/jna-5.17.0.jar
+Unpacking net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar (libraries:net.java.dev.jna:jna-platform:5.17.0) to libraries/net/java/dev/jna/jna-platform/5.17.0/jna-platform-5.17.0.jar
+Unpacking net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar (libraries:net.sf.jopt-simple:jopt-simple:5.0.4) to libraries/net/sf/jopt-simple/jopt-simple/5.0.4/jopt-simple-5.0.4.jar
+Unpacking org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar (libraries:org.apache.commons:commons-lang3:3.19.0) to libraries/org/apache/commons/commons-lang3/3.19.0/commons-lang3-3.19.0.jar
+Unpacking org/apache/logging/log4j/log4j-api/2.25.2/log4j-api-2.25.2.jar (libraries:org.apache.logging.log4j:log4j-api:2.25.2) to libraries/org/apache/logging/log4j/log4j-api/2.25.2/log4j-api-2.25.2.jar
+Unpacking org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.jar (libraries:org.apache.logging.log4j:log4j-core:2.25.2) to libraries/org/apache/logging/log4j/log4j-core/2.25.2/log4j-core-2.25.2.jar
+Unpacking org/apache/logging/log4j/log4j-slf4j2-impl/2.25.2/log4j-slf4j2-impl-2.25.2.jar (libraries:org.apache.logging.log4j:log4j-slf4j2-impl:2.25.2) to libraries/org/apache/logging/log4j/log4j-slf4j2-impl/2.25.2/log4j-slf4j2-impl-2.25.2.jar
+Unpacking org/joml/joml/1.10.8/joml-1.10.8.jar (libraries:org.joml:joml:1.10.8) to libraries/org/joml/joml/1.10.8/joml-1.10.8.jar
+Unpacking org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar (libraries:org.jspecify:jspecify:1.0.0) to libraries/org/jspecify/jspecify/1.0.0/jspecify-1.0.0.jar
+Unpacking org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar (libraries:org.slf4j:slf4j-api:2.0.17) to libraries/org/slf4j/slf4j-api/2.0.17/slf4j-api-2.0.17.jar
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[13:53:37] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.18.4
+[13:53:37] [main/INFO]: Fabric is preparing JARs on first launch, this may take a few seconds...
+[13:53:37] [main/WARN]: Warnings were found!
+ - Mod 'The Walking Dead' (kiyamet) 2.6.1 recommends any version of xaerominimap, which is missing!
+	 - You should install any version of xaerominimap for the optimal experience.
+ - Mod 'The Walking Dead' (kiyamet) 2.6.1 recommends any version of xaeroworldmap, which is missing!
+	 - You should install any version of xaeroworldmap for the optimal experience.
+[13:53:37] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.141.6+1.21.11
+	   |-- fabric-api-base 1.0.5+4ebb5c083e
+	   |-- fabric-api-lookup-api-v1 1.6.114+20dc27073e
+	   |-- fabric-biome-api-v1 17.1.1+4fc5413f3e
+	   |-- fabric-block-api-v1 1.1.10+4ebb5c083e
+	   |-- fabric-block-view-api-v2 1.0.39+4ebb5c083e
+	   |-- fabric-command-api-v2 2.4.7+6b42a6003e
+	   |-- fabric-content-registries-v0 10.2.14+4fc5413f3e
+	   |-- fabric-convention-tags-v1 2.1.55+7f945d5b3e
+	   |-- fabric-convention-tags-v2 2.17.3+8ef948ba3e
+	   |-- fabric-crash-report-info-v1 0.3.23+4ebb5c083e
+	   |-- fabric-data-attachment-api-v1 1.8.48+eed0806f3e
+	   |-- fabric-data-generation-api-v1 23.5.0+88d7da613e
+	   |-- fabric-dimensions-v1 4.0.28+4fc5413f3e
+	   |-- fabric-entity-events-v1 3.1.1+1d0ab4303e
+	   |-- fabric-events-interaction-v0 4.1.1+3b89ecf63e
+	   |-- fabric-game-rule-api-v1 2.0.3+4fc5413f3e
+	   |-- fabric-item-api-v1 11.6.0+67f17bb43e
+	   |-- fabric-item-group-api-v1 4.2.36+4fc5413f3e
+	   |-- fabric-key-binding-api-v1 1.1.7+4fc5413f3e
+	   |-- fabric-lifecycle-events-v1 2.6.15+4ebb5c083e
+	   |-- fabric-loot-api-v2 3.0.73+3f89f5a53e
+	   |-- fabric-loot-api-v3 2.0.20+78c8b4663e
+	   |-- fabric-message-api-v1 6.1.12+4ebb5c083e
+	   |-- fabric-model-loading-api-v1 6.0.15+4fc5413f3e
+	   |-- fabric-networking-api-v1 5.1.6+6b6d71a53e
+	   |-- fabric-object-builder-api-v1 21.1.40+4fc5413f3e
+	   |-- fabric-particles-v1 4.2.12+4fc5413f3e
+	   |-- fabric-recipe-api-v1 8.2.4+4ebb5c083e
+	   |-- fabric-registry-sync-v0 6.2.6+1718722b3e
+	   |-- fabric-renderer-api-v1 8.0.3+f4ffd2e53e
+	   |-- fabric-renderer-indigo 5.0.3+f4ffd2e53e
+	   |-- fabric-rendering-fluids-v1 3.1.43+4ebb5c083e
+	   |-- fabric-rendering-v1 16.2.10+0290ad933e
+	   |-- fabric-resource-conditions-api-v1 5.0.35+4fc5413f3e
+	   |-- fabric-resource-loader-v0 3.3.4+4fc5413f3e
+	   |-- fabric-resource-loader-v1 1.0.10+78c8b4663e
+	   |-- fabric-screen-api-v1 3.1.7+4ebb5c083e
+	   |-- fabric-screen-handler-api-v1 1.3.162+4fc5413f3e
+	   |-- fabric-serialization-api-v1 1.0.5+4ebb5c083e
+	   |-- fabric-sound-api-v1 1.0.51+4fc5413f3e
+	   |-- fabric-tag-api-v1 1.3.0+88d7da613e
+	   |-- fabric-transfer-api-v1 6.0.25+4fc5413f3e
+	   \-- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
+	- fabricloader 0.18.4
+	   \-- mixinextras 0.5.0
+	- geckolib 5.4.4
+	- java 21
+	- kiyamet 2.6.1
+	- minecraft 1.21.11
+[13:53:37] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/work/kiyamet/kiyamet/srv/libraries/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[13:53:37] [main/INFO]: Compatibility level set to JAVA_21
+[13:53:37] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[13:53:38] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+### HEAP boot 156 MB
+[13:53:45] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[13:53:45] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[13:53:46] [main/INFO]: No existing world data, creating new world
+[13:53:47] [main/INFO]: Loaded 1536 recipes
+[13:53:47] [main/INFO]: Loaded 1584 advancements
+[13:53:47] [main/INFO]: Applied 1371 biome modifications to 61 of 68 new biomes in 20.29 ms
+[13:53:47] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[13:53:47] [Server thread/INFO]: Loading properties
+[13:53:47] [Server thread/INFO]: Default game type: SURVIVAL
+[13:53:47] [Server thread/INFO]: Generating keypair
+[13:53:47] [Server thread/INFO]: Starting Minecraft server on *:25565
+[13:53:48] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:53:48] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[13:53:48] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[13:53:48] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:53:48] [Server thread/INFO]: Preparing level "world"
+[13:53:48] [Server thread/INFO]: Selecting global world spawn...
+[13:53:55] [Server thread/INFO]: Loading 0 persistent chunks...
+[13:53:55] [Server thread/INFO]: Preparing spawn area: 100%
+[13:53:55] [Server thread/INFO]: Time elapsed: 6799 ms
+[13:53:55] [Server thread/INFO]: Done (7.147s)! For help, type "help"
+[13:53:55] [Server thread/INFO]: Incorrect argument for command
+[13:53:55] [Server thread/INFO]: gamerule spawnRadius 0<--[HERE]
+### HEAP boot 724 MB
+[13:54:03] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [-3, -3] to [3, 3] to be force loaded
+[13:54:10] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [34, 34] to [40, 40] to be force loaded
+[13:54:11] [Server thread/INFO]: Generated structure "kiyamet:abandoned_farm" at 600, 0, 600
+[13:54:11] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 14941ms or 298 ticks behind
+[13:54:13] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [34, 34] to [40, 40] for force loading
+### placed abandoned_farm
+### HEAP structures 640 MB
+[13:54:19] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [62, 34] to [68, 40] to be force loaded
+[13:54:21] [Server thread/INFO]: Generated structure "kiyamet:abandoned_hospital" at 1050, 0, 600
+[13:54:27] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [62, 34] to [68, 40] for force loading
+### placed abandoned_hospital
+### HEAP structures 652 MB
+[13:54:32] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [90, 34] to [96, 40] to be force loaded
+[13:54:32] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4637ms or 92 ticks behind
+[13:54:33] [Server thread/INFO]: Generated structure "kiyamet:abandoned_mall" at 1500, 0, 600
+[13:54:39] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [90, 34] to [96, 40] for force loading
+### placed abandoned_mall
+### HEAP structures 929 MB
+[13:54:47] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [118, 34] to [124, 40] to be force loaded
+[13:54:47] [Server thread/INFO]: Generated structure "kiyamet:abandoned_mine" at 1950, 0, 600
+[13:54:52] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 34] to [124, 40] for force loading
+### placed abandoned_mine
+[13:54:59] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [147, 34] to [153, 40] to be force loaded
+[13:54:59] [Server thread/INFO]: Generated structure "kiyamet:ancient_underground_city" at 2400, 0, 600
+[13:54:59] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6306ms or 126 ticks behind
+### HEAP structures 917 MB
+[13:55:05] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [147, 34] to [153, 40] for force loading
+### placed ancient_underground_city
+[13:55:11] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [175, 34] to [181, 40] to be force loaded
+[13:55:12] [Server thread/INFO]: Generated structure "kiyamet:armory_depot" at 2850, 0, 600
+[13:55:16] [Server thread/INFO]: Villager class_1646['Villager'/788, l='ServerLevel[world]', x=2820.63, y=69.50, z=564.28] died, message: 'Villager suffocated in a wall'
+[13:55:16] [Server thread/INFO]: Villager class_1646['Villager'/806, l='ServerLevel[world]', x=2820.37, y=63.56, z=576.72] died, message: 'Villager suffocated in a wall'
+### HEAP structures 905 MB
+[13:55:19] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [175, 34] to [181, 40] for force loading
+### placed armory_depot
+[13:55:24] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [203, 34] to [209, 40] to be force loaded
+[13:55:24] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5361ms or 107 ticks behind
+[13:55:26] [Server thread/INFO]: Generated structure "kiyamet:army_base" at 3300, 0, 600
+[13:55:26] [Server thread/INFO]: Server empty for 60 seconds, pausing
+### HEAP structures 1291 MB
+[13:55:32] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [203, 34] to [209, 40] for force loading
+### placed army_base
+[13:55:38] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [231, 34] to [237, 40] to be force loaded
+[13:55:39] [Server thread/INFO]: Generated structure "kiyamet:asylum" at 3750, 0, 600
+[13:55:45] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [231, 34] to [237, 40] for force loading
+### placed asylum
+### HEAP structures 673 MB
+[13:55:50] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [259, 34] to [265, 40] to be force loaded
+[13:55:50] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4362ms or 87 ticks behind
+[13:55:52] [Server thread/INFO]: Generated structure "kiyamet:barracks" at 4200, 0, 600
+[13:55:58] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [259, 34] to [265, 40] for force loading
+### placed barracks
+### HEAP structures 777 MB
+[13:56:04] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [287, 34] to [293, 40] to be force loaded
+[13:56:05] [Server thread/INFO]: Generated structure "kiyamet:border_outpost" at 4650, 0, 600
+[13:56:11] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [287, 34] to [293, 40] for force loading
+### placed border_outpost
+[13:56:16] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [34, 62] to [40, 68] to be force loaded
+[13:56:16] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4202ms or 84 ticks behind
+### HEAP structures 843 MB
+[13:56:18] [Server thread/INFO]: Generated structure "kiyamet:bunker" at 600, 0, 1050
+[13:56:24] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [34, 62] to [40, 68] for force loading
+### placed bunker
+[13:56:28] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [62, 62] to [68, 68] to be force loaded
+[13:56:31] [Server thread/INFO]: Generated structure "kiyamet:buried_pyramid" at 1050, 0, 1050
+### HEAP structures 1328 MB
+[13:56:37] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [62, 62] to [68, 68] for force loading
+### placed buried_pyramid
+[13:56:42] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [90, 62] to [96, 68] to be force loaded
+[13:56:42] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4584ms or 91 ticks behind
+[13:56:44] [Server thread/INFO]: Generated structure "kiyamet:canyon_camp" at 1500, 0, 1050
+### HEAP structures 1379 MB
+[13:56:50] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [90, 62] to [96, 68] for force loading
+### placed canyon_camp
+[13:56:55] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [118, 62] to [124, 68] to be force loaded
+[13:56:56] [Server thread/INFO]: That position is not loaded
+[13:57:02] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 62] to [124, 68] for force loading
+### HEAP structures 1395 MB
+### placed cathedral
+[13:57:07] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [147, 62] to [153, 68] to be force loaded
+[13:57:07] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4557ms or 91 ticks behind
+[13:57:09] [Server thread/INFO]: Generated structure "kiyamet:cave_camp" at 2400, 0, 1050
+[13:57:15] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [147, 62] to [153, 68] for force loading
+### placed cave_camp
+[13:57:17] [Server thread/INFO]: The nearest kiyamet:city_dead_metropolis is at [7616, ~, -6400] (9854 blocks away)
+[13:57:17] [Server thread/INFO]: Locating element kiyamet:city_dead_metropolis took 1354 ms
+### HEAP structures 1291 MB
+### HEAP structures 1686 MB
+[13:57:33] [Server thread/INFO]: The nearest kiyamet:city_frozen_mountain is at [-7296, ~, 12672] (14698 blocks away)
+[13:57:33] [Server thread/INFO]: Locating element kiyamet:city_frozen_mountain took 5042 ms
+[13:57:33] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4994ms or 99 ticks behind
+[13:57:41] [Server thread/INFO]: The nearest kiyamet:city_industrial is at [1136, ~, 5680] (5805 blocks away)
+[13:57:41] [Server thread/INFO]: Locating element kiyamet:city_industrial took 1409 ms
+### HEAP structures 1539 MB
+[13:57:53] [Server thread/INFO]: The nearest kiyamet:city_oasis is at [-4432, ~, -4000] (6020 blocks away)
+[13:57:53] [Server thread/INFO]: Locating element kiyamet:city_oasis took 532 ms
+### HEAP structures 1125 MB
+[13:58:06] [Server thread/INFO]: The nearest kiyamet:city_port is at [8992, ~, 896] (8944 blocks away)
+[13:58:06] [Server thread/INFO]: Locating element kiyamet:city_port took 1655 ms
+[13:58:17] [Server thread/INFO]: The nearest kiyamet:city_quarantine is at [-5200, ~, 48] (5296 blocks away)
+[13:58:17] [Server thread/INFO]: Locating element kiyamet:city_quarantine took 707 ms
+### HEAP structures 1089 MB
+[13:58:29] [Server thread/INFO]: The nearest kiyamet:city_suburbs is at [976, ~, -1344] (1579 blocks away)
+[13:58:29] [Server thread/INFO]: Locating element kiyamet:city_suburbs took 323 ms
+### HEAP structures 1601 MB
+[13:58:47] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [90, 90] to [96, 96] to be force loaded
+[13:58:47] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5552ms or 111 ticks behind
+[13:58:48] [Server thread/INFO]: Generated structure "kiyamet:core_chamber" at 1500, 0, 1500
+### HEAP structures 1814 MB
+[13:58:54] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [90, 90] to [96, 96] for force loading
+### placed core_chamber
+[13:58:58] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [118, 90] to [124, 96] to be force loaded
+[13:59:00] [Server thread/INFO]: Generated structure "kiyamet:crashed_helicopter" at 1950, 0, 1500
+### HEAP structures 1539 MB
+[13:59:07] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 90] to [124, 96] for force loading
+### placed crashed_helicopter
+[13:59:12] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [147, 90] to [153, 96] to be force loaded
+[13:59:12] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4688ms or 93 ticks behind
+[13:59:13] [Server thread/INFO]: Generated structure "kiyamet:cryo_vault" at 2400, 0, 1500
+### HEAP structures 1526 MB
+[13:59:19] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [147, 90] to [153, 96] for force loading
+### placed cryo_vault
+[13:59:26] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [175, 90] to [181, 96] to be force loaded
+[13:59:26] [Server thread/INFO]: Generated structure "kiyamet:crystal_cavern" at 2850, 0, 1500
+[13:59:32] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [175, 90] to [181, 96] for force loading
+### placed crystal_cavern
+### HEAP structures 1773 MB
+[13:59:38] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [203, 90] to [209, 96] to be force loaded
+[13:59:38] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5233ms or 104 ticks behind
+[13:59:39] [Server thread/INFO]: Generated structure "kiyamet:data_center" at 3300, 0, 1500
+[13:59:45] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [203, 90] to [209, 96] for force loading
+### placed data_center
+### HEAP structures 1256 MB
+[13:59:50] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [231, 90] to [237, 96] to be force loaded
+[13:59:52] [Server thread/INFO]: Generated structure "kiyamet:dome_settlement" at 3750, 0, 1500
+[13:59:58] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [231, 90] to [237, 96] for force loading
+### placed dome_settlement
+### HEAP structures 1716 MB
+[14:00:05] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [259, 90] to [265, 96] to be force loaded
+[14:00:05] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5562ms or 111 ticks behind
+[14:00:05] [Server thread/INFO]: Generated structure "kiyamet:drone_hangar" at 4200, 0, 1500
+[14:00:11] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [259, 90] to [265, 96] for force loading
+### placed drone_hangar
+[14:00:17] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [287, 90] to [293, 96] to be force loaded
+[14:00:18] [Server thread/INFO]: Generated structure "kiyamet:field_hospital" at 4650, 0, 1500
+### HEAP structures 2047 MB
+[14:00:24] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [287, 90] to [293, 96] for force loading
+### placed field_hospital
+[14:00:29] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [34, 118] to [40, 124] to be force loaded
+[14:00:29] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4606ms or 92 ticks behind
+[14:00:31] [Server thread/INFO]: Generated structure "kiyamet:fire_lookout" at 600, 0, 1950
+### HEAP structures 1483 MB
+[14:00:37] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [34, 118] to [40, 124] for force loading
+### placed fire_lookout
+[14:00:42] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [62, 118] to [68, 124] to be force loaded
+[14:00:43] [Server thread/INFO]: Generated structure "kiyamet:fire_station" at 1050, 0, 1950
+[14:00:50] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [62, 118] to [68, 124] for force loading
+### HEAP structures 1631 MB
+### placed fire_station
+[14:00:55] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [90, 118] to [96, 124] to be force loaded
+[14:00:55] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4856ms or 97 ticks behind
+[14:00:57] [Server thread/INFO]: Generated structure "kiyamet:fishing_village" at 1500, 0, 1950
+[14:01:03] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [90, 118] to [96, 124] for force loading
+### placed fishing_village
+### HEAP structures 1987 MB
+[14:01:08] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [118, 118] to [124, 124] to be force loaded
+[14:01:10] [Server thread/INFO]: Generated structure "kiyamet:frozen_ship" at 1950, 0, 1950
+[14:01:16] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 118] to [124, 124] for force loading
+### placed frozen_ship
+### HEAP structures 1594 MB
+[14:01:21] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [147, 118] to [153, 124] to be force loaded
+[14:01:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4885ms or 97 ticks behind
+[14:01:23] [Server thread/INFO]: Generated structure "kiyamet:gas_station" at 2400, 0, 1950
+[14:01:29] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [147, 118] to [153, 124] for force loading
+### placed gas_station
+[14:01:34] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [175, 118] to [181, 124] to be force loaded
+### HEAP structures 2046 MB
+[14:01:37] [Server thread/INFO]: Generated structure "kiyamet:grand_mosque" at 2850, 0, 1950
+[14:01:42] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [175, 118] to [181, 124] for force loading
+### placed grand_mosque
+[14:01:47] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [203, 118] to [209, 124] to be force loaded
+[14:01:47] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4540ms or 90 ticks behind
+[14:01:49] [Server thread/INFO]: Generated structure "kiyamet:hive_nest" at 3300, 0, 1950
+### HEAP structures 2285 MB
+[14:01:55] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [203, 118] to [209, 124] for force loading
+### placed hive_nest
+[14:01:59] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [231, 118] to [237, 124] to be force loaded
+[14:02:02] [Server thread/INFO]: Generated structure "kiyamet:jungle_ruins" at 3750, 0, 1950
+### HEAP structures 2010 MB
+[14:02:08] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [231, 118] to [237, 124] for force loading
+### placed jungle_ruins
+[14:02:12] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [259, 118] to [265, 124] to be force loaded
+[14:02:12] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3171ms or 63 ticks behind
+[14:02:15] [Server thread/INFO]: Generated structure "kiyamet:lava_forge" at 4200, 0, 1950
+[14:02:21] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [259, 118] to [265, 124] for force loading
+### HEAP structures 2352 MB
+### placed lava_forge
+[14:02:26] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [287, 118] to [293, 124] to be force loaded
+[14:02:28] [Server thread/INFO]: Generated structure "kiyamet:lost_library" at 4650, 0, 1950
+[14:02:34] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [287, 118] to [293, 124] for force loading
+### placed lost_library
+### HEAP structures 1909 MB
+[14:02:39] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [34, 147] to [40, 153] to be force loaded
+[14:02:39] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4570ms or 91 ticks behind
+[14:02:41] [Server thread/INFO]: Generated structure "kiyamet:luxury_hotel" at 600, 0, 2400
+[14:02:47] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [34, 147] to [40, 153] for force loading
+### placed luxury_hotel
+### HEAP structures 2212 MB
+[14:02:52] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [62, 147] to [68, 153] to be force loaded
+[14:02:54] [Server thread/INFO]: Generated structure "kiyamet:metro_station" at 1050, 0, 2400
+[14:03:00] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [62, 147] to [68, 153] for force loading
+### placed metro_station
+[14:03:05] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [90, 147] to [96, 153] to be force loaded
+[14:03:05] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5068ms or 101 ticks behind
+[14:03:06] [Server thread/INFO]: Generated structure "kiyamet:military_checkpoint" at 1500, 0, 2400
+### HEAP structures 2547 MB
+[14:03:13] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [90, 147] to [96, 153] for force loading
+### placed military_checkpoint
+[14:03:17] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [118, 147] to [124, 153] to be force loaded
+[14:03:20] [Server thread/INFO]: Generated structure "kiyamet:missile_silo" at 1950, 0, 2400
+### HEAP structures 2136 MB
+[14:03:26] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 147] to [124, 153] for force loading
+### placed missile_silo
+[14:03:31] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [147, 147] to [153, 153] to be force loaded
+[14:03:31] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5268ms or 105 ticks behind
+[14:03:33] [Server thread/INFO]: Generated structure "kiyamet:morgue" at 2400, 0, 2400
+### HEAP structures 2119 MB
+[14:03:39] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [147, 147] to [153, 153] for force loading
+### placed morgue
+[14:03:44] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [175, 147] to [181, 153] to be force loaded
+[14:03:46] [Server thread/INFO]: Generated structure "kiyamet:mushroom_camp" at 2850, 0, 2400
+[14:03:52] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [175, 147] to [181, 153] for force loading
+### placed mushroom_camp
+### HEAP structures 2948 MB
+[14:03:57] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [203, 147] to [209, 153] to be force loaded
+[14:03:57] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4457ms or 89 ticks behind
+[14:03:58] [Server thread/INFO]: Generated structure "kiyamet:outbreak_lab" at 3300, 0, 2400
+[14:04:04] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [203, 147] to [209, 153] for force loading
+### placed outbreak_lab
+### HEAP structures 2278 MB
+[14:04:09] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [231, 147] to [237, 153] to be force loaded
+[14:04:11] [Server thread/INFO]: Generated structure "kiyamet:pharmacy" at 3750, 0, 2400
+[14:04:17] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [231, 147] to [237, 153] for force loading
+### placed pharmacy
+[14:04:22] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [259, 147] to [265, 153] to be force loaded
+[14:04:22] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4127ms or 82 ticks behind
+### HEAP structures 2280 MB
+[14:04:24] [Server thread/INFO]: Generated structure "kiyamet:police_station" at 4200, 0, 2400
+[14:04:30] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [259, 147] to [265, 153] for force loading
+### placed police_station
+[14:04:35] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [287, 147] to [293, 153] to be force loaded
+[14:04:37] [Server thread/INFO]: Generated structure "kiyamet:quarantine_zone" at 4650, 0, 2400
+### HEAP structures 2309 MB
+[14:04:43] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [287, 147] to [293, 153] for force loading
+### placed quarantine_zone
+[14:04:49] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [34, 175] to [40, 181] to be force loaded
+[14:04:49] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5692ms or 113 ticks behind
+[14:04:50] [Server thread/INFO]: Generated structure "kiyamet:radar_station" at 600, 0, 2850
+### HEAP structures 2816 MB
+[14:04:56] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [34, 175] to [40, 181] for force loading
+### placed radar_station
+[14:05:01] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [62, 175] to [68, 181] to be force loaded
+[14:05:03] [Server thread/INFO]: Generated structure "kiyamet:research_tower" at 1050, 0, 2850
+### HEAP structures 3053 MB
+[14:05:09] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [62, 175] to [68, 181] for force loading
+### placed research_tower
+[14:05:14] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [90, 175] to [96, 181] to be force loaded
+[14:05:14] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4188ms or 83 ticks behind
+[14:05:16] [Server thread/INFO]: Generated structure "kiyamet:robot_plant" at 1500, 0, 2850
+[14:05:22] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [90, 175] to [96, 181] for force loading
+### placed robot_plant
+### HEAP structures 3185 MB
+[14:05:28] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [118, 175] to [124, 181] to be force loaded
+[14:05:29] [Server thread/INFO]: Generated structure "kiyamet:rooftop_camp" at 1950, 0, 2850
+[14:05:35] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 175] to [124, 181] for force loading
+### placed rooftop_camp
+### HEAP structures 2316 MB
+[14:05:41] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [147, 175] to [153, 181] to be force loaded
+[14:05:41] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4819ms or 96 ticks behind
+[14:05:43] [Server thread/INFO]: Generated structure "kiyamet:ruined_city_center" at 2400, 0, 2850
+[14:05:48] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [147, 175] to [153, 181] for force loading
+### placed ruined_city_center
+### HEAP structures 4924 MB
+[14:05:55] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [175, 175] to [181, 181] to be force loaded
+[14:05:55] [Server thread/ERROR]: POI data mismatch: never registered at class_2338{x=2891, y=65, z=2861}
+[14:05:55] [Server thread/INFO]: Generated structure "kiyamet:safe_town" at 2850, 0, 2850
+[14:06:01] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [175, 175] to [181, 181] for force loading
+### placed safe_town
+[14:06:07] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [203, 175] to [209, 181] to be force loaded
+[14:06:07] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5089ms or 101 ticks behind
+[14:06:08] [Server thread/INFO]: Generated structure "kiyamet:school" at 3300, 0, 2850
+### HEAP structures 4279 MB
+[14:06:14] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [203, 175] to [209, 181] for force loading
+### placed school
+[14:06:18] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [231, 175] to [237, 181] to be force loaded
+[14:06:21] [Server thread/INFO]: Generated structure "kiyamet:sewer_network" at 3750, 0, 2850
+### HEAP structures 4562 MB
+[14:06:27] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [231, 175] to [237, 181] for force loading
+### placed sewer_network
+[14:06:32] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [259, 175] to [265, 181] to be force loaded
+[14:06:32] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4778ms or 95 ticks behind
+[14:06:34] [Server thread/INFO]: Generated structure "kiyamet:shadow_ruins" at 4200, 0, 2850
+### HEAP structures 4550 MB
+[14:06:40] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [259, 175] to [265, 181] for force loading
+### placed shadow_ruins
+[14:06:45] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [287, 175] to [293, 181] to be force loaded
+[14:06:47] [Server thread/INFO]: Generated structure "kiyamet:small_church" at 4650, 0, 2850
+[14:06:53] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [287, 175] to [293, 181] for force loading
+### placed small_church
+### HEAP structures 5644 MB
+[14:06:59] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [34, 203] to [40, 209] to be force loaded
+[14:06:59] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5167ms or 103 ticks behind
+[14:07:00] [Server thread/INFO]: Generated structure "kiyamet:small_mosque" at 600, 0, 3300
+[14:07:06] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [34, 203] to [40, 209] for force loading
+### placed small_mosque
+### HEAP structures 6007 MB
+[14:07:11] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [62, 203] to [68, 209] to be force loaded
+[14:07:13] [Server thread/INFO]: Generated structure "kiyamet:solar_farm" at 1050, 0, 3300
+[14:07:19] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [62, 203] to [68, 209] for force loading
+### placed solar_farm
+[14:07:23] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [90, 203] to [96, 209] to be force loaded
+[14:07:23] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3930ms or 78 ticks behind
+### HEAP structures 6120 MB
+[14:07:26] [Server thread/INFO]: Generated structure "kiyamet:swamp_witch_hut" at 1500, 0, 3300
+[14:07:32] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [90, 203] to [96, 209] for force loading
+### placed swamp_witch_hut
+[14:07:39] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [118, 203] to [124, 209] to be force loaded
+[14:07:39] [Server thread/INFO]: Generated structure "kiyamet:tank_graveyard" at 1950, 0, 3300
+### HEAP structures 5991 MB
+[14:07:44] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 203] to [124, 209] for force loading
+### placed tank_graveyard
+[14:07:51] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [147, 203] to [153, 209] to be force loaded
+[14:07:51] [Server thread/INFO]: Generated structure "kiyamet:tech_outpost" at 2400, 0, 3300
+[14:07:51] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6210ms or 124 ticks behind
+### HEAP structures 3152 MB
+[14:07:57] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [147, 203] to [153, 209] for force loading
+### placed tech_outpost
+[14:08:02] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [175, 203] to [181, 209] to be force loaded
+[14:08:04] [Server thread/INFO]: Generated structure "kiyamet:teleport_lab" at 2850, 0, 3300
+[14:08:10] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [175, 203] to [181, 209] for force loading
+### HEAP structures 5259 MB
+### placed teleport_lab
+[14:08:15] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [203, 203] to [209, 209] to be force loaded
+[14:08:15] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4252ms or 85 ticks behind
+[14:08:17] [Server thread/INFO]: Generated structure "kiyamet:treehouse_village" at 3300, 0, 3300
+[14:08:23] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [203, 203] to [209, 209] for force loading
+### placed treehouse_village
+### HEAP structures 5695 MB
+[14:08:28] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [231, 203] to [237, 209] to be force loaded
+[14:08:30] [Server thread/INFO]: Generated structure "kiyamet:twd_farm" at 3750, 0, 3300
+[14:08:36] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [231, 203] to [237, 209] for force loading
+### placed twd_farm
+[14:08:40] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [259, 203] to [265, 209] to be force loaded
+[14:08:40] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3792ms or 75 ticks behind
+### HEAP structures 5518 MB
+[14:08:43] [Server thread/INFO]: Generated structure "kiyamet:twd_hilltop" at 4200, 0, 3300
+[14:08:49] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [259, 203] to [265, 209] for force loading
+### placed twd_hilltop
+[14:08:54] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [287, 203] to [293, 209] to be force loaded
+### HEAP structures 5851 MB
+[14:08:56] [Server thread/INFO]: Generated structure "kiyamet:twd_kingdom" at 4650, 0, 3300
+[14:09:02] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [287, 203] to [293, 209] for force loading
+### placed twd_kingdom
+[14:09:09] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [34, 231] to [40, 237] to be force loaded
+[14:09:09] [Server thread/INFO]: Generated structure "kiyamet:twd_masked_camp" at 600, 0, 3750
+[14:09:09] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6282ms or 125 ticks behind
+### HEAP structures 3965 MB
+[14:09:15] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [34, 231] to [40, 237] for force loading
+### placed twd_masked_camp
+[14:09:20] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [62, 231] to [68, 237] to be force loaded
+[14:09:22] [Server thread/INFO]: Generated structure "kiyamet:twd_prison" at 1050, 0, 3750
+### HEAP structures 4814 MB
+[14:09:28] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [62, 231] to [68, 237] for force loading
+### placed twd_prison
+[14:09:33] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [90, 231] to [96, 237] to be force loaded
+[14:09:33] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4358ms or 87 ticks behind
+[14:09:35] [Server thread/INFO]: Generated structure "kiyamet:twd_raider_factory" at 1500, 0, 3750
+[14:09:41] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [90, 231] to [96, 237] for force loading
+### HEAP structures 4930 MB
+### placed twd_raider_factory
+[14:09:47] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [118, 231] to [124, 237] to be force loaded
+[14:09:48] [Server thread/INFO]: Generated structure "kiyamet:twd_terminal" at 1950, 0, 3750
+[14:09:54] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [118, 231] to [124, 237] for force loading
+### placed twd_terminal
+### HEAP structures 5796 MB
+[14:09:59] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [147, 231] to [153, 237] to be force loaded
+[14:09:59] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 4663ms or 93 ticks behind
+[14:10:01] [Server thread/INFO]: Generated structure "kiyamet:twd_walled_town" at 2400, 0, 3750
+[14:10:07] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [147, 231] to [153, 237] for force loading
+### placed twd_walled_town
+### HEAP structures 5990 MB
+[14:10:14] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [175, 231] to [181, 237] to be force loaded
+[14:10:15] [Server thread/INFO]: Generated structure "kiyamet:underground_prison" at 2850, 0, 3750
+[14:10:20] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [175, 231] to [181, 237] for force loading
+### placed underground_prison
+[14:10:26] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [203, 231] to [209, 237] to be force loaded
+[14:10:26] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5697ms or 113 ticks behind
+[14:10:27] [Server thread/INFO]: Generated structure "kiyamet:volcano_station" at 3300, 0, 3750
+### HEAP structures 4197 MB
+[14:10:33] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [203, 231] to [209, 237] for force loading
+### placed volcano_station
+[14:10:37] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [231, 231] to [237, 237] to be force loaded
+[14:10:40] [Server thread/INFO]: Generated structure "kiyamet:weather_station" at 3750, 0, 3750
+### HEAP structures 5439 MB
+[14:10:46] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [231, 231] to [237, 237] for force loading
+### placed weather_station
+[14:10:46] [Server thread/INFO]: Saving the game (this may take a moment!)
+### HEAP structures-save 4999 MB
+[14:11:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:11:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (orbit): All chunks are saved
+[14:11:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[14:11:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:11:00] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:11:00] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:11:00] [Server thread/INFO]: Saved the game
+[14:11:00] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 13549ms or 270 ticks behind
+[14:11:07] [Server thread/INFO]: Stopping the server
+[14:11:07] [Server thread/INFO]: Stopping server
+[14:11:07] [Server thread/INFO]: Saving players
+[14:11:07] [Server thread/INFO]: Saving worlds
+### HEAP structures-save 4428 MB
+[14:11:17] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+### HEAP structures-save 2492 MB
+[14:11:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/kiyamet:orbit
+[14:11:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/kiyamet:moon
+[14:11:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[14:11:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:11:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:11:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (orbit): All chunks are saved
+[14:11:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[14:11:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:11:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:11:31] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+### HEAP structures-save 8 MB
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[14:11:34] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.18.4
+[14:11:34] [main/WARN]: Warnings were found!
+ - Mod 'The Walking Dead' (kiyamet) 2.6.1 recommends any version of xaerominimap, which is missing!
+	 - You should install any version of xaerominimap for the optimal experience.
+ - Mod 'The Walking Dead' (kiyamet) 2.6.1 recommends any version of xaeroworldmap, which is missing!
+	 - You should install any version of xaeroworldmap for the optimal experience.
+[14:11:34] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.141.6+1.21.11
+	   |-- fabric-api-base 1.0.5+4ebb5c083e
+	   |-- fabric-api-lookup-api-v1 1.6.114+20dc27073e
+	   |-- fabric-biome-api-v1 17.1.1+4fc5413f3e
+	   |-- fabric-block-api-v1 1.1.10+4ebb5c083e
+	   |-- fabric-block-view-api-v2 1.0.39+4ebb5c083e
+	   |-- fabric-command-api-v2 2.4.7+6b42a6003e
+	   |-- fabric-content-registries-v0 10.2.14+4fc5413f3e
+	   |-- fabric-convention-tags-v1 2.1.55+7f945d5b3e
+	   |-- fabric-convention-tags-v2 2.17.3+8ef948ba3e
+	   |-- fabric-crash-report-info-v1 0.3.23+4ebb5c083e
+	   |-- fabric-data-attachment-api-v1 1.8.48+eed0806f3e
+	   |-- fabric-data-generation-api-v1 23.5.0+88d7da613e
+	   |-- fabric-dimensions-v1 4.0.28+4fc5413f3e
+	   |-- fabric-entity-events-v1 3.1.1+1d0ab4303e
+	   |-- fabric-events-interaction-v0 4.1.1+3b89ecf63e
+	   |-- fabric-game-rule-api-v1 2.0.3+4fc5413f3e
+	   |-- fabric-item-api-v1 11.6.0+67f17bb43e
+	   |-- fabric-item-group-api-v1 4.2.36+4fc5413f3e
+	   |-- fabric-key-binding-api-v1 1.1.7+4fc5413f3e
+	   |-- fabric-lifecycle-events-v1 2.6.15+4ebb5c083e
+	   |-- fabric-loot-api-v2 3.0.73+3f89f5a53e
+	   |-- fabric-loot-api-v3 2.0.20+78c8b4663e
+	   |-- fabric-message-api-v1 6.1.12+4ebb5c083e
+	   |-- fabric-model-loading-api-v1 6.0.15+4fc5413f3e
+	   |-- fabric-networking-api-v1 5.1.6+6b6d71a53e
+	   |-- fabric-object-builder-api-v1 21.1.40+4fc5413f3e
+	   |-- fabric-particles-v1 4.2.12+4fc5413f3e
+	   |-- fabric-recipe-api-v1 8.2.4+4ebb5c083e
+	   |-- fabric-registry-sync-v0 6.2.6+1718722b3e
+	   |-- fabric-renderer-api-v1 8.0.3+f4ffd2e53e
+	   |-- fabric-renderer-indigo 5.0.3+f4ffd2e53e
+	   |-- fabric-rendering-fluids-v1 3.1.43+4ebb5c083e
+	   |-- fabric-rendering-v1 16.2.10+0290ad933e
+	   |-- fabric-resource-conditions-api-v1 5.0.35+4fc5413f3e
+	   |-- fabric-resource-loader-v0 3.3.4+4fc5413f3e
+	   |-- fabric-resource-loader-v1 1.0.10+78c8b4663e
+	   |-- fabric-screen-api-v1 3.1.7+4ebb5c083e
+	   |-- fabric-screen-handler-api-v1 1.3.162+4fc5413f3e
+	   |-- fabric-serialization-api-v1 1.0.5+4ebb5c083e
+	   |-- fabric-sound-api-v1 1.0.51+4fc5413f3e
+	   |-- fabric-tag-api-v1 1.3.0+88d7da613e
+	   |-- fabric-transfer-api-v1 6.0.25+4fc5413f3e
+	   \-- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
+	- fabricloader 0.18.4
+	   \-- mixinextras 0.5.0
+	- geckolib 5.4.4
+	- java 21
+	- kiyamet 2.6.1
+	- minecraft 1.21.11
+[14:11:34] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/work/kiyamet/kiyamet/srv/libraries/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[14:11:34] [main/INFO]: Compatibility level set to JAVA_21
+[14:11:34] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[14:11:35] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[14:11:42] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[14:11:42] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[14:11:44] [main/INFO]: Loaded 1536 recipes
+[14:11:44] [main/INFO]: Loaded 1584 advancements
+[14:11:44] [main/INFO]: Applied 1371 biome modifications to 61 of 68 new biomes in 35.45 ms
+[14:11:44] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[14:11:44] [Server thread/INFO]: Loading properties
+[14:11:44] [Server thread/INFO]: Default game type: SURVIVAL
+[14:11:44] [Server thread/INFO]: Generating keypair
+[14:11:44] [Server thread/INFO]: Starting Minecraft server on *:25565
+[14:11:44] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:11:44] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:11:44] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:11:44] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:11:44] [Server thread/INFO]: Preparing level "world"
+[14:11:45] [Server thread/INFO]: Loading 121 persistent chunks...
+[14:11:45] [Server thread/INFO]: Preparing spawn area: 7%
+[14:11:46] [Server thread/INFO]: Preparing spawn area: 7%
+[14:11:46] [Server thread/INFO]: Preparing spawn area: 7%
+[14:11:47] [Server thread/INFO]: Preparing spawn area: 7%
+[14:11:47] [Server thread/INFO]: Preparing spawn area: 7%
+[14:11:48] [Server thread/INFO]: Preparing spawn area: 7%
+[14:11:48] [Server thread/INFO]: Time elapsed: 2641 ms
+[14:11:48] [Server thread/INFO]: Done (3.297s)! For help, type "help"
+[14:11:48] [Server thread/INFO]: No chunks were marked for force loading
+### HEAP entities 343 MB
+[14:11:53] [Server thread/INFO]: Successfully filled 2401 block(s)
+[14:11:54] [Server thread/INFO]: No blocks were filled
+[14:11:55] [Server thread/INFO]: Summoned new Runner
+[14:11:56] [Server thread/INFO]: Summoned new Tank
+[14:11:56] [Server thread/INFO]: Summoned new Screamer
+[14:11:57] [Server thread/INFO]: Summoned new Toxic
+[14:11:57] [Server thread/INFO]: Summoned new Armored Soldier
+[14:11:58] [Server thread/INFO]: Summoned new Blind Listener
+[14:11:58] [Server thread/INFO]: Summoned new Exploder
+[14:11:59] [Server thread/INFO]: Summoned new Farmer
+[14:11:59] [Server thread/INFO]: Summoned new Doctor
+[14:12:00] [Server thread/INFO]: Summoned new Police Officer
+[14:12:01] [Server thread/INFO]: Summoned new Hunter
+[14:12:01] [Server thread/INFO]: Summoned new Crawler
+[14:12:02] [Server thread/INFO]: Summoned new Alpha
+[14:12:02] [Server thread/INFO]: Summoned new Mutant
+[14:12:03] [Server thread/INFO]: Summoned new Walker
+[14:12:03] [Server thread/INFO]: Summoned new Nurse Zombie
+### HEAP entities 231 MB
+[14:12:04] [Server thread/INFO]: Summoned new Patient Zero
+[14:12:04] [Server thread/INFO]: Summoned new The Butcher
+[14:12:05] [Server thread/INFO]: Summoned new The Forgotten King
+[14:12:05] [Server thread/INFO]: Summoned new Hive Mother
+[14:12:06] [Server thread/INFO]: Summoned new Lava Golem
+[14:12:07] [Server thread/INFO]: Summoned new The Time Keeper
+[14:12:07] [Server thread/INFO]: Summoned new Core Warden
+[14:12:08] [Server thread/INFO]: Summoned new Storm Lord
+[14:12:08] [Server thread/INFO]: Summoned new Swamp Witch
+[14:12:09] [Server thread/INFO]: Summoned new Shadow Stalker
+[14:12:09] [Server thread/INFO]: Summoned new The General
+[14:12:10] [Server thread/INFO]: Summoned new The Deep Horror
+[14:12:10] [Server thread/INFO]: Summoned new Assembly Mother
+[14:12:11] [Server thread/INFO]: Summoned new Frost Giant
+[14:12:12] [Server thread/INFO]: Summoned new Robot Trooper
+[14:12:12] [Server thread/INFO]: Summoned new Heavy Robot
+[14:12:13] [Server thread/INFO]: Summoned new Scout Drone
+[14:12:13] [Server thread/INFO]: Summoned new Sedan
+[14:12:14] [Server thread/INFO]: Summoned new Pickup Truck
+[14:12:14] [Server thread/INFO]: Summoned new Police Cruiser
+[14:12:15] [Server thread/INFO]: Summoned new Ambulance
+[14:12:15] [Server thread/INFO]: Summoned new Armored SUV
+[14:12:16] [Server thread/INFO]: Summoned new ATV
+[14:12:16] [Server thread/INFO]: Summoned new Motorcycle
+[14:12:17] [Server thread/INFO]: Summoned new Armored Truck
+[14:12:17] [Server thread/INFO]: Summoned new Survivor [Lv 1]
+[14:12:18] [Server thread/INFO]: Summoned new Shelter Core
+[14:12:19] [Server thread/INFO]: Summoned new Mission Board
+### HEAP entities 326 MB
+[14:12:19] [Server thread/INFO]: Summoned new Lion
+[14:12:20] [Server thread/INFO]: Summoned new Tiger
+[14:12:20] [Server thread/INFO]: Summoned new Brown Bear
+[14:12:21] [Server thread/INFO]: Summoned new Ice Bear
+[14:12:21] [Server thread/INFO]: Summoned new Crocodile
+[14:12:22] [Server thread/INFO]: Summoned new Wild Boar
+[14:12:22] [Server thread/INFO]: Summoned new Deer
+[14:12:23] [Server thread/INFO]: Summoned new Moose
+[14:12:23] [Server thread/INFO]: Summoned new Walker Lion
+[14:12:24] [Server thread/INFO]: Summoned new Walker Tiger
+[14:12:25] [Server thread/INFO]: Summoned new Walker Bear
+[14:12:25] [Server thread/INFO]: Summoned new Walker Crocodile
+[14:12:26] [Server thread/INFO]: Summoned new Walker Deer
+[14:12:26] [Server thread/INFO]: Summoned new Walker Wolf
+[14:12:27] [Server thread/INFO]: Summoned new German Shepherd
+[14:12:27] [Server thread/INFO]: Summoned new Husky
+[14:12:27] [Server thread/INFO]: Named entity HumanEntity['Clara'/63, l='ServerLevel[world]', x=-12.53, y=101.00, z=4.90] died: Clara [Lv 1] was slain by Walker Lion
+[14:12:28] [Server thread/INFO]: Summoned new Rottweiler
+[14:12:28] [Server thread/INFO]: Summoned new Black Pitbull
+[14:12:29] [Server thread/INFO]: Summoned new Stray Cat
+[14:12:30] [Server thread/INFO]: Summoned new Ignar the Ember-Keeper
+[14:12:30] [Server thread/INFO]: Summoned new Ice Guardian
+[14:12:31] [Server thread/INFO]: Summoned new Shadow Lord
+[14:12:31] [Server thread/INFO]: Summoned new Earth Guardian
+[14:12:32] [Server thread/INFO]: Summoned new Marisol Tidesinger
+[14:12:32] [Server thread/INFO]: Summoned new Thunder Lord
+[14:12:33] [Server thread/INFO]: Summoned new Zombie Enderman
+[14:12:33] [Server thread/INFO]: Summoned new The Void Tyrant
+### HEAP entities 262 MB
+[14:12:34] [Server thread/INFO]: Summoned new The Star Warden
+[14:12:34] [Server thread/INFO]: Summoned new Velaro M8 Competition
+[14:12:35] [Server thread/INFO]: Summoned new Vento Aurora
+[14:12:36] [Server thread/INFO]: Summoned new Kessler Terra
+[14:12:36] [Server thread/INFO]: Summoned new Shark
+[14:12:37] [Server thread/INFO]: Summoned new Walker Shark
+[14:12:37] [Server thread/INFO]: Summoned new Whale
+[14:12:38] [Server thread/INFO]: Summoned new Woolly Mammoth
+[14:12:38] [Server thread/INFO]: Summoned new Elephant
+[14:12:39] [Server thread/INFO]: Summoned new Astronaut Walker
+[14:12:39] [Server thread/INFO]: Summoned new Crater Crawler
+[14:12:40] [Server thread/INFO]: Summoned new Regolith Golem
+[14:12:40] [Server thread/INFO]: No entity was found
+[14:12:42] [Server thread/INFO]: No entity was found
+[14:12:43] [Server thread/INFO]: Summoned new Gunsmith Tome
+[14:12:44] [Server thread/INFO]: Changed the block at 2, 101, 2
+[14:12:45] [Server thread/INFO]: Summoned new Arrow Rifle
+[14:12:46] [Server thread/INFO]: Changed the block at 6, 100, 6
+[14:12:46] [Server thread/INFO]: Changed the block at 6, 100, 10
+[14:12:47] [Server thread/INFO]: Placed "kiyamet:orange_tree" at 6, 101, 6
+[14:12:48] [Server thread/INFO]: Server empty for 60 seconds, pausing
+[14:12:48] [Server thread/INFO]: Placed "kiyamet:peach_tree" at 6, 101, 10
+### HEAP entities 254 MB
+[14:12:49] [Server thread/INFO]: Changed the block at 9, 100, 6
+[14:12:50] [Server thread/INFO]: Changed the block at 9, 101, 6
+[14:12:50] [Server thread/INFO]: Changed the block at 9, 100, 8
+[14:12:51] [Server thread/INFO]: Changed the block at 9, 101, 8
+[14:12:52] [Server thread/INFO]: Changed the block at 11, 101, 6
+[14:12:52] [Server thread/INFO]: Summoned new Orange
+[14:12:53] [Server thread/INFO]: Summoned new Peach
+[14:12:53] [Server thread/INFO]: Summoned new Strawberry
+[14:12:54] [Server thread/INFO]: Summoned new Cabbage Seeds
+[14:12:54] [Server thread/INFO]: Summoned new Wolf Pelt
+[14:12:55] [Server thread/INFO]: Summoned new Polar Bear Pelt
+[14:12:55] [Server thread/INFO]: Summoned new Orange Sapling
+[14:12:56] [Server thread/INFO]: Summoned new Iron Chestplate
+[14:12:57] [Server thread/INFO]: Changed the block at -12, 101, -12
+[14:12:58] [Server thread/INFO]: Changed the block at -10, 101, -12
+[14:12:58] [Server thread/INFO]: Changed the block at -8, 101, -12
+[14:12:59] [Server thread/INFO]: Changed the block at -6, 101, -12
+[14:12:59] [Server thread/INFO]: Changed the block at -4, 101, -12
+[14:13:00] [Server thread/INFO]: Changed the block at -2, 101, -12
+[14:13:00] [Server thread/INFO]: Changed the block at 0, 101, -12
+[14:13:01] [Server thread/INFO]: Changed the block at 2, 101, -12
+[14:13:01] [Server thread/INFO]: Changed the block at 4, 101, -12
+[14:13:02] [Server thread/INFO]: Changed the block at 6, 101, -12
+[14:13:02] [Server thread/INFO]: Changed the block at 8, 101, -12
+[14:13:03] [Server thread/INFO]: Changed the block at 10, 101, -12
+[14:13:04] [Server thread/INFO]: Changed the block at 12, 101, -12
+### HEAP entities 256 MB
+[14:13:04] [Server thread/INFO]: Changed the block at 14, 101, -12
+[14:13:05] [Server thread/INFO]: Changed the block at 16, 101, -12
+[14:13:05] [Server thread/INFO]: Changed the block at 18, 101, -12
+[14:13:06] [Server thread/INFO]: Changed the block at 20, 101, -12
+[14:13:06] [Server thread/INFO]: Changed the block at 22, 101, -12
+[14:13:07] [Server thread/INFO]: Changed the block at 24, 101, -12
+[14:13:07] [Server thread/INFO]: Changed the block at 26, 101, -12
+[14:13:08] [Server thread/INFO]: Changed the block at 28, 101, -12
+[14:13:09] [Server thread/INFO]: Changed the block at 14, 101, -12
+[14:13:09] [Server thread/INFO]: Replaced a slot at -6, 101, -12 with [Tomato]
+[14:13:10] [Server thread/INFO]: Summoned new Viper GT
+[14:13:10] [Server thread/INFO]: Summoned new Phantom RS
+[14:13:11] [Server thread/INFO]: Summoned new Falcon Turbo
+[14:13:11] [Server thread/INFO]: Summoned new Taxi
+[14:13:12] [Server thread/INFO]: Summoned new Muscle Car
+[14:13:12] [Server thread/INFO]: Summoned new Off-Road Jeep
+[14:13:13] [Server thread/INFO]: Summoned new Panel Van
+[14:13:13] [Server thread/INFO]: Summoned new School Bus
+[14:13:14] [Server thread/INFO]: Summoned new Fire Truck
+[14:13:15] [Server thread/INFO]: Summoned new Vortex Superbike
+[14:13:15] [Server thread/INFO]: Summoned new Blaze Superbike
+[14:13:16] [Server thread/INFO]: Summoned new Baked Vegetables
+[14:13:16] [Server thread/INFO]: Summoned new Survivor's Ration
+[14:13:17] [Server thread/INFO]: Summoned new Gold Money Bag
+[14:13:17] [Server thread/INFO]: Summoned new Spoiled Food
+[14:13:18] [Server thread/INFO]: A player is required to run this command here
+[14:13:18] [Server thread/INFO]: Changed the block at -6, 101, -16
+[14:13:19] [Server thread/INFO]: Changed the block at -4, 101, -16
+### HEAP entities 257 MB
+[14:13:20] [Server thread/INFO]: Changed the block at -2, 101, -16
+[14:13:20] [Server thread/INFO]: Changed the block at 0, 101, -16
+[14:13:21] [Server thread/INFO]: Changed the block at 2, 101, -16
+[14:13:21] [Server thread/INFO]: Changed the block at 4, 101, -16
+[14:13:22] [Server thread/INFO]: Replaced a slot at 4, 101, -16 with [Raw Beef]
+[14:13:22] [Server thread/INFO]: Replaced a slot at 4, 101, -16 with [Iron Ingot]
+[14:13:23] [Server thread/INFO]: Summoned new Raw Venison
+[14:13:23] [Server thread/INFO]: Summoned new Grilled Bear Meat
+[14:13:24] [Server thread/INFO]: Summoned new Jerky
+[14:13:24] [Server thread/INFO]: Summoned new Moose Roast
+[14:13:25] [Server thread/INFO]: Summoned new Electric Drill
+[14:13:26] [Server thread/INFO]: Summoned new Chainsaw
+[14:13:26] [Server thread/INFO]: Summoned new Mission Board
+[14:13:27] [Server thread/INFO]: Summoned new Lion Pelt
+[14:13:27] [Server thread/INFO]: Summoned new Ice Bear Pelt
+[14:13:28] [Server thread/INFO]: Summoned new Leather Waterskin
+[14:13:28] [Server thread/INFO]: Summoned new Tactical Hydration Pack
+[14:13:29] [Server thread/INFO]: Summoned new Black Pitbull Spawn Egg
+[14:13:29] [Server thread/INFO]: Summoned new Companion [Lv 1]
+[14:13:30] [Server thread/INFO]: Summoned new Companion [Lv 1]
+[14:13:31] [Server thread/INFO]: Summoned new Companion [Lv 1]
+[14:13:31] [Server thread/INFO]: Summoned new Flame Sword
+[14:13:32] [Server thread/INFO]: Summoned new Ice Nunchaku
+[14:13:32] [Server thread/INFO]: Summoned new Metal Claws
+[14:13:33] [Server thread/INFO]: Summoned new Water Shuriken
+[14:13:33] [Server thread/INFO]: Summoned new Earth Core
+[14:13:34] [Server thread/INFO]: Summoned new Ancient Rod
+### HEAP entities 257 MB
+[14:13:34] [Server thread/INFO]: Summoned new Torn City Map
+[14:13:35] [Server thread/INFO]: Summoned new Ignar the Ember-Keeper
+[14:13:35] [Server thread/INFO]: Summoned new Ice Guardian
+[14:13:36] [Server thread/INFO]: Summoned new Shadow Lord
+[14:13:46] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [10, 10] to [16, 16] to be force loaded
+[14:13:46] [Server thread/INFO]: Building the Flame Temple...
+[14:13:46] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 9252ms or 185 ticks behind
+### HEAP entities 460 MB
+[14:13:53] [Server thread/INFO]: Summoned new Creation Axe
+[14:13:53] [Server thread/INFO]: Summoned new Creation Rod
+[14:13:54] [Server thread/INFO]: Summoned new Creation Element
+[14:13:55] [Server thread/INFO]: Summoned new Star Stone
+[14:13:55] [Server thread/INFO]: Summoned new Dragon Stone
+[14:13:56] [Server thread/INFO]: Summoned new Altar of Creation
+[14:13:56] [Server thread/INFO]: Summoned new Wisdom Stone
+[14:13:57] [Server thread/INFO]: Changed the block at 5, 101, 5
+[14:13:57] [Server thread/INFO]: Changed the block at 7, 101, 5
+[14:13:58] [Server thread/INFO]: Changed the block at 9, 101, 5
+[14:13:58] [Server thread/INFO]: Summoned new Velaro M8 Competition
+[14:13:59] [Server thread/INFO]: Summoned new Toreno Ursa
+[14:14:00] [Server thread/INFO]: Summoned new Vento Pista 7
+[14:14:00] [Server thread/INFO]: Summoned new Vento Aurora
+[14:14:01] [Server thread/INFO]: Summoned new Toreno Fulmine V12
+[14:14:01] [Server thread/INFO]: Summoned new Ashcombe 765
+[14:14:02] [Server thread/INFO]: Summoned new Liberty Stingfire
+[14:14:02] [Server thread/INFO]: Summoned new Kessler GT-R4
+[14:14:03] [Server thread/INFO]: Summoned new Kessler Grandis
+[14:14:03] [Server thread/INFO]: Summoned new Kessler Terra
+[14:14:04] [Server thread/INFO]: Summoned new Paint Palette
+[14:14:04] [Server thread/INFO]: Summoned new Companion [Lv 1]
+### HEAP entities 461 MB
+[14:14:05] [Server thread/INFO]: Summoned new Zombie Enderman
+[14:14:06] [Server thread/INFO]: Summoned new The Void Tyrant
+[14:14:06] [Server thread/INFO]: Summoned new The Sky Herald
+[14:14:07] [Server thread/INFO]: Summoned new The Dead Captain
+[14:14:07] [Server thread/INFO]: Summoned new The Hive Matriarch
+[14:14:08] [Server thread/INFO]: Summoned new The Star Warden
+[14:14:15] [Server thread/WARN]: Trying to set block entity net.minecraft.class_3719@149f516e at position class_2338{x=-694, y=111, z=-385}, but state Block{minecraft:skeleton_skull}[powered=false,rotation=8] does not allow it
+[14:14:18] [Server thread/INFO]: Marked 72 chunks in minecraft:overworld from [-48, -29] to [-40, -22] to be force loaded
+[14:14:19] [Server thread/INFO]: Building The Void Citadel at -700, 120, -400
+[14:14:19] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 10279ms or 205 ticks behind
+### HEAP entities 543 MB
+[14:14:29] [Server thread/INFO]: Marked 64 chunks in minecraft:overworld from [-26, -29] to [-19, -22] to be force loaded
+[14:14:29] [Server thread/INFO]: Building The Sky Spire at -350, 120, -400
+### HEAP entities 956 MB
+[14:14:43] [Server thread/INFO]: Marked 64 chunks in minecraft:overworld from [-4, -29] to [3, -22] to be force loaded
+[14:14:43] [Server thread/INFO]: Building The Fallen Sky Ship at 0, 120, -400
+[14:14:43] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5914ms or 118 ticks behind
+### HEAP entities 1208 MB
+[14:14:57] [Server thread/INFO]: Marked 64 chunks in minecraft:overworld from [18, -29] to [25, -22] to be force loaded
+[14:14:57] [Server thread/INFO]: Building The Ender Hive at 350, 120, -400
+### HEAP entities 1158 MB
+[14:15:12] [Server thread/INFO]: Marked 64 chunks in minecraft:overworld from [40, -29] to [47, -22] to be force loaded
+[14:15:12] [Server thread/INFO]: Building The Starfall Observatory at 700, 120, -400
+[14:15:12] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5939ms or 118 ticks behind
+### HEAP entities 879 MB
+[14:15:25] [Server thread/INFO]: Marked 66 chunks in minecraft:overworld from [-3, 22] to [2, 32] to be force loaded
+[14:15:27] [Server thread/INFO]: Building the Temple of Wisdom at 0, 140, 400
+### HEAP entities 1203 MB
+[14:15:40] [Server thread/INFO]: Summoned new Rescue Helicopter
+[14:15:41] [Server thread/INFO]: Summoned new Speedboat
+[14:15:41] [Server thread/INFO]: Summoned new Yacht
+[14:15:42] [Server thread/INFO]: Summoned new Woolly Mammoth
+[14:15:42] [Server thread/INFO]: Summoned new End Portal Shard
+### HEAP entities 1204 MB
+[14:16:05] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-79, -67] to [-71, -59] to be force loaded
+[14:16:05] [Server thread/INFO]: Building The Silent Library at -1200, 120, -1000
+[14:16:05] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 8372ms or 167 ticks behind
+### HEAP entities 1038 MB
+[14:16:07] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-79, -67] to [-71, -59] for force loading
+[14:16:12] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-69, -67] to [-61, -59] to be force loaded
+[14:16:12] [Server thread/INFO]: Building The Starforge at -1040, 120, -1000
+[14:16:18] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-69, -67] to [-61, -59] for force loading
+### HEAP entities 997 MB
+[14:16:22] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-59, -67] to [-51, -59] to be force loaded
+[14:16:22] [Server thread/INFO]: Building The Chorus Gardens at -880, 120, -1000
+[14:16:29] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-59, -67] to [-51, -59] for force loading
+[14:16:32] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-49, -67] to [-41, -59] to be force loaded
+[14:16:32] [Server thread/INFO]: Building The Void Vault at -720, 120, -1000
+[14:16:32] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3023ms or 60 ticks behind
+### HEAP entities 1466 MB
+[14:16:39] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-49, -67] to [-41, -59] for force loading
+[14:16:43] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-39, -67] to [-31, -59] to be force loaded
+[14:16:43] [Server thread/INFO]: Building The Arena of the Lost at -560, 120, -1000
+[14:16:50] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-39, -67] to [-31, -59] for force loading
+### HEAP entities 1124 MB
+[14:16:54] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-29, -67] to [-21, -59] to be force loaded
+[14:16:54] [Server thread/INFO]: Building The Void Beacon at -400, 120, -1000
+[14:16:54] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3517ms or 70 ticks behind
+[14:17:01] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-29, -67] to [-21, -59] for force loading
+[14:17:04] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-19, -67] to [-11, -59] to be force loaded
+[14:17:05] [Server thread/INFO]: Building The Shattered Bridges at -240, 120, -1000
+### HEAP entities 1242 MB
+[14:17:11] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-19, -67] to [-11, -59] for force loading
+[14:17:15] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-9, -67] to [-1, -59] to be force loaded
+[14:17:15] [Server thread/INFO]: Building The Crystal Hollow at -80, 120, -1000
+[14:17:15] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3179ms or 63 ticks behind
+[14:17:22] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-9, -67] to [-1, -59] for force loading
+### HEAP entities 1688 MB
+[14:17:27] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [1, -67] to [9, -59] to be force loaded
+[14:17:27] [Server thread/INFO]: Building The Void Docks at 80, 120, -1000
+[14:17:33] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [1, -67] to [9, -59] for force loading
+[14:17:37] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [11, -67] to [19, -59] to be force loaded
+[14:17:37] [Server thread/INFO]: Building The Monastery of Echoes at 240, 120, -1000
+[14:17:37] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3941ms or 78 ticks behind
+### HEAP entities 1568 MB
+[14:17:43] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [11, -67] to [19, -59] for force loading
+[14:17:47] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [21, -67] to [29, -59] to be force loaded
+[14:17:47] [Server thread/INFO]: Building The Ender Prison at 400, 120, -1000
+### HEAP entities 1581 MB
+[14:17:54] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [21, -67] to [29, -59] for force loading
+[14:17:58] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [31, -67] to [39, -59] to be force loaded
+[14:17:58] [Server thread/INFO]: Building The Hanging Gardens at 560, 120, -1000
+[14:17:58] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3801ms or 76 ticks behind
+[14:18:05] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [31, -67] to [39, -59] for force loading
+### HEAP entities 1548 MB
+[14:18:09] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [41, -67] to [49, -59] to be force loaded
+[14:18:09] [Server thread/INFO]: Building The Obsidian Pyramid at 720, 120, -1000
+[14:18:16] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [41, -67] to [49, -59] for force loading
+[14:18:19] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [51, -67] to [59, -59] to be force loaded
+[14:18:19] [Server thread/INFO]: Building The Fallen City at 880, 120, -1000
+[14:18:19] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3064ms or 61 ticks behind
+### HEAP entities 1643 MB
+[14:18:26] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [51, -67] to [59, -59] for force loading
+[14:18:30] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [61, -67] to [69, -59] to be force loaded
+[14:18:30] [Server thread/INFO]: Building The Dragon's Roost at 1040, 120, -1000
+[14:18:37] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [61, -67] to [69, -59] for force loading
+### HEAP entities 1585 MB
+[14:18:41] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [71, -67] to [79, -59] to be force loaded
+[14:18:41] [Server thread/INFO]: Building The Ashen Citadel at 1200, 120, -1000
+[14:18:41] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3233ms or 64 ticks behind
+[14:18:48] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [71, -67] to [79, -59] for force loading
+[14:18:53] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-79, -78] to [-71, -70] to be force loaded
+[14:18:53] [Server thread/INFO]: Building The Magma Foundry at -1200, 120, -1180
+### HEAP entities 2077 MB
+[14:18:59] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-79, -78] to [-71, -70] for force loading
+[14:19:02] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-69, -78] to [-61, -70] to be force loaded
+[14:19:02] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2639ms or 52 ticks behind
+[14:19:02] [Server thread/INFO]: Building The Temple of Embers at -1040, 120, -1180
+### HEAP entities 2213 MB
+[14:19:09] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-69, -78] to [-61, -70] for force loading
+[14:19:12] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-59, -78] to [-51, -70] to be force loaded
+[14:19:13] [Server thread/INFO]: Building The Burnt Library at -880, 120, -1180
+[14:19:20] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-59, -78] to [-51, -70] for force loading
+[14:19:23] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-49, -78] to [-41, -70] to be force loaded
+[14:19:23] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2289ms or 45 ticks behind
+### HEAP entities 1611 MB
+[14:19:24] [Server thread/INFO]: Building The Blood Pit at -720, 120, -1180
+[14:19:31] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-49, -78] to [-41, -70] for force loading
+[14:19:34] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-39, -78] to [-31, -70] to be force loaded
+[14:19:35] [Server thread/INFO]: Building The Basalt Viaduct at -560, 120, -1180
+### HEAP entities 2130 MB
+[14:19:42] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-39, -78] to [-31, -70] for force loading
+[14:19:45] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-29, -78] to [-21, -70] to be force loaded
+[14:19:45] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2438ms or 48 ticks behind
+[14:19:45] [Server thread/INFO]: Building The Warped Sanctuary at -400, 120, -1180
+[14:19:52] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-29, -78] to [-21, -70] for force loading
+### HEAP entities 1602 MB
+[14:19:55] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-19, -78] to [-11, -70] to be force loaded
+[14:19:56] [Server thread/INFO]: Building The Spire of Souls at -240, 120, -1180
+[14:20:03] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-19, -78] to [-11, -70] for force loading
+[14:20:06] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-9, -78] to [-1, -70] to be force loaded
+[14:20:06] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2412ms or 48 ticks behind
+[14:20:07] [Server thread/INFO]: Building The Debris Mine at -80, 120, -1180
+### HEAP entities 2081 MB
+[14:20:14] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-9, -78] to [-1, -70] for force loading
+[14:20:17] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [1, -78] to [9, -70] to be force loaded
+[14:20:18] [Server thread/INFO]: Building The Pit of the Damned at 80, 120, -1180
+### HEAP entities 1670 MB
+[14:20:25] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [1, -78] to [9, -70] for force loading
+[14:20:27] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [11, -78] to [19, -70] to be force loaded
+[14:20:28] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2284ms or 45 ticks behind
+[14:20:29] [Server thread/INFO]: Building The Piglin Bazaar at 240, 120, -1180
+[14:20:36] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [11, -78] to [19, -70] for force loading
+[14:20:38] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [21, -78] to [29, -70] to be force loaded
+[14:20:39] [Server thread/INFO]: Building The Obsidian Obelisks at 400, 120, -1180
+### HEAP entities 1851 MB
+[14:20:46] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [21, -78] to [29, -70] for force loading
+[14:20:49] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [31, -78] to [39, -70] to be force loaded
+[14:20:49] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2243ms or 44 ticks behind
+[14:20:50] [Server thread/INFO]: Building The Ghast Galleon at 560, 120, -1180
+### HEAP entities 2266 MB
+[14:20:57] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [31, -78] to [39, -70] for force loading
+[14:21:00] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [41, -78] to [49, -70] to be force loaded
+[14:21:01] [Server thread/INFO]: Building The Ruined Outpost at 720, 120, -1180
+[14:21:08] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [41, -78] to [49, -70] for force loading
+### HEAP entities 2066 MB
+[14:21:11] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [51, -78] to [59, -70] to be force loaded
+[14:21:11] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2533ms or 50 ticks behind
+[14:21:11] [Server thread/INFO]: Building The Skull Throne at 880, 120, -1180
+[14:21:18] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [51, -78] to [59, -70] for force loading
+[14:21:21] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [61, -78] to [69, -70] to be force loaded
+[14:21:22] [Server thread/INFO]: Building A Coastal Town at 1040, 120, -1180
+### HEAP entities 2038 MB
+[14:21:29] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [61, -78] to [69, -70] for force loading
+[14:21:32] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [71, -78] to [79, -70] to be force loaded
+[14:21:32] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2019ms or 40 ticks behind
+[14:21:33] [Server thread/INFO]: Building A Shipwreck at 1200, 120, -1180
+[14:21:40] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [71, -78] to [79, -70] for force loading
+### HEAP entities 2273 MB
+[14:21:46] [Server thread/INFO]: Marked 81 chunks in minecraft:overworld from [-79, -89] to [-71, -81] to be force loaded
+[14:21:46] [Server thread/INFO]: Building A Survivor Island at -1200, 120, -1360
+[14:21:51] [Server thread/INFO]: Unmarked 81 chunks in minecraft:overworld from [-79, -89] to [-71, -81] for force loading
+### HEAP entities 2419 MB
+[14:21:58] [Server thread/INFO]: Marked 49 chunks in minecraft:overworld from [87, -13] to [93, -7] to be force loaded
+[14:21:58] [Server thread/INFO]: Building the space center at 1450, 100, -150
+[14:21:58] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 5183ms or 103 ticks behind
+[14:22:04] [Server thread/INFO]: Summoned new Rocket
+[14:22:05] [Server thread/INFO]: Summoned new Lunar Lander
+[14:22:06] [Server thread/INFO]: Unmarked 49 chunks in minecraft:overworld from [87, -13] to [93, -7] for force loading
+[14:22:09] [Server thread/INFO]: Marked 81 chunks in kiyamet:moon from [-4, -4] to [4, 4] to be force loaded
+### HEAP entities 2786 MB
+[14:22:21] [Server thread/INFO]: Marked 81 chunks in kiyamet:moon from [-34, -4] to [-26, 4] to be force loaded
+[14:22:21] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2920ms or 58 ticks behind
+[14:22:24] [Server thread/INFO]: Building An Old Landing Site at -480, 120, 0
+### HEAP entities 2755 MB
+[14:22:32] [Server thread/INFO]: Unmarked 81 chunks in kiyamet:moon from [-34, -4] to [-26, 4] for force loading
+[14:22:35] [Server thread/INFO]: Marked 81 chunks in kiyamet:moon from [-24, -4] to [-16, 4] to be force loaded
+[14:22:39] [Server thread/INFO]: Building Tranquility Base at -320, 120, 0
+### HEAP entities 2303 MB
+[14:22:47] [Server thread/INFO]: Unmarked 81 chunks in kiyamet:moon from [-24, -4] to [-16, 4] for force loading
+[14:22:48] [Server thread/INFO]: Marked 81 chunks in kiyamet:moon from [-14, -4] to [-6, 4] to be force loaded
+[14:22:54] [Server thread/INFO]: Building The Helium Mine at -160, 120, 0
+### HEAP entities 2497 MB
+[14:23:02] [Server thread/INFO]: Unmarked 81 chunks in kiyamet:moon from [-14, -4] to [-6, 4] for force loading
+[14:23:03] [Server thread/INFO]: No chunks were marked for force loading
+[14:23:09] [Server thread/INFO]: Building A Fallen Satellite at 0, 120, 0
+### HEAP entities 2500 MB
+[14:23:17] [Server thread/INFO]: Unmarked 81 chunks in kiyamet:moon from [-4, -4] to [4, 4] for force loading
+[14:23:19] [Server thread/INFO]: Marked 81 chunks in kiyamet:moon from [6, -4] to [14, 4] to be force loaded
+[14:23:24] [Server thread/INFO]: Building The Great Dish at 160, 120, 0
+### HEAP entities 2128 MB
+[14:23:32] [Server thread/INFO]: Unmarked 81 chunks in kiyamet:moon from [6, -4] to [14, 4] for force loading
+[14:23:34] [Server thread/INFO]: Marked 81 chunks in kiyamet:moon from [16, -4] to [24, 4] to be force loaded
+[14:23:38] [Server thread/INFO]: Building The Temple Under the Earthlight at 320, 120, 0
+### HEAP entities 2773 MB
+[14:23:46] [Server thread/INFO]: Unmarked 81 chunks in kiyamet:moon from [16, -4] to [24, 4] for force loading
+[14:23:48] [Server thread/INFO]: Marked 81 chunks in kiyamet:moon from [26, -4] to [34, 4] to be force loaded
+[14:23:53] [Server thread/INFO]: Building The Dark Side Fortress at 480, 120, 0
+### HEAP entities 2371 MB
+[14:24:01] [Server thread/INFO]: Unmarked 81 chunks in kiyamet:moon from [26, -4] to [34, 4] for force loading
+[14:24:02] [Server thread/INFO]: Summoned new Crater Crawler
+[14:24:02] [Server thread/INFO]: Summoned new Regolith Golem
+[14:24:03] [Server thread/INFO]: Summoned new Astronaut Walker
+[14:24:03] [Server thread/INFO]: Summoned new The Watcher of the Dark Side
+[14:24:04] [Server thread/INFO]: Summoned new Lunar Rover
+[14:24:04] [Server thread/INFO]: [Not Secure] [Server] MOON_BEDROCK_OK
+[14:24:05] [Server thread/INFO]: No chunks were removed from force loading
+### HEAP entities 2388 MB
+[14:24:13] [Server thread/INFO]: Marked 121 chunks in minecraft:the_nether from [32, -5] to [42, 5] to be force loaded
+[14:24:13] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 6226ms or 124 ticks behind
+[14:24:15] [Server thread/INFO]: Building the Flame Temple...
+### HEAP entities 2846 MB
+[14:24:40] [Server thread/INFO]: Unmarked 121 chunks in minecraft:the_nether from [32, -5] to [42, 5] for force loading
+### HEAP entities 2120 MB
+[14:24:43] [Server thread/INFO]: Marked 121 chunks in minecraft:the_end from [95, -5] to [105, 5] to be force loaded
+[14:24:49] [Server thread/INFO]: Building the Water Temple...
+### HEAP entities 2199 MB
+### HEAP entities 2199 MB
+[14:25:14] [Server thread/INFO]: Unmarked 121 chunks in minecraft:the_end from [95, -5] to [105, 5] for force loading
+[14:25:15] [Server thread/INFO]: Summoned new Auto Turret
+[14:25:16] [Server thread/INFO]: Summoned new Thrown Bomb
+[14:25:16] [Server thread/INFO]: Summoned new Thrown Bomb
+[14:25:17] [Server thread/INFO]: Summoned new Sedan
+[14:25:17] [Server thread/INFO]: Changed the block at -3, 101, 3
+[14:25:18] [Server thread/INFO]: Summoned new $100 Bill
+[14:25:18] [Server thread/INFO]: Summoned new Money Bag
+[14:25:19] [Server thread/INFO]: Summoned new Runner Walker Spawn Egg
+[14:25:20] [Server thread/INFO]: Summoned new Sedan Kit
+[14:25:20] [Server thread/INFO]: Summoned new Flashbang
+[14:25:21] [Server thread/INFO]: Summoned new 9mm Rounds
+[14:25:21] [Server thread/INFO]: Summoned new 7.62mm Rounds
+[14:25:22] [Server thread/INFO]: Summoned new 12 Gauge Shells
+[14:25:22] [Server thread/INFO]: Summoned new .50 BMG Rounds
+[14:25:23] [Server thread/INFO]: Summoned new Rockets
+[14:25:23] [Server thread/INFO]: Summoned new Plasma Cells
+[14:25:24] [Server thread/INFO]: Summoned new Behemoth Shotgun
+[14:25:25] [Server thread/INFO]: Summoned new AK Shotgun
+[14:25:25] [Server thread/INFO]: Summoned new AK-47
+[14:25:26] [Server thread/INFO]: Summoned new Bolt-Action Sniper
+[14:25:26] [Server thread/INFO]: Summoned new Drum Magazine
+[14:25:27] [Server thread/INFO]: Set the time to 2398
+### HEAP entities 2204 MB
+[14:25:28] [Server thread/INFO]: Set the time to 12400
+[14:25:29] [Server thread/INFO]: The game is sprinting
+### HEAP sprint 4240 MB
+[14:25:46] [Server thread/INFO]: Named entity HumanEntity['Dex'/203, l='ServerLevel[world]', x=3.92, y=101.00, z=-13.85] died: Dex [Lv 1] was slain by Ice Guardian
+[14:25:51] [Server thread/INFO]: Named entity HumanEntity['Maya'/155, l='ServerLevel[world]', x=-0.69, y=101.00, z=-11.91] died: Maya [Lv 1] was slain by Scout Drone
+[14:25:52] [Server thread/INFO]: Named entity HumanEntity['Uma'/157, l='ServerLevel[world]', x=1.01, y=101.00, z=-14.65] died: Uma [Lv 1] was slain by Ice Guardian
+[14:25:53] [Server thread/INFO]: Named entity HumanEntity['Elena'/234, l='ServerLevel[world]', x=-735.45, y=108.06, z=-430.81] died: Elena [Lv 56] was slain by Zombie Enderman
+[14:25:53] [Server thread/INFO]: Named entity HumanEntity['Willa'/156, l='ServerLevel[world]', x=0.50, y=101.00, z=-10.70] died: Willa [Lv 1] was slain by Ice Guardian
+[14:25:54] [Server thread/INFO]: Named entity KZombie['Maya'/4158, l='ServerLevel[world]', x=-0.53, y=101.00, z=-13.82] died: Maya was slain by Robot Trooper
+[14:25:55] [Server thread/INFO]: Set the weather to rain
+[14:25:55] [Server thread/INFO]: Named entity KZombie['Willa'/4287, l='ServerLevel[world]', x=-1.65, y=101.00, z=-12.98] died: Willa was slain by Robot Trooper
+[14:25:55] [Server thread/INFO]: Named entity HumanEntity['June'/219, l='ServerLevel[world]', x=-738.35, y=108.06, z=-432.25] died: June [Lv 21] was slain by Zombie Enderman
+[14:25:56] [Server thread/INFO]: Named entity KZombie['Uma'/4207, l='ServerLevel[world]', x=-0.02, y=101.71, z=-17.06] died: Uma was slain by Heavy Robot
+[14:25:56] [Server thread/INFO]: Interrupted the current tick sprint
+[14:25:56] [Server thread/INFO]: The game is sprinting
+[14:25:56] [Server thread/INFO]: Named entity KZombie['June'/4387, l='ServerLevel[world]', x=-737.53, y=108.06, z=-431.19] died: June was shot by Kara [Lv 49]
+[14:25:56] [Server thread/INFO]: Named entity KZombie['Elena'/4253, l='ServerLevel[world]', x=-739.02, y=108.06, z=-431.04] died: Elena was slain by Kara [Lv 49]
+### HEAP sprint 1726 MB
+[14:25:59] [Server thread/INFO]: Named entity HumanEntity['Yara'/258, l='ServerLevel[world]', x=-716.50, y=109.00, z=-387.50] died: Yara [Lv 25] suffocated in a wall
+[14:26:00] [Server thread/INFO]: Named entity KZombie['Yara'/4442, l='ServerLevel[world]', x=-716.50, y=109.00, z=-387.50] died: Yara suffocated in a wall
+[14:26:03] [Server thread/INFO]: Named entity HumanEntity['Eli'/549, l='ServerLevel[world]', x=672.34, y=91.00, z=-426.70] died: Eli [Lv 38] was slain by Zombie Enderman
+[14:26:04] [Server thread/INFO]: Named entity HumanEntity['Vera'/275, l='ServerLevel[world]', x=-694.50, y=113.00, z=-381.50] died: Vera [Lv 65] suffocated in a wall
+[14:26:06] [Server thread/INFO]: Named entity KZombie['Vera'/4467, l='ServerLevel[world]', x=-694.50, y=113.00, z=-381.50] died: Vera suffocated in a wall
+[14:26:10] [Server thread/INFO]: Named entity HumanEntity['Mae'/284, l='ServerLevel[world]', x=-680.50, y=109.00, z=-390.50] died: Mae [Lv 101] suffocated in a wall
+[14:26:11] [Server thread/INFO]: Named entity KZombie['Mae'/4473, l='ServerLevel[world]', x=-680.50, y=109.00, z=-390.50] died: Mae suffocated in a wall
+[14:26:12] [Server thread/INFO]: Named entity HumanEntity['Tess'/276, l='ServerLevel[world]', x=-693.50, y=114.00, z=-381.50] died: Tess [Lv 112] suffocated in a wall
+[14:26:13] [Server thread/INFO]: Named entity KZombie['Tess'/4477, l='ServerLevel[world]', x=-693.50, y=114.00, z=-381.50] died: Tess suffocated in a wall
+### HEAP sprint 3367 MB
+[14:26:21] [Server thread/INFO]: Set the time to 15451
+[14:26:22] [Server thread/INFO]: Interrupted the current tick sprint
+[14:26:22] [Server thread/INFO]: The game is sprinting
+### HEAP sprint 3066 MB
+[14:26:31] [Server thread/INFO]: Sprint completed with 130 ticks per second, or 7.65 ms per tick
+[14:26:37] [Server thread/INFO]: Saving the game (this may take a moment!)
+[14:26:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:26:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (orbit): All chunks are saved
+[14:26:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:26:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[14:26:37] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:26:37] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:26:37] [Server thread/INFO]: Saved the game
+### HEAP sprint 1736 MB
+[14:26:47] [Server thread/INFO]: Stopping the server
+[14:26:47] [Server thread/INFO]: Stopping server
+[14:26:47] [Server thread/INFO]: Saving players
+[14:26:47] [Server thread/INFO]: Saving worlds
+[14:26:48] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:26:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/kiyamet:orbit
+[14:26:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:26:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/kiyamet:moon
+[14:26:50] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[14:26:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:26:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (orbit): All chunks are saved
+[14:26:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:26:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[14:26:50] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:26:50] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+### HEAP sprint 8 MB
+Starting net.fabricmc.loader.impl.game.minecraft.BundlerClassPathCapture
+[14:26:52] [main/INFO]: Loading Minecraft 1.21.11 with Fabric Loader 0.18.4
+[14:26:52] [main/WARN]: Warnings were found!
+ - Mod 'The Walking Dead' (kiyamet) 2.6.1 recommends any version of xaerominimap, which is missing!
+	 - You should install any version of xaerominimap for the optimal experience.
+ - Mod 'The Walking Dead' (kiyamet) 2.6.1 recommends any version of xaeroworldmap, which is missing!
+	 - You should install any version of xaeroworldmap for the optimal experience.
+[14:26:52] [main/INFO]: Loading 43 mods:
+	- fabric-api 0.141.6+1.21.11
+	   |-- fabric-api-base 1.0.5+4ebb5c083e
+	   |-- fabric-api-lookup-api-v1 1.6.114+20dc27073e
+	   |-- fabric-biome-api-v1 17.1.1+4fc5413f3e
+	   |-- fabric-block-api-v1 1.1.10+4ebb5c083e
+	   |-- fabric-block-view-api-v2 1.0.39+4ebb5c083e
+	   |-- fabric-command-api-v2 2.4.7+6b42a6003e
+	   |-- fabric-content-registries-v0 10.2.14+4fc5413f3e
+	   |-- fabric-convention-tags-v1 2.1.55+7f945d5b3e
+	   |-- fabric-convention-tags-v2 2.17.3+8ef948ba3e
+	   |-- fabric-crash-report-info-v1 0.3.23+4ebb5c083e
+	   |-- fabric-data-attachment-api-v1 1.8.48+eed0806f3e
+	   |-- fabric-data-generation-api-v1 23.5.0+88d7da613e
+	   |-- fabric-dimensions-v1 4.0.28+4fc5413f3e
+	   |-- fabric-entity-events-v1 3.1.1+1d0ab4303e
+	   |-- fabric-events-interaction-v0 4.1.1+3b89ecf63e
+	   |-- fabric-game-rule-api-v1 2.0.3+4fc5413f3e
+	   |-- fabric-item-api-v1 11.6.0+67f17bb43e
+	   |-- fabric-item-group-api-v1 4.2.36+4fc5413f3e
+	   |-- fabric-key-binding-api-v1 1.1.7+4fc5413f3e
+	   |-- fabric-lifecycle-events-v1 2.6.15+4ebb5c083e
+	   |-- fabric-loot-api-v2 3.0.73+3f89f5a53e
+	   |-- fabric-loot-api-v3 2.0.20+78c8b4663e
+	   |-- fabric-message-api-v1 6.1.12+4ebb5c083e
+	   |-- fabric-model-loading-api-v1 6.0.15+4fc5413f3e
+	   |-- fabric-networking-api-v1 5.1.6+6b6d71a53e
+	   |-- fabric-object-builder-api-v1 21.1.40+4fc5413f3e
+	   |-- fabric-particles-v1 4.2.12+4fc5413f3e
+	   |-- fabric-recipe-api-v1 8.2.4+4ebb5c083e
+	   |-- fabric-registry-sync-v0 6.2.6+1718722b3e
+	   |-- fabric-renderer-api-v1 8.0.3+f4ffd2e53e
+	   |-- fabric-renderer-indigo 5.0.3+f4ffd2e53e
+	   |-- fabric-rendering-fluids-v1 3.1.43+4ebb5c083e
+	   |-- fabric-rendering-v1 16.2.10+0290ad933e
+	   |-- fabric-resource-conditions-api-v1 5.0.35+4fc5413f3e
+	   |-- fabric-resource-loader-v0 3.3.4+4fc5413f3e
+	   |-- fabric-resource-loader-v1 1.0.10+78c8b4663e
+	   |-- fabric-screen-api-v1 3.1.7+4ebb5c083e
+	   |-- fabric-screen-handler-api-v1 1.3.162+4fc5413f3e
+	   |-- fabric-serialization-api-v1 1.0.5+4ebb5c083e
+	   |-- fabric-sound-api-v1 1.0.51+4fc5413f3e
+	   |-- fabric-tag-api-v1 1.3.0+88d7da613e
+	   |-- fabric-transfer-api-v1 6.0.25+4fc5413f3e
+	   \-- fabric-transitive-access-wideners-v1 7.1.0+014c8cec3e
+	- fabricloader 0.18.4
+	   \-- mixinextras 0.5.0
+	- geckolib 5.4.4
+	- java 21
+	- kiyamet 2.6.1
+	- minecraft 1.21.11
+[14:26:52] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/home/runner/work/kiyamet/kiyamet/srv/libraries/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[14:26:52] [main/INFO]: Compatibility level set to JAVA_21
+[14:26:52] [main/WARN]: Reference map 'geckolib.refmap.json' for geckolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[14:26:53] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[14:27:00] [main/INFO]: Kiyamet loaded: 551 items, 41 blocks
+[14:27:00] [main/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[14:27:02] [main/INFO]: Loaded 1536 recipes
+[14:27:02] [main/INFO]: Loaded 1584 advancements
+[14:27:03] [main/INFO]: Applied 1371 biome modifications to 61 of 68 new biomes in 22.80 ms
+[14:27:03] [Server thread/INFO]: Starting minecraft server version 1.21.11
+[14:27:03] [Server thread/INFO]: Loading properties
+[14:27:03] [Server thread/INFO]: Default game type: SURVIVAL
+[14:27:03] [Server thread/INFO]: Generating keypair
+[14:27:03] [Server thread/INFO]: Starting Minecraft server on *:25565
+[14:27:03] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:27:03] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:27:03] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:27:03] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:27:03] [Server thread/INFO]: Preparing level "world"
+[14:27:04] [Server thread/INFO]: Loading 1124 persistent chunks...
+[14:27:04] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:04] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:05] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:05] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:06] [Server thread/INFO]: Preparing spawn area: 0%
+### HEAP sprint 338 MB
+[14:27:08] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:08] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:08] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:08] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:08] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:09] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:09] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:10] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:10] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:11] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:11] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:12] [Server thread/INFO]: Preparing spawn area: 0%
+[14:27:12] [Server thread/INFO]: Preparing spawn area: 43%
+[14:27:13] [Server thread/INFO]: Preparing spawn area: 86%
+[14:27:13] [Server thread/INFO]: Time elapsed: 9050 ms
+[14:27:13] [Server thread/INFO]: Done (9.836s)! For help, type "help"
+[14:27:13] [Server thread/INFO]: No chunks were marked for force loading
+[14:27:18] [Server thread/INFO]: The game is sprinting
+### HEAP reload 700 MB
+[14:27:24] [Server thread/INFO]: Sprint completed with 101 ticks per second, or 9.86 ms per tick
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: The Void Tyrant has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Hank [Lv 73] has the following entity data: 100.3f
+[14:27:28] [Server thread/INFO]: Nash [Lv 30] has the following entity data: 53.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 53.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Alden [Lv 44] has the following entity data: 68.4f
+[14:27:28] [Server thread/INFO]: Jace [Lv 130] has the following entity data: 203.75f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: The Star Warden has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: The Hive Matriarch has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Lord has the following entity data: 900.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Crawler has the following entity data: 16.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[14:27:28] [Server thread/INFO]: Screamer has the following entity data: 16.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 1.235362f
+[14:27:28] [Server thread/INFO]: Eli has the following entity data: 18.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 56.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: The Butcher has the following entity data: 450.0f
+[14:27:28] [Server thread/INFO]: The Forgotten King has the following entity data: 700.0f
+[14:27:28] [Server thread/INFO]: Hive Mother has the following entity data: 787.86664f
+[14:27:28] [Server thread/INFO]: Shadow Stalker has the following entity data: 550.0f
+[14:27:28] [Server thread/INFO]: The General has the following entity data: 900.0f
+[14:27:28] [Server thread/INFO]: The Deep Horror has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Lava Golem has the following entity data: 740.0896f
+[14:27:28] [Server thread/INFO]: Scout Drone has the following entity data: 15.059999f
+[14:27:28] [Server thread/INFO]: Sedan has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Robot Trooper has the following entity data: 11.616804f
+[14:27:28] [Server thread/INFO]: Assembly Mother has the following entity data: 967.4485f
+[14:27:28] [Server thread/INFO]: Sedan has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Pickup Truck has the following entity data: 80.0f
+[14:27:28] [Server thread/INFO]: Police Cruiser has the following entity data: 56.672f
+[14:27:28] [Server thread/INFO]: Shelter Core has the following entity data: 300.0f
+[14:27:28] [Server thread/INFO]: Mission Board has the following entity data: 100.0f
+[14:27:28] [Server thread/INFO]: Crocodile has the following entity data: 40.2f
+[14:27:28] [Server thread/INFO]: Moose has the following entity data: 50.0f
+[14:27:28] [Server thread/INFO]: Lion has the following entity data: 40.0f
+[14:27:28] [Server thread/INFO]: Tiger has the following entity data: 44.0f
+[14:27:28] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Walker Lion has the following entity data: 52.334988f
+[14:27:28] [Server thread/INFO]: Walker Tiger has the following entity data: 64.0f
+[14:27:28] [Server thread/INFO]: Walker Deer has the following entity data: 34.0f
+[14:27:28] [Server thread/INFO]: The Void Tyrant has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: The Sky Herald has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Walker Wolf has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Walker Deer has the following entity data: 34.0f
+[14:27:28] [Server thread/INFO]: Ben [Lv 115] has the following entity data: 146.5f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: The Sky Herald has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: The Time Keeper has the following entity data: 620.69305f
+[14:27:28] [Server thread/INFO]: Core Warden has the following entity data: 1000.0f
+[14:27:28] [Server thread/INFO]: Storm Lord has the following entity data: 700.0f
+[14:27:28] [Server thread/INFO]: Heavy Robot has the following entity data: 31.058805f
+[14:27:28] [Server thread/INFO]: Ignar the Ember-Keeper has the following entity data: 80.0f
+[14:27:28] [Server thread/INFO]: Shadow Lord has the following entity data: 850.0f
+[14:27:28] [Server thread/INFO]: Robot Trooper has the following entity data: 19.522722f
+[14:27:28] [Server thread/INFO]: Ambulance has the following entity data: 77.03174f
+[14:27:28] [Server thread/INFO]: Armored SUV has the following entity data: 131.88f
+[14:27:28] [Server thread/INFO]: ATV has the following entity data: 40.0f
+[14:27:28] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[14:27:28] [Server thread/INFO]: Walker Bear has the following entity data: 95.0f
+[14:27:28] [Server thread/INFO]: Walker Crocodile has the following entity data: 70.0f
+[14:27:28] [Server thread/INFO]: The Dead Captain has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: The Hive Matriarch has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: The Star Warden has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Black Pitbull has the following entity data: 34.0f
+[14:27:28] [Server thread/INFO]: Frost Giant has the following entity data: 989.8918f
+[14:27:28] [Server thread/INFO]: Stray Cat has the following entity data: 12.0f
+[14:27:28] [Server thread/INFO]: Motorcycle has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Vento Aurora has the following entity data: 80.0f
+[14:27:28] [Server thread/INFO]: Kessler Terra has the following entity data: 115.0f
+[14:27:28] [Server thread/INFO]: German Shepherd has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Husky has the following entity data: 28.0f
+[14:27:28] [Server thread/INFO]: Shadow Lord has the following entity data: 850.0f
+[14:27:28] [Server thread/INFO]: Earth Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Marisol Tidesinger has the following entity data: 80.0f
+[14:27:28] [Server thread/INFO]: Taxi has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Muscle Car has the following entity data: 75.0f
+[14:27:28] [Server thread/INFO]: Vento Pista 7 has the following entity data: 75.0f
+[14:27:28] [Server thread/INFO]: Vento Aurora has the following entity data: 80.0f
+[14:27:28] [Server thread/INFO]: Toreno Fulmine V12 has the following entity data: 82.0f
+[14:27:28] [Server thread/INFO]: Walker Shark has the following entity data: 35.0f
+[14:27:28] [Server thread/INFO]: Rottweiler has the following entity data: 36.0f
+[14:27:28] [Server thread/INFO]: Thunder Lord has the following entity data: 1000.0f
+[14:27:28] [Server thread/INFO]: The Void Tyrant has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Off-Road Jeep has the following entity data: 95.0f
+[14:27:28] [Server thread/INFO]: Panel Van has the following entity data: 85.0f
+[14:27:28] [Server thread/INFO]: School Bus has the following entity data: 150.0f
+[14:27:28] [Server thread/INFO]: Ashcombe 765 has the following entity data: 74.0f
+[14:27:28] [Server thread/INFO]: Liberty Stingfire has the following entity data: 76.0f
+[14:27:28] [Server thread/INFO]: Blaze Superbike has the following entity data: 42.0f
+[14:27:28] [Server thread/INFO]: Ignar the Ember-Keeper has the following entity data: 80.0f
+[14:27:28] [Server thread/INFO]: The Star Warden has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Fire Truck has the following entity data: 200.0f
+[14:27:28] [Server thread/INFO]: Vortex Superbike has the following entity data: 40.0f
+[14:27:28] [Server thread/INFO]: Kessler GT-R4 has the following entity data: 72.0f
+[14:27:28] [Server thread/INFO]: Kessler Grandis has the following entity data: 85.0f
+[14:27:28] [Server thread/INFO]: The Dead Captain has the following entity data: 1024.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Blind Listener has the following entity data: 26.0f
+[14:27:28] [Server thread/INFO]: Blind Listener has the following entity data: 12.0f
+[14:27:28] [Server thread/INFO]: German Shepherd has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Blind Listener has the following entity data: 26.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 2.0f
+[14:27:28] [Server thread/INFO]: Runner has the following entity data: 18.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Kara [Lv 49] has the following entity data: 73.9f
+[14:27:28] [Server thread/INFO]: Flame Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Patient Zero has the following entity data: 400.0f
+[14:27:28] [Server thread/INFO]: Swamp Witch has the following entity data: 500.0f
+[14:27:28] [Server thread/INFO]: Rescue Helicopter has the following entity data: 120.0f
+[14:27:28] [Server thread/INFO]: Speedboat has the following entity data: 70.0f
+[14:27:28] [Server thread/INFO]: Scout Drone has the following entity data: 1.9258575f
+[14:27:28] [Server thread/INFO]: Armored Truck has the following entity data: 260.0f
+[14:27:28] [Server thread/INFO]: Velaro M8 Competition has the following entity data: 80.0f
+[14:27:28] [Server thread/INFO]: Viper GT has the following entity data: 70.0f
+[14:27:28] [Server thread/INFO]: Velaro M8 Competition has the following entity data: 80.0f
+[14:27:28] [Server thread/INFO]: Ice Guardian has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Phantom RS has the following entity data: 66.0f
+[14:27:28] [Server thread/INFO]: Falcon Turbo has the following entity data: 72.0f
+[14:27:28] [Server thread/INFO]: Toreno Ursa has the following entity data: 110.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Yacht has the following entity data: 220.0f
+[14:27:28] [Server thread/INFO]: Ice Guardian has the following entity data: 108.87178f
+[14:27:28] [Server thread/INFO]: Woolly Mammoth has the following entity data: 160.0f
+[14:27:28] [Server thread/INFO]: Marlow [Lv 81] has the following entity data: 109.1f
+[14:27:28] [Server thread/INFO]: Opal [Lv 48] has the following entity data: 72.8f
+[14:27:28] [Server thread/INFO]: Carol [Lv 39] has the following entity data: 62.9f
+[14:27:28] [Server thread/INFO]: Ugo [Lv 83] has the following entity data: 139.125f
+[14:27:28] [Server thread/INFO]: Abby [Lv 139] has the following entity data: 216.125f
+[14:27:28] [Server thread/INFO]: Ash [Lv 17] has the following entity data: 38.7f
+[14:27:28] [Server thread/INFO]: Zeke [Lv 69] has the following entity data: 95.9f
+[14:27:28] [Server thread/INFO]: Wade [Lv 56] has the following entity data: 81.6f
+[14:27:28] [Server thread/INFO]: Maya [Lv 90] has the following entity data: 119.0f
+[14:27:28] [Server thread/INFO]: Blind Listener has the following entity data: 26.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Grace [Lv 109] has the following entity data: 114.51541f
+[14:27:28] [Server thread/INFO]: Cruz [Lv 16] has the following entity data: 37.6f
+[14:27:28] [Server thread/INFO]: Crater Crawler has the following entity data: 34.0f
+[14:27:28] [Server thread/INFO]: Regolith Golem has the following entity data: 140.0f
+[14:27:28] [Server thread/INFO]: Whale has the following entity data: 220.0f
+[14:27:28] [Server thread/INFO]: Kessler Terra has the following entity data: 115.0f
+[14:27:28] [Server thread/INFO]: Walker Shark has the following entity data: 65.0f
+[14:27:28] [Server thread/INFO]: Tess [Lv 5] has the following entity data: 25.5f
+[14:27:28] [Server thread/INFO]: Mack [Lv 115] has the following entity data: 146.5f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 69] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 5] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Sheep has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Crawler has the following entity data: 16.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 64] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Doctor has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Doctor has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: German Shepherd has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Parrot has the following entity data: 6.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 52.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 54.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Robot Trooper has the following entity data: 40.0f
+[14:27:28] [Server thread/INFO]: Marlow [Lv 100] has the following entity data: 130.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Fox has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Screamer has the following entity data: 16.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 55.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[14:27:28] [Server thread/INFO]: Ice Bear has the following entity data: 75.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 91] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 53] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Survivor Guard [Lv 89] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Tank has the following entity data: 70.0f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 91] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Andrea [Lv 5] has the following entity data: 25.5f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Wild Boar has the following entity data: 22.0f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 53] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Survivor Guard [Lv 89] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Wren [Lv 69] has the following entity data: 95.9f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 58.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 56.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 50.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 52.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Cow has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 57.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 54.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Pig has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Brown Bear has the following entity data: 60.0f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Ugo [Lv 64] has the following entity data: 90.4f
+[14:27:28] [Server thread/INFO]: Zombie Enderman has the following entity data: 59.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Zombie Nautilus has the following entity data: 15.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Drowned has the following entity data: 7.780001f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Chicken has the following entity data: 4.0f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 65] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Armored Soldier has the following entity data: 30.0f
+[14:27:28] [Server thread/INFO]: Carla [Lv 69] has the following entity data: 119.875f
+[14:27:28] [Server thread/INFO]: Survivor [Lv 111] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Survivor Guard [Lv 164] has the following entity data: 20.0f
+[14:27:28] [Server thread/INFO]: Police Officer has the following entity data: 24.0f
+[14:27:28] [Server thread/INFO]: Tank has the following entity data: 70.0f
+[14:27:28] [Server thread/INFO]: Police Officer has the following entity data: 24.0f
+[14:27:28] [Server thread/INFO]: Police Officer has the following entity data: 24.0f
+[14:27:28] [Server thread/INFO]: Wolf has the following entity data: 8.0f
+[14:27:28] [Server thread/INFO]: Fox has the following entity data: 10.0f
+[14:27:28] [Server thread/INFO]: Fox has the following entity data: 10.0f
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Hank'/26, l='ServerLevel[world]', x=-675.38, y=109.00, z=-380.52] died: Hank [Lv 73] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Nash'/27, l='ServerLevel[world]', x=-718.23, y=109.00, z=-388.46] died: Nash [Lv 30] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Alden'/68, l='ServerLevel[world]', x=-663.61, y=109.00, z=-381.61] died: Alden [Lv 44] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Jace'/69, l='ServerLevel[world]', x=-667.21, y=109.00, z=-395.44] died: Jace [Lv 130] was killed
+[14:27:31] [Server thread/INFO]: Named entity KZombie['Eli'/122, l='ServerLevel[world]', x=675.44, y=92.00, z=-428.43] died: Eli was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Ben'/165, l='ServerLevel[world]', x=-346.34, y=71.00, z=-406.52] died: Ben [Lv 115] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Kara'/276, l='ServerLevel[world]', x=-728.85, y=108.00, z=-435.79] died: Kara [Lv 49] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Marlow'/323, l='ServerLevel[world]', x=-655.50, y=109.00, z=-384.79] died: Marlow [Lv 81] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Opal'/324, l='ServerLevel[world]', x=-654.51, y=109.88, z=-391.22] died: Opal [Lv 48] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Carol'/325, l='ServerLevel[world]', x=-653.42, y=109.00, z=-384.62] died: Carol [Lv 39] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Ugo'/326, l='ServerLevel[world]', x=-643.50, y=109.00, z=-370.50] died: Ugo [Lv 83] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Abby'/327, l='ServerLevel[world]', x=-643.50, y=109.00, z=-379.50] died: Abby [Lv 139] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Ash'/328, l='ServerLevel[world]', x=-623.75, y=107.00, z=-348.49] died: Ash [Lv 17] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Zeke'/333, l='ServerLevel[world]', x=-674.95, y=109.00, z=-361.50] died: Zeke [Lv 69] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Wade'/334, l='ServerLevel[world]', x=-674.30, y=109.00, z=-361.30] died: Wade [Lv 56] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Maya'/335, l='ServerLevel[world]', x=-674.30, y=109.00, z=-361.70] died: Maya [Lv 90] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Grace'/339, l='ServerLevel[world]', x=-328.87, y=72.00, z=-394.58] died: Grace [Lv 109] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Cruz'/340, l='ServerLevel[world]', x=-319.47, y=72.00, z=-379.83] died: Cruz [Lv 16] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Tess'/348, l='ServerLevel[world]', x=-660.81, y=109.00, z=-355.51] died: Tess [Lv 5] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Mack'/351, l='ServerLevel[world]', x=-648.46, y=109.00, z=-356.43] died: Mack [Lv 115] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Marlow'/408, l='ServerLevel[world]', x=-623.90, y=103.00, z=-377.49] died: Marlow [Lv 100] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Andrea'/475, l='ServerLevel[world]', x=-341.02, y=73.00, z=-464.02] died: Andrea [Lv 5] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Wren'/491, l='ServerLevel[world]', x=-326.50, y=73.00, z=-464.09] died: Wren [Lv 69] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Ugo'/576, l='ServerLevel[world]', x=-375.09, y=63.00, z=-335.99] died: Ugo [Lv 64] was killed
+[14:27:31] [Server thread/INFO]: Named entity HumanEntity['Carla'/645, l='ServerLevel[world]', x=-623.99, y=97.00, z=-337.12] died: Carla [Lv 69] was killed
+[14:27:31] [Server thread/INFO]: Killed 648 entities
+[14:27:34] [Server thread/INFO]: The game is sprinting
+[14:27:36] [Server thread/INFO]: Sprint completed with 325 ticks per second, or 3.07 ms per tick
+### HEAP reload 1701 MB
+[14:27:45] [Server thread/INFO]: Saving the game (this may take a moment!)
+[14:27:45] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:27:45] [Server thread/INFO]: ThreadedAnvilChunkStorage (orbit): All chunks are saved
+[14:27:45] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:27:45] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:27:45] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[14:27:45] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[14:27:45] [Server thread/INFO]: Saved the game
+### HEAP reload 1057 MB
+[14:27:55] [Server thread/INFO]: Stopping the server
+[14:27:55] [Server thread/INFO]: Stopping server
+[14:27:55] [Server thread/INFO]: Saving players
+[14:27:55] [Server thread/INFO]: Saving worlds
+[14:27:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[14:27:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/kiyamet:orbit
+[14:27:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[14:27:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[14:27:56] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/kiyamet:moon
+[14:27:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[14:27:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (orbit): All chunks are saved
+[14:27:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[14:27:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[14:27:56] [Server thread/INFO]: ThreadedAnvilChunkStorage (moon): All chunks are saved
+[14:27:56] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved

@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "kiyamet:city_oasis",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 154,
+  "separation": 63,
+  "salt": 66015
+ }
+}

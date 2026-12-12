@@ -1,0 +1,15 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "category": "building",
+ "pattern": [
+  "###",
+  "###",
+  "###"
+ ],
+ "key": {
+  "#": "kiyamet:moon_iron_ingot"
+ },
+ "result": {
+  "id": "kiyamet:moon_iron_block"
+ }
+}

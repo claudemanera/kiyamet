@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "kiyamet:city_quarantine",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 210,
+  "separation": 84,
+  "salt": 66014
+ }
+}

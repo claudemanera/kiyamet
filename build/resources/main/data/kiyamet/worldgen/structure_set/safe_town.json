@@ -1,0 +1,14 @@
+{
+ "structures": [
+  {
+   "structure": "kiyamet:safe_town",
+   "weight": 1
+  }
+ ],
+ "placement": {
+  "type": "minecraft:random_spread",
+  "spacing": 56,
+  "separation": 21,
+  "salt": 73010
+ }
+}

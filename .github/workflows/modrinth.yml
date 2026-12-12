@@ -19,13 +19,14 @@ jobs:
       - name: Upload to Modrinth
         env:
           TOKEN: ${{ secrets.MODRINTH_TOKEN }}
-          PROJECT: ${{ vars.MODRINTH_PROJECT }}
+          PROJECT: ${{ vars.MODRINTH_PROJECT || 'thewalkingdead' }}
           TAG: ${{ inputs.tag }}
         run: |
           set -e
+          [ -n "$TOKEN" ] || { echo "MODRINTH_TOKEN secret is missing"; exit 1; }
           JAR=$(ls out/*.jar | head -1)
           VER=${TAG#v}
-          pid() { curl -sf "https://api.modrinth.com/v2/project/$1" | python3 -c "import json,sys; print(json.load(sys.stdin)['id'])"; }
+          pid() { curl -sf -H "Authorization: $TOKEN" -H "User-Agent: claudemanera/kiyamet" "https://api.modrinth.com/v2/project/$1" | python3 -c "import json,sys; print(json.load(sys.stdin)['id'])"; }
           PROJECT_ID=$(pid "$PROJECT"); FABRIC=$(pid fabric-api); GECKO=$(pid geckolib)
           NOTES=tools/release_notes/$TAG.md
           python3 - "$PROJECT_ID" "$VER" "$NOTES" "$FABRIC" "$GECKO" > data.json <<'PY'
